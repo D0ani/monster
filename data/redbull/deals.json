@@ -17,7 +17,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "aach-lidl-region-pack6-2026-11-30-5-29",
@@ -37,7 +37,7 @@
     "note": "zzgl. 1,50 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "aach-netto-netto-singener-strasse-16-aach-single-2026-11-30-1-39",
@@ -59,7 +59,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "aach-netto-netto-singener-strasse-16-aach-pack4-2026-11-30-6-36",
@@ -81,7 +81,7 @@
     "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "aach-netto-netto-singener-strasse-16-aach-pack6-2026-11-30-9-54",
@@ -103,7 +103,7 @@
     "note": "Preis je Dose beim Kauf im 6er-Pack · zzgl. Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "aach-rossmann-region-single-2026-11-30-0-99",
@@ -123,7 +123,27 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
+  },
+  {
+    "id": "aach-trinkgut-region-single-2026-11-30-0-99",
+    "city": "aach",
+    "store": "Trinkgut",
+    "chain": "Trinkgut",
+    "address": "Filiale im Raum Aach",
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.25,
+    "price": 0.99,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-11-30",
+    "validTo": "2026-12-05",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "allensbach-edeka-edeka-zum-riesenberg-5-allensbach-pack24-2026-11-26-20-40",
@@ -145,7 +165,7 @@
     "note": "Preis je Dose beim Kauf im 24er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "allensbach-edeka-edeka-zum-riesenberg-5-allensbach-single-2026-11-30-0-99",
@@ -167,7 +187,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "allensbach-lidl-region-pack6-2026-11-30-5-29",
@@ -187,7 +207,7 @@
     "note": "zzgl. 1,50 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "allensbach-netto-netto-konstanzer-strasse-13-allensbach-single-2026-11-30-1-39",
@@ -209,7 +229,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "allensbach-netto-netto-konstanzer-strasse-13-allensbach-pack4-2026-11-30-6-36",
@@ -231,7 +251,7 @@
     "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "allensbach-netto-netto-konstanzer-strasse-13-allensbach-pack6-2026-11-30-9-54",
@@ -253,7 +273,7 @@
     "note": "Preis je Dose beim Kauf im 6er-Pack · zzgl. Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "allensbach-rossmann-region-single-2026-11-30-0-99",
@@ -273,7 +293,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "allensbach-trinkgut-region-single-2026-11-30-0-99",
@@ -293,7 +313,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "bodman-ludwigshafen-edeka-edeka-salzbachaecker-9-bodman-ludwigshafen-single-2026-11-30-0-99",
@@ -315,7 +335,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "bodman-ludwigshafen-lidl-region-pack6-2026-11-30-5-29",
@@ -335,7 +355,7 @@
     "note": "zzgl. 1,50 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "bodman-ludwigshafen-netto-region-single-2026-11-30-1-39",
@@ -355,7 +375,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "bodman-ludwigshafen-netto-region-pack4-2026-11-30-6-36",
@@ -375,7 +395,7 @@
     "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "bodman-ludwigshafen-netto-region-pack6-2026-11-30-9-54",
@@ -395,7 +415,7 @@
     "note": "Preis je Dose beim Kauf im 6er-Pack · zzgl. Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "bodman-ludwigshafen-rewe-region-single-2026-11-30-0-99",
@@ -415,7 +435,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "bodman-ludwigshafen-rossmann-region-single-2026-11-30-0-99",
@@ -435,7 +455,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "bodman-ludwigshafen-trinkgut-region-single-2026-11-30-0-99",
@@ -455,7 +475,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "engen-edeka-edeka-hegaustrasse-5a-engen-single-2026-11-30-0-99",
@@ -477,7 +497,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "engen-lidl-lidl-hegaustrasse-3-engen-pack6-2026-11-30-5-29",
@@ -499,7 +519,7 @@
     "note": "zzgl. 1,50 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "engen-netto-netto-breitestrasse-12-engen-single-2026-11-30-1-39",
@@ -521,7 +541,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "engen-netto-netto-breitestrasse-12-engen-pack4-2026-11-30-6-36",
@@ -543,7 +563,7 @@
     "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "engen-netto-netto-breitestrasse-12-engen-pack6-2026-11-30-9-54",
@@ -565,7 +585,7 @@
     "note": "Preis je Dose beim Kauf im 6er-Pack · zzgl. Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "engen-rossmann-rossmann-breitestrasse-12a-engen-single-2026-11-30-0-99",
@@ -587,7 +607,27 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
+  },
+  {
+    "id": "engen-trinkgut-region-single-2026-11-30-0-99",
+    "city": "engen",
+    "store": "Trinkgut",
+    "chain": "Trinkgut",
+    "address": "Filiale im Raum Engen",
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.25,
+    "price": 0.99,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-11-30",
+    "validTo": "2026-12-05",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "gailingen-am-hochrhein-edeka-edeka-auf-der-hoehe-4-gailingen-am-hochrhein-single-2026-11-30-0-99",
@@ -609,7 +649,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "gailingen-am-hochrhein-lidl-lidl-im-rheinauer-7-gailingen-am-hochrhein-pack6-2026-11-30-5-29",
@@ -631,7 +671,7 @@
     "note": "zzgl. 1,50 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "gailingen-am-hochrhein-netto-region-single-2026-11-30-1-39",
@@ -651,7 +691,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "gailingen-am-hochrhein-netto-region-pack4-2026-11-30-6-36",
@@ -671,7 +711,7 @@
     "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "gailingen-am-hochrhein-netto-region-pack6-2026-11-30-9-54",
@@ -691,7 +731,7 @@
     "note": "Preis je Dose beim Kauf im 6er-Pack · zzgl. Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "gailingen-am-hochrhein-rewe-region-single-2026-11-30-0-99",
@@ -711,7 +751,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "gailingen-am-hochrhein-rossmann-region-single-2026-11-30-0-99",
@@ -731,7 +771,27 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
+  },
+  {
+    "id": "gailingen-am-hochrhein-trinkgut-region-single-2026-11-30-0-99",
+    "city": "gailingen-am-hochrhein",
+    "store": "Trinkgut",
+    "chain": "Trinkgut",
+    "address": "Filiale im Raum Gailingen am Hochrhein",
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.25,
+    "price": 0.99,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-11-30",
+    "validTo": "2026-12-05",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "gottmadingen-edeka-edeka-erwin-dietrich-strasse-6-gottmadingen-single-2026-11-30-0-99",
@@ -753,7 +813,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "gottmadingen-lidl-lidl-hauptstrasse-5-gottmadingen-pack6-2026-11-30-5-29",
@@ -775,7 +835,7 @@
     "note": "zzgl. 1,50 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "gottmadingen-lidl-lidl-stockenweg-4-gottmadingen-pack6-2026-11-30-5-29",
@@ -797,7 +857,7 @@
     "note": "zzgl. 1,50 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "gottmadingen-netto-region-single-2026-11-30-1-39",
@@ -817,7 +877,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "gottmadingen-netto-region-pack4-2026-11-30-6-36",
@@ -837,7 +897,7 @@
     "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "gottmadingen-netto-region-pack6-2026-11-30-9-54",
@@ -857,7 +917,7 @@
     "note": "Preis je Dose beim Kauf im 6er-Pack · zzgl. Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "gottmadingen-rewe-rewe-hauptstrasse-7-1-gottmadingen-single-2026-11-30-0-99",
@@ -879,7 +939,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "gottmadingen-rossmann-region-single-2026-11-30-0-99",
@@ -899,7 +959,27 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
+  },
+  {
+    "id": "gottmadingen-trinkgut-region-single-2026-11-30-0-99",
+    "city": "gottmadingen",
+    "store": "Trinkgut",
+    "chain": "Trinkgut",
+    "address": "Filiale im Raum Gottmadingen",
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.25,
+    "price": 0.99,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-11-30",
+    "validTo": "2026-12-05",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "hilzingen-edeka-edeka-sportgelaende-hilzingen-single-2026-11-30-0-99",
@@ -921,7 +1001,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "hilzingen-lidl-region-pack6-2026-11-30-5-29",
@@ -941,7 +1021,7 @@
     "note": "zzgl. 1,50 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "hilzingen-netto-netto-bruehlstrasse-5-hilzingen-single-2026-11-30-1-39",
@@ -963,7 +1043,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "hilzingen-netto-netto-bruehlstrasse-5-hilzingen-pack4-2026-11-30-6-36",
@@ -985,7 +1065,7 @@
     "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "hilzingen-netto-netto-bruehlstrasse-5-hilzingen-pack6-2026-11-30-9-54",
@@ -1007,7 +1087,7 @@
     "note": "Preis je Dose beim Kauf im 6er-Pack · zzgl. Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "hilzingen-rewe-region-single-2026-11-30-0-99",
@@ -1027,7 +1107,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "hilzingen-rossmann-region-single-2026-11-30-0-99",
@@ -1047,7 +1127,27 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
+  },
+  {
+    "id": "hilzingen-trinkgut-region-single-2026-11-30-0-99",
+    "city": "hilzingen",
+    "store": "Trinkgut",
+    "chain": "Trinkgut",
+    "address": "Filiale im Raum Hilzingen",
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.25,
+    "price": 0.99,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-11-30",
+    "validTo": "2026-12-05",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "hohenfels-edeka-region-single-2026-11-30-0-99",
@@ -1067,7 +1167,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "hohenfels-lidl-region-pack6-2026-11-30-5-29",
@@ -1087,7 +1187,7 @@
     "note": "zzgl. 1,50 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "hohenfels-netto-region-single-2026-11-30-1-39",
@@ -1107,7 +1207,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "hohenfels-netto-region-pack4-2026-11-30-6-36",
@@ -1127,7 +1227,7 @@
     "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "hohenfels-netto-region-pack6-2026-11-30-9-54",
@@ -1147,7 +1247,7 @@
     "note": "Preis je Dose beim Kauf im 6er-Pack · zzgl. Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "hohenfels-rossmann-region-single-2026-11-30-0-99",
@@ -1167,7 +1267,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "hohenfels-trinkgut-region-single-2026-11-30-0-99",
@@ -1187,7 +1287,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "konstanz-edeka-edeka-riedstrasse-2-konstanz-pack24-2026-11-26-20-40",
@@ -1209,7 +1309,7 @@
     "note": "Preis je Dose beim Kauf im 24er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "konstanz-edeka-edeka-martin-schleyer-strasse-39-konstanz-pack24-2026-11-26-20-40",
@@ -1231,7 +1331,7 @@
     "note": "Preis je Dose beim Kauf im 24er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "konstanz-edeka-edeka-riedstrasse-2-konstanz-single-2026-11-30-0-99",
@@ -1253,7 +1353,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "konstanz-edeka-edeka-martin-schleyer-strasse-39-konstanz-single-2026-11-30-0-99",
@@ -1275,7 +1375,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "konstanz-edeka-edeka-bodanstrasse-20-konstanz-pack24-2026-11-26-20-40",
@@ -1297,7 +1397,7 @@
     "note": "Preis je Dose beim Kauf im 24er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "konstanz-edeka-edeka-bodanstrasse-20-konstanz-single-2026-11-30-0-99",
@@ -1319,7 +1419,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "konstanz-edeka-edeka-reichenaustrasse-36-konstanz-pack24-2026-11-26-20-40",
@@ -1341,7 +1441,7 @@
     "note": "Preis je Dose beim Kauf im 24er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "konstanz-edeka-edeka-reichenaustrasse-36-konstanz-single-2026-11-30-0-99",
@@ -1363,7 +1463,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "konstanz-edeka-edeka-staader-strasse-2-konstanz-pack24-2026-11-26-20-40",
@@ -1385,7 +1485,7 @@
     "note": "Preis je Dose beim Kauf im 24er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "konstanz-edeka-edeka-staader-strasse-2-konstanz-single-2026-11-30-0-99",
@@ -1407,7 +1507,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "konstanz-edeka-edeka-gottlieber-strasse-34-konstanz-pack24-2026-11-26-20-40",
@@ -1429,7 +1529,7 @@
     "note": "Preis je Dose beim Kauf im 24er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "konstanz-edeka-edeka-gottlieber-strasse-34-konstanz-single-2026-11-30-0-99",
@@ -1451,7 +1551,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "konstanz-edeka-edeka-allensbacher-strasse-3-konstanz-pack24-2026-11-26-20-40",
@@ -1473,7 +1573,7 @@
     "note": "Preis je Dose beim Kauf im 24er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "konstanz-edeka-edeka-allensbacher-strasse-3-konstanz-single-2026-11-30-0-99",
@@ -1495,7 +1595,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "konstanz-lidl-lidl-kreuzlinger-strasse-konstanz-pack6-2026-11-30-5-29",
@@ -1517,7 +1617,7 @@
     "note": "zzgl. 1,50 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "konstanz-lidl-lidl-max-stromeyer-strasse-15-konstanz-pack6-2026-11-30-5-29",
@@ -1539,7 +1639,7 @@
     "note": "zzgl. 1,50 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "konstanz-marktkauf-region-single-2026-11-30-0-99",
@@ -1559,7 +1659,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "konstanz-netto-netto-sepp-biehler-strasse-1-konstanz-single-2026-11-30-1-39",
@@ -1581,7 +1681,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "konstanz-netto-netto-sepp-biehler-strasse-1-konstanz-pack4-2026-11-30-6-36",
@@ -1603,7 +1703,7 @@
     "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "konstanz-netto-netto-sepp-biehler-strasse-1-konstanz-pack6-2026-11-30-9-54",
@@ -1625,7 +1725,7 @@
     "note": "Preis je Dose beim Kauf im 6er-Pack · zzgl. Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "konstanz-netto-netto-wendelsbergstrasse-4-konstanz-single-2026-11-30-1-39",
@@ -1647,7 +1747,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "konstanz-netto-netto-wendelsbergstrasse-4-konstanz-pack4-2026-11-30-6-36",
@@ -1669,7 +1769,7 @@
     "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "konstanz-netto-netto-wendelsbergstrasse-4-konstanz-pack6-2026-11-30-9-54",
@@ -1691,7 +1791,7 @@
     "note": "Preis je Dose beim Kauf im 6er-Pack · zzgl. Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "konstanz-rewe-rewe-max-stromeyer-strasse-55-konstanz-single-2026-11-30-0-99",
@@ -1713,7 +1813,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "konstanz-rewe-rewe-schneckenburgstrasse-3-konstanz-single-2026-11-30-0-99",
@@ -1735,7 +1835,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "konstanz-rossmann-region-single-2026-11-30-0-99",
@@ -1755,7 +1855,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "leonberg-edeka-edeka-leonberger-strasse-98-110-leonberg-single-2026-11-30-0-99",
@@ -1777,7 +1877,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "leonberg-edeka-edeka-ditzinger-strasse-77-leonberg-single-2026-11-30-0-99",
@@ -1799,7 +1899,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "leonberg-lidl-lidl-ditzinger-strasse-79-leonberg-pack6-2026-11-30-5-29",
@@ -1821,7 +1921,7 @@
     "note": "zzgl. 1,50 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "leonberg-lidl-lidl-glemseckstrasse-65-leonberg-pack6-2026-11-30-5-29",
@@ -1843,7 +1943,7 @@
     "note": "zzgl. 1,50 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "leonberg-marktkauf-region-single-2026-11-30-0-99",
@@ -1863,7 +1963,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "leonberg-netto-netto-wilhelmstrasse-13-leonberg-single-2026-11-30-1-39",
@@ -1885,7 +1985,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "leonberg-netto-netto-wilhelmstrasse-13-leonberg-pack4-2026-11-30-6-36",
@@ -1907,7 +2007,7 @@
     "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "leonberg-netto-netto-wilhelmstrasse-13-leonberg-pack6-2026-11-30-9-54",
@@ -1929,7 +2029,7 @@
     "note": "Preis je Dose beim Kauf im 6er-Pack · zzgl. Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "leonberg-rewe-rewe-roemerstrasse-25-leonberg-single-2026-11-30-0-99",
@@ -1951,7 +2051,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "leonberg-rossmann-region-single-2026-11-30-0-99",
@@ -1971,7 +2071,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "moos-edeka-edeka-radolfzeller-strasse-1-moos-single-2026-11-30-0-99",
@@ -1993,7 +2093,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "moos-lidl-region-pack6-2026-11-30-5-29",
@@ -2013,7 +2113,7 @@
     "note": "zzgl. 1,50 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "moos-netto-region-single-2026-11-30-1-39",
@@ -2033,7 +2133,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "moos-netto-region-pack4-2026-11-30-6-36",
@@ -2053,7 +2153,7 @@
     "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "moos-netto-region-pack6-2026-11-30-9-54",
@@ -2073,7 +2173,7 @@
     "note": "Preis je Dose beim Kauf im 6er-Pack · zzgl. Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "moos-rewe-region-single-2026-11-30-0-99",
@@ -2093,7 +2193,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "moos-rossmann-region-single-2026-11-30-0-99",
@@ -2113,7 +2213,27 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
+  },
+  {
+    "id": "moos-trinkgut-region-single-2026-11-30-0-99",
+    "city": "moos",
+    "store": "Trinkgut",
+    "chain": "Trinkgut",
+    "address": "Filiale im Raum Moos",
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.25,
+    "price": 0.99,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-11-30",
+    "validTo": "2026-12-05",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "muehlhausen-ehingen-edeka-region-single-2026-11-30-0-99",
@@ -2133,7 +2253,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "muehlhausen-ehingen-lidl-region-pack6-2026-11-30-5-29",
@@ -2153,7 +2273,7 @@
     "note": "zzgl. 1,50 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "muehlhausen-ehingen-netto-netto-hohenkraeher-bruehl-muehlhausen-ehingen-single-2026-11-30-1-39",
@@ -2175,7 +2295,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "muehlhausen-ehingen-netto-netto-hohenkraeher-bruehl-muehlhausen-ehingen-pack4-2026-11-30-6-36",
@@ -2197,7 +2317,7 @@
     "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "muehlhausen-ehingen-netto-netto-hohenkraeher-bruehl-muehlhausen-ehingen-pack6-2026-11-30-9-54",
@@ -2219,7 +2339,7 @@
     "note": "Preis je Dose beim Kauf im 6er-Pack · zzgl. Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "muehlhausen-ehingen-rewe-region-single-2026-11-30-0-99",
@@ -2239,7 +2359,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "muehlhausen-ehingen-rossmann-region-single-2026-11-30-0-99",
@@ -2259,7 +2379,27 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
+  },
+  {
+    "id": "muehlhausen-ehingen-trinkgut-region-single-2026-11-30-0-99",
+    "city": "muehlhausen-ehingen",
+    "store": "Trinkgut",
+    "chain": "Trinkgut",
+    "address": "Filiale im Raum Mühlhausen-Ehingen",
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.25,
+    "price": 0.99,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-11-30",
+    "validTo": "2026-12-05",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "oehningen-edeka-region-single-2026-11-30-0-99",
@@ -2279,7 +2419,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "oehningen-lidl-lidl-hoeristrasse-3-oehningen-pack6-2026-11-30-5-29",
@@ -2301,7 +2441,7 @@
     "note": "zzgl. 1,50 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "oehningen-netto-region-single-2026-11-30-1-39",
@@ -2321,7 +2461,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "oehningen-netto-region-pack4-2026-11-30-6-36",
@@ -2341,7 +2481,7 @@
     "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "oehningen-netto-region-pack6-2026-11-30-9-54",
@@ -2361,7 +2501,7 @@
     "note": "Preis je Dose beim Kauf im 6er-Pack · zzgl. Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "oehningen-rossmann-region-single-2026-11-30-0-99",
@@ -2381,7 +2521,27 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
+  },
+  {
+    "id": "oehningen-trinkgut-region-single-2026-11-30-0-99",
+    "city": "oehningen",
+    "store": "Trinkgut",
+    "chain": "Trinkgut",
+    "address": "Filiale im Raum Öhningen",
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.25,
+    "price": 0.99,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-11-30",
+    "validTo": "2026-12-05",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "orsingen-nenzingen-edeka-region-single-2026-11-30-0-99",
@@ -2401,7 +2561,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "orsingen-nenzingen-lidl-region-pack6-2026-11-30-5-29",
@@ -2421,7 +2581,7 @@
     "note": "zzgl. 1,50 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "orsingen-nenzingen-netto-netto-am-alten-sportplatz-1-orsingen-nenzingen-single-2026-11-30-1-39",
@@ -2443,7 +2603,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "orsingen-nenzingen-netto-netto-am-alten-sportplatz-1-orsingen-nenzingen-pack4-2026-11-30-6-36",
@@ -2465,7 +2625,7 @@
     "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "orsingen-nenzingen-netto-netto-am-alten-sportplatz-1-orsingen-nenzingen-pack6-2026-11-30-9-54",
@@ -2487,7 +2647,7 @@
     "note": "Preis je Dose beim Kauf im 6er-Pack · zzgl. Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "orsingen-nenzingen-rossmann-region-single-2026-11-30-0-99",
@@ -2507,7 +2667,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "orsingen-nenzingen-trinkgut-region-single-2026-11-30-0-99",
@@ -2527,7 +2687,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "radolfzell-am-bodensee-edeka-edeka-stockacher-strasse-radolfzell-am-bodensee-single-2026-11-30-0-99",
@@ -2549,7 +2709,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "radolfzell-am-bodensee-lidl-lidl-lippenwiese-11-radolfzell-am-bodensee-pack6-2026-11-30-5-29",
@@ -2571,7 +2731,7 @@
     "note": "zzgl. 1,50 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "radolfzell-am-bodensee-netto-netto-badener-strasse-32-radolfzell-am-bodensee-single-2026-11-30-1-39",
@@ -2593,7 +2753,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "radolfzell-am-bodensee-netto-netto-badener-strasse-32-radolfzell-am-bodensee-pack4-2026-11-30-6-36",
@@ -2615,7 +2775,7 @@
     "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "radolfzell-am-bodensee-netto-netto-badener-strasse-32-radolfzell-am-bodensee-pack6-2026-11-30-9-54",
@@ -2637,7 +2797,7 @@
     "note": "Preis je Dose beim Kauf im 6er-Pack · zzgl. Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "radolfzell-am-bodensee-rewe-rewe-boehringer-strasse-57-radolfzell-am-bodensee-single-2026-11-30-0-99",
@@ -2659,7 +2819,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "radolfzell-am-bodensee-rossmann-rossmann-schuetzenstrasse-4-radolfzell-am-bodensee-single-2026-11-30-0-99",
@@ -2681,7 +2841,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "radolfzell-am-bodensee-trinkgut-region-single-2026-11-30-0-99",
@@ -2701,7 +2861,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "reichenau-edeka-region-pack24-2026-11-26-20-40",
@@ -2721,7 +2881,7 @@
     "note": "Preis je Dose beim Kauf im 24er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "reichenau-edeka-region-single-2026-11-30-0-99",
@@ -2741,7 +2901,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "reichenau-lidl-lidl-am-wollmatinger-ried-2-reichenau-pack6-2026-11-30-5-29",
@@ -2763,7 +2923,7 @@
     "note": "zzgl. 1,50 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "reichenau-netto-region-single-2026-11-30-1-39",
@@ -2783,7 +2943,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "reichenau-netto-region-pack4-2026-11-30-6-36",
@@ -2803,7 +2963,7 @@
     "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "reichenau-netto-region-pack6-2026-11-30-9-54",
@@ -2823,7 +2983,7 @@
     "note": "Preis je Dose beim Kauf im 6er-Pack · zzgl. Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "reichenau-rewe-region-single-2026-11-30-0-99",
@@ -2843,7 +3003,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "reichenau-rossmann-region-single-2026-11-30-0-99",
@@ -2863,7 +3023,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "rielasingen-worblingen-edeka-edeka-zeppelinstrasse-4-rielasingen-worblingen-single-2026-11-30-0-99",
@@ -2885,7 +3045,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "rielasingen-worblingen-lidl-region-pack6-2026-11-30-5-29",
@@ -2905,7 +3065,7 @@
     "note": "zzgl. 1,50 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "rielasingen-worblingen-netto-netto-hauptstrasse-rielasingen-worblingen-single-2026-11-30-1-39",
@@ -2927,7 +3087,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "rielasingen-worblingen-netto-netto-hauptstrasse-rielasingen-worblingen-pack4-2026-11-30-6-36",
@@ -2949,7 +3109,7 @@
     "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "rielasingen-worblingen-netto-netto-hauptstrasse-rielasingen-worblingen-pack6-2026-11-30-9-54",
@@ -2971,7 +3131,7 @@
     "note": "Preis je Dose beim Kauf im 6er-Pack · zzgl. Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "rielasingen-worblingen-rewe-region-single-2026-11-30-0-99",
@@ -2991,7 +3151,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "rielasingen-worblingen-rossmann-region-single-2026-11-30-0-99",
@@ -3011,7 +3171,27 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
+  },
+  {
+    "id": "rielasingen-worblingen-trinkgut-region-single-2026-11-30-0-99",
+    "city": "rielasingen-worblingen",
+    "store": "Trinkgut",
+    "chain": "Trinkgut",
+    "address": "Filiale im Raum Rielasingen-Worblingen",
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.25,
+    "price": 0.99,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-11-30",
+    "validTo": "2026-12-05",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "singen-edeka-edeka-bahnhofstrasse-29-singen-single-2026-11-30-0-99",
@@ -3033,7 +3213,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "singen-edeka-edeka-zeppelinstrasse-4-rielasingen-worblingen-single-2026-11-30-0-99",
@@ -3055,7 +3235,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "singen-edeka-edeka-unter-den-tannen-singen-single-2026-11-30-0-99",
@@ -3077,7 +3257,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "singen-lidl-lidl-heinrich-weber-platz-singen-pack6-2026-11-30-5-29",
@@ -3099,7 +3279,7 @@
     "note": "zzgl. 1,50 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "singen-lidl-lidl-rielasinger-strasse-singen-pack6-2026-11-30-5-29",
@@ -3121,7 +3301,7 @@
     "note": "zzgl. 1,50 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "singen-netto-netto-hauptstrasse-rielasingen-worblingen-single-2026-11-30-1-39",
@@ -3143,7 +3323,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "singen-netto-netto-hauptstrasse-rielasingen-worblingen-pack4-2026-11-30-6-36",
@@ -3165,7 +3345,7 @@
     "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "singen-netto-netto-hauptstrasse-rielasingen-worblingen-pack6-2026-11-30-9-54",
@@ -3187,7 +3367,7 @@
     "note": "Preis je Dose beim Kauf im 6er-Pack · zzgl. Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "singen-rewe-rewe-forststrasse-14-singen-single-2026-11-30-0-99",
@@ -3209,7 +3389,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "singen-rewe-rewe-holzeckstrasse-2-singen-single-2026-11-30-0-99",
@@ -3231,7 +3411,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "singen-rewe-rewe-steisslinger-strasse-singen-single-2026-11-30-0-99",
@@ -3253,7 +3433,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "singen-rossmann-region-single-2026-11-30-0-99",
@@ -3273,7 +3453,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "singen-trinkgut-region-single-2026-11-30-0-99",
@@ -3293,7 +3473,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "steisslingen-edeka-region-single-2026-11-30-0-99",
@@ -3313,7 +3493,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "steisslingen-lidl-region-pack6-2026-11-30-5-29",
@@ -3333,7 +3513,7 @@
     "note": "zzgl. 1,50 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "steisslingen-netto-netto-singener-strasse-42a-steisslingen-single-2026-11-30-1-39",
@@ -3355,7 +3535,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "steisslingen-netto-netto-singener-strasse-42a-steisslingen-pack4-2026-11-30-6-36",
@@ -3377,7 +3557,7 @@
     "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "steisslingen-netto-netto-singener-strasse-42a-steisslingen-pack6-2026-11-30-9-54",
@@ -3399,7 +3579,7 @@
     "note": "Preis je Dose beim Kauf im 6er-Pack · zzgl. Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "steisslingen-rossmann-region-single-2026-11-30-0-99",
@@ -3419,7 +3599,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "steisslingen-trinkgut-region-single-2026-11-30-0-99",
@@ -3439,7 +3619,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stockach-edeka-edeka-zoznegger-strasse-23-stockach-pack24-2026-11-26-20-40",
@@ -3461,7 +3641,7 @@
     "note": "Preis je Dose beim Kauf im 24er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stockach-edeka-edeka-zoznegger-strasse-23-stockach-single-2026-11-30-0-99",
@@ -3483,7 +3663,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stockach-edeka-edeka-bahnhofstrasse-10-stockach-pack24-2026-11-26-20-40",
@@ -3505,7 +3685,7 @@
     "note": "Preis je Dose beim Kauf im 24er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stockach-edeka-edeka-bahnhofstrasse-10-stockach-single-2026-11-30-0-99",
@@ -3527,7 +3707,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stockach-lidl-region-pack6-2026-11-30-5-29",
@@ -3547,7 +3727,7 @@
     "note": "zzgl. 1,50 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stockach-netto-region-single-2026-11-30-1-39",
@@ -3567,7 +3747,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stockach-netto-region-pack4-2026-11-30-6-36",
@@ -3587,7 +3767,7 @@
     "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stockach-netto-region-pack6-2026-11-30-9-54",
@@ -3607,7 +3787,7 @@
     "note": "Preis je Dose beim Kauf im 6er-Pack · zzgl. Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stockach-rewe-rewe-dillstrasse-2-stockach-single-2026-11-30-0-99",
@@ -3629,7 +3809,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stockach-rewe-rewe-oberdorfstrasse-stockach-single-2026-11-30-0-99",
@@ -3651,7 +3831,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stockach-rossmann-region-single-2026-11-30-0-99",
@@ -3671,7 +3851,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stockach-trinkgut-region-single-2026-11-30-0-99",
@@ -3691,7 +3871,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-edeka-edeka-burgenlandstrasse-stuttgart-single-2026-11-30-0-99",
@@ -3713,7 +3893,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-edeka-edeka-schemppstrasse-stuttgart-single-2026-11-30-0-99",
@@ -3735,7 +3915,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-edeka-edeka-hackstrasse-2-1-stuttgart-single-2026-11-30-0-99",
@@ -3757,7 +3937,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-edeka-edeka-flamingoweg-stuttgart-single-2026-11-30-0-99",
@@ -3779,7 +3959,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-edeka-edeka-loewentorstrasse-257-stuttgart-single-2026-11-30-0-99",
@@ -3801,7 +3981,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-edeka-edeka-griegstrasse-25-stuttgart-single-2026-11-30-0-99",
@@ -3823,7 +4003,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-edeka-edeka-am-kochenhof-10-stuttgart-single-2026-11-30-0-99",
@@ -3845,7 +4025,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-edeka-edeka-hauptstrasse-5-stuttgart-single-2026-11-30-0-99",
@@ -3867,7 +4047,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-edeka-edeka-kirchheimer-strasse-67-stuttgart-single-2026-11-30-0-99",
@@ -3889,7 +4069,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-edeka-edeka-epplestrasse-4-stuttgart-single-2026-11-30-0-99",
@@ -3911,7 +4091,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-edeka-edeka-europaplatz-20-stuttgart-single-2026-11-30-0-99",
@@ -3933,7 +4113,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-edeka-edeka-gaisburgstrasse-stuttgart-single-2026-11-30-0-99",
@@ -3955,7 +4135,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-edeka-edeka-grazer-strasse-34-stuttgart-single-2026-11-30-0-99",
@@ -3977,7 +4157,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-edeka-edeka-herdweg-24-stuttgart-single-2026-11-30-0-99",
@@ -3999,7 +4179,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-edeka-edeka-schlossstrasse-104-stuttgart-single-2026-11-30-0-99",
@@ -4021,7 +4201,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-edeka-edeka-ludwigsburger-strasse-109-stuttgart-single-2026-11-30-0-99",
@@ -4043,7 +4223,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-edeka-edeka-sophienstrasse-21-stuttgart-single-2026-11-30-0-99",
@@ -4065,7 +4245,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-edeka-edeka-stammheimer-strasse-stuttgart-single-2026-11-30-0-99",
@@ -4087,7 +4267,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-edeka-edeka-wallensteinstrasse-stuttgart-single-2026-11-30-0-99",
@@ -4109,7 +4289,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-edeka-edeka-rosensteinstrasse-37b-stuttgart-single-2026-11-30-0-99",
@@ -4131,7 +4311,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-edeka-edeka-wollgrasweg-stuttgart-single-2026-11-30-0-99",
@@ -4153,7 +4333,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-edeka-edeka-im-asemwald-46-stuttgart-single-2026-11-30-0-99",
@@ -4175,7 +4355,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-lidl-lidl-adestrasse-30-stuttgart-pack6-2026-11-30-5-29",
@@ -4197,7 +4377,7 @@
     "note": "zzgl. 1,50 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-lidl-lidl-blumenstrasse-18-20-stuttgart-pack6-2026-11-30-5-29",
@@ -4219,7 +4399,7 @@
     "note": "zzgl. 1,50 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-lidl-lidl-bottroper-strasse-8a-stuttgart-pack6-2026-11-30-5-29",
@@ -4241,7 +4421,7 @@
     "note": "zzgl. 1,50 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-lidl-lidl-gerlinger-strasse-96-stuttgart-pack6-2026-11-30-5-29",
@@ -4263,7 +4443,7 @@
     "note": "zzgl. 1,50 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-lidl-lidl-griegstrasse-2-stuttgart-pack6-2026-11-30-5-29",
@@ -4285,7 +4465,7 @@
     "note": "zzgl. 1,50 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-lidl-lidl-hauptstaetter-strasse-111-stuttgart-pack6-2026-11-30-5-29",
@@ -4307,7 +4487,7 @@
     "note": "zzgl. 1,50 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-lidl-lidl-heigelinstrasse-4-stuttgart-pack6-2026-11-30-5-29",
@@ -4329,7 +4509,7 @@
     "note": "zzgl. 1,50 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-lidl-lidl-heiligenwiesen-35-stuttgart-pack6-2026-11-30-5-29",
@@ -4351,7 +4531,7 @@
     "note": "zzgl. 1,50 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-lidl-lidl-hofener-strasse-126-stuttgart-pack6-2026-11-30-5-29",
@@ -4373,7 +4553,7 @@
     "note": "zzgl. 1,50 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-lidl-lidl-marienstrasse-12-stuttgart-pack6-2026-11-30-5-29",
@@ -4395,7 +4575,7 @@
     "note": "zzgl. 1,50 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-lidl-lidl-osterbronnstrasse-50-stuttgart-pack6-2026-11-30-5-29",
@@ -4417,7 +4597,7 @@
     "note": "zzgl. 1,50 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-lidl-lidl-pforzheimer-strasse-338-342-stuttgart-pack6-2026-11-30-5-29",
@@ -4439,7 +4619,7 @@
     "note": "zzgl. 1,50 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-lidl-lidl-rosensteinstrasse-55-stuttgart-pack6-2026-11-30-5-29",
@@ -4461,7 +4641,7 @@
     "note": "zzgl. 1,50 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-lidl-lidl-schwabstrasse-91-stuttgart-pack6-2026-11-30-5-29",
@@ -4483,7 +4663,7 @@
     "note": "zzgl. 1,50 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-lidl-lidl-stuttgarter-strasse-32-stuttgart-pack6-2026-11-30-5-29",
@@ -4505,7 +4685,7 @@
     "note": "zzgl. 1,50 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-lidl-lidl-unter-dem-birkenkopf-19-stuttgart-pack6-2026-11-30-5-29",
@@ -4527,7 +4707,7 @@
     "note": "zzgl. 1,50 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-lidl-lidl-vaihinger-strasse-115-stuttgart-pack6-2026-11-30-5-29",
@@ -4549,7 +4729,7 @@
     "note": "zzgl. 1,50 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-lidl-lidl-wildunger-strasse-4-stuttgart-pack6-2026-11-30-5-29",
@@ -4571,7 +4751,7 @@
     "note": "zzgl. 1,50 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-marktkauf-region-single-2026-11-30-0-99",
@@ -4591,7 +4771,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-aldinger-strasse-54-stuttgart-single-2026-11-30-1-39",
@@ -4613,7 +4793,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-aldinger-strasse-54-stuttgart-pack4-2026-11-30-6-36",
@@ -4635,7 +4815,7 @@
     "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-aldinger-strasse-54-stuttgart-pack6-2026-11-30-9-54",
@@ -4657,7 +4837,7 @@
     "note": "Preis je Dose beim Kauf im 6er-Pack · zzgl. Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-biklenstrasse-10-stuttgart-single-2026-11-30-1-39",
@@ -4679,7 +4859,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-biklenstrasse-10-stuttgart-pack4-2026-11-30-6-36",
@@ -4701,7 +4881,7 @@
     "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-biklenstrasse-10-stuttgart-pack6-2026-11-30-9-54",
@@ -4723,7 +4903,7 @@
     "note": "Preis je Dose beim Kauf im 6er-Pack · zzgl. Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-boeblinger-strasse-222-stuttgart-single-2026-11-30-1-39",
@@ -4745,7 +4925,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-boeblinger-strasse-222-stuttgart-pack4-2026-11-30-6-36",
@@ -4767,7 +4947,7 @@
     "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-boeblinger-strasse-222-stuttgart-pack6-2026-11-30-9-54",
@@ -4789,7 +4969,7 @@
     "note": "Preis je Dose beim Kauf im 6er-Pack · zzgl. Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-dr-steinheil-weg-4-stuttgart-single-2026-11-30-1-39",
@@ -4811,7 +4991,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-dr-steinheil-weg-4-stuttgart-pack4-2026-11-30-6-36",
@@ -4833,7 +5013,7 @@
     "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-dr-steinheil-weg-4-stuttgart-pack6-2026-11-30-9-54",
@@ -4855,7 +5035,7 @@
     "note": "Preis je Dose beim Kauf im 6er-Pack · zzgl. Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-elwertstrasse-stuttgart-single-2026-11-30-1-39",
@@ -4877,7 +5057,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-elwertstrasse-stuttgart-pack4-2026-11-30-6-36",
@@ -4899,7 +5079,7 @@
     "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-elwertstrasse-stuttgart-pack6-2026-11-30-9-54",
@@ -4921,7 +5101,7 @@
     "note": "Preis je Dose beim Kauf im 6er-Pack · zzgl. Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-filderhauptstrasse-49-stuttgart-single-2026-11-30-1-39",
@@ -4943,7 +5123,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-filderhauptstrasse-49-stuttgart-pack4-2026-11-30-6-36",
@@ -4965,7 +5145,7 @@
     "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-filderhauptstrasse-49-stuttgart-pack6-2026-11-30-9-54",
@@ -4987,7 +5167,7 @@
     "note": "Preis je Dose beim Kauf im 6er-Pack · zzgl. Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-freihofstrasse-6-stuttgart-single-2026-11-30-1-39",
@@ -5009,7 +5189,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-freihofstrasse-6-stuttgart-pack4-2026-11-30-6-36",
@@ -5031,7 +5211,7 @@
     "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-freihofstrasse-6-stuttgart-pack6-2026-11-30-9-54",
@@ -5053,7 +5233,7 @@
     "note": "Preis je Dose beim Kauf im 6er-Pack · zzgl. Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-heusteigstrasse-105-stuttgart-single-2026-11-30-1-39",
@@ -5075,7 +5255,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-heusteigstrasse-105-stuttgart-pack4-2026-11-30-6-36",
@@ -5097,7 +5277,7 @@
     "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-heusteigstrasse-105-stuttgart-pack6-2026-11-30-9-54",
@@ -5119,7 +5299,7 @@
     "note": "Preis je Dose beim Kauf im 6er-Pack · zzgl. Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-hohewartstrasse-stuttgart-single-2026-11-30-1-39",
@@ -5141,7 +5321,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-hohewartstrasse-stuttgart-pack4-2026-11-30-6-36",
@@ -5163,7 +5343,7 @@
     "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-hohewartstrasse-stuttgart-pack6-2026-11-30-9-54",
@@ -5185,7 +5365,7 @@
     "note": "Preis je Dose beim Kauf im 6er-Pack · zzgl. Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-kornbergstrasse-15-stuttgart-single-2026-11-30-1-39",
@@ -5207,7 +5387,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-kornbergstrasse-15-stuttgart-pack4-2026-11-30-6-36",
@@ -5229,7 +5409,7 @@
     "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-kornbergstrasse-15-stuttgart-pack6-2026-11-30-9-54",
@@ -5251,7 +5431,7 @@
     "note": "Preis je Dose beim Kauf im 6er-Pack · zzgl. Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-leharstrasse-5-stuttgart-single-2026-11-30-1-39",
@@ -5273,7 +5453,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-leharstrasse-5-stuttgart-pack4-2026-11-30-6-36",
@@ -5295,7 +5475,7 @@
     "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-leharstrasse-5-stuttgart-pack6-2026-11-30-9-54",
@@ -5317,7 +5497,7 @@
     "note": "Preis je Dose beim Kauf im 6er-Pack · zzgl. Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-meluner-strasse-2-6-stuttgart-single-2026-11-30-1-39",
@@ -5339,7 +5519,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-meluner-strasse-2-6-stuttgart-pack4-2026-11-30-6-36",
@@ -5361,7 +5541,7 @@
     "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-meluner-strasse-2-6-stuttgart-pack6-2026-11-30-9-54",
@@ -5383,7 +5563,7 @@
     "note": "Preis je Dose beim Kauf im 6er-Pack · zzgl. Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-memmingerstrasse-20-stuttgart-single-2026-11-30-1-39",
@@ -5405,7 +5585,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-memmingerstrasse-20-stuttgart-pack4-2026-11-30-6-36",
@@ -5427,7 +5607,7 @@
     "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-memmingerstrasse-20-stuttgart-pack6-2026-11-30-9-54",
@@ -5449,7 +5629,7 @@
     "note": "Preis je Dose beim Kauf im 6er-Pack · zzgl. Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-nagoldstrasse-55-stuttgart-single-2026-11-30-1-39",
@@ -5471,7 +5651,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-nagoldstrasse-55-stuttgart-pack4-2026-11-30-6-36",
@@ -5493,7 +5673,7 @@
     "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-nagoldstrasse-55-stuttgart-pack6-2026-11-30-9-54",
@@ -5515,7 +5695,7 @@
     "note": "Preis je Dose beim Kauf im 6er-Pack · zzgl. Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-schemppstrasse-83-stuttgart-single-2026-11-30-1-39",
@@ -5537,7 +5717,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-schemppstrasse-83-stuttgart-pack4-2026-11-30-6-36",
@@ -5559,7 +5739,7 @@
     "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-schemppstrasse-83-stuttgart-pack6-2026-11-30-9-54",
@@ -5581,7 +5761,7 @@
     "note": "Preis je Dose beim Kauf im 6er-Pack · zzgl. Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-thomas-mann-strasse-9-stuttgart-single-2026-11-30-1-39",
@@ -5603,7 +5783,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-thomas-mann-strasse-9-stuttgart-pack4-2026-11-30-6-36",
@@ -5625,7 +5805,7 @@
     "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-netto-netto-thomas-mann-strasse-9-stuttgart-pack6-2026-11-30-9-54",
@@ -5647,7 +5827,7 @@
     "note": "Preis je Dose beim Kauf im 6er-Pack · zzgl. Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-rewe-rewe-freihofstrasse-22-24-stuttgart-single-2026-11-30-0-99",
@@ -5669,7 +5849,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-rewe-rewe-ulmer-strasse-296-stuttgart-single-2026-11-30-0-99",
@@ -5691,7 +5871,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-rewe-rewe-ostendstrasse-90-stuttgart-single-2026-11-30-0-99",
@@ -5713,7 +5893,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-rewe-rewe-badstrasse-11-stuttgart-single-2026-11-30-0-99",
@@ -5735,7 +5915,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-rewe-rewe-naststrasse-17-stuttgart-single-2026-11-30-0-99",
@@ -5757,7 +5937,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-rewe-rewe-breitscheidstrasse-10-stuttgart-single-2026-11-30-0-99",
@@ -5779,7 +5959,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-rewe-rewe-burgunderstrasse-32-stuttgart-single-2026-11-30-0-99",
@@ -5801,7 +5981,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-rewe-rewe-vaihinger-strasse-49-stuttgart-single-2026-11-30-0-99",
@@ -5823,7 +6003,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-rewe-rewe-epplestrasse-40-44-stuttgart-single-2026-11-30-0-99",
@@ -5845,7 +6025,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-rewe-rewe-hauptstaetter-strasse-147-stuttgart-single-2026-11-30-0-99",
@@ -5867,7 +6047,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-rewe-rewe-industriestrasse-5-stuttgart-single-2026-11-30-0-99",
@@ -5889,7 +6069,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-rewe-rewe-kronenstrasse-7-stuttgart-single-2026-11-30-0-99",
@@ -5911,7 +6091,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-rewe-rewe-loewen-markt-5-stuttgart-single-2026-11-30-0-99",
@@ -5933,7 +6113,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-rewe-rewe-marienplatz-8-10-stuttgart-single-2026-11-30-0-99",
@@ -5955,7 +6135,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-rewe-rewe-olgastrasse-86-stuttgart-single-2026-11-30-0-99",
@@ -5977,7 +6157,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-rewe-rewe-ostendstrasse-75-stuttgart-single-2026-11-30-0-99",
@@ -5999,7 +6179,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-rewe-rewe-otto-hirsch-bruecken-17-stuttgart-single-2026-11-30-0-99",
@@ -6021,7 +6201,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-rewe-rewe-rotebuehlplatz-21-25-stuttgart-single-2026-11-30-0-99",
@@ -6043,7 +6223,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-rewe-rewe-rotenwaldstrasse-stuttgart-single-2026-11-30-0-99",
@@ -6065,7 +6245,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-rewe-rewe-rueckertstrasse-7-stuttgart-single-2026-11-30-0-99",
@@ -6087,7 +6267,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-rewe-rewe-schwabstrasse-43-stuttgart-single-2026-11-30-0-99",
@@ -6109,7 +6289,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-rewe-rewe-sontheimer-strasse-10-stuttgart-single-2026-11-30-0-99",
@@ -6131,7 +6311,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-rewe-rewe-sophie-tschorn-strasse-4-stuttgart-single-2026-11-30-0-99",
@@ -6153,7 +6333,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-rewe-rewe-unterlaender-strasse-49-stuttgart-single-2026-11-30-0-99",
@@ -6175,7 +6355,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-rossmann-rossmann-adalbert-stifter-strasse-101-stuttgart-single-2026-11-30-0-99",
@@ -6197,7 +6377,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-rossmann-rossmann-badstrasse-9-stuttgart-single-2026-11-30-0-99",
@@ -6219,7 +6399,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-rossmann-rossmann-bahnhofstrasse-30-stuttgart-single-2026-11-30-0-99",
@@ -6241,7 +6421,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-rossmann-rossmann-leharstrasse-5-stuttgart-single-2026-11-30-0-99",
@@ -6263,7 +6443,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-rossmann-rossmann-ludwigsburger-strasse-127-129-stuttgart-single-2026-11-30-0-99",
@@ -6285,7 +6465,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "stuttgart-rossmann-rossmann-tunnelstrasse-2-stuttgart-single-2026-11-30-0-99",
@@ -6307,7 +6487,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "tengen-edeka-edeka-marktstrasse-9-tengen-single-2026-11-30-0-99",
@@ -6329,7 +6509,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "tengen-lidl-region-pack6-2026-11-30-5-29",
@@ -6349,7 +6529,7 @@
     "note": "zzgl. 1,50 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "tengen-netto-region-single-2026-11-30-1-39",
@@ -6369,7 +6549,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "tengen-netto-region-pack4-2026-11-30-6-36",
@@ -6389,7 +6569,7 @@
     "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "tengen-netto-region-pack6-2026-11-30-9-54",
@@ -6409,7 +6589,7 @@
     "note": "Preis je Dose beim Kauf im 6er-Pack · zzgl. Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "tengen-rossmann-region-single-2026-11-30-0-99",
@@ -6429,7 +6609,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "volkertshausen-edeka-edeka-baerenloh-2-volkertshausen-single-2026-11-30-0-99",
@@ -6451,7 +6631,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "volkertshausen-lidl-region-pack6-2026-11-30-5-29",
@@ -6471,7 +6651,7 @@
     "note": "zzgl. 1,50 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "volkertshausen-netto-region-single-2026-11-30-1-39",
@@ -6491,7 +6671,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "volkertshausen-netto-region-pack4-2026-11-30-6-36",
@@ -6511,7 +6691,7 @@
     "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "volkertshausen-netto-region-pack6-2026-11-30-9-54",
@@ -6531,7 +6711,7 @@
     "note": "Preis je Dose beim Kauf im 6er-Pack · zzgl. Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
   },
   {
     "id": "volkertshausen-rossmann-region-single-2026-11-30-0-99",
@@ -6551,6 +6731,26 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-11-29T14:08:11Z"
+    "lastUpdated": "2026-11-30T14:19:30Z"
+  },
+  {
+    "id": "volkertshausen-trinkgut-region-single-2026-11-30-0-99",
+    "city": "volkertshausen",
+    "store": "Trinkgut",
+    "chain": "Trinkgut",
+    "address": "Filiale im Raum Volkertshausen",
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.25,
+    "price": 0.99,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-11-30",
+    "validTo": "2026-12-05",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-11-30T14:19:30Z"
   }
 ]
