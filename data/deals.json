@@ -11,13 +11,13 @@
     "volumeLiters": 0.5,
     "price": 0.88,
     "pricePerUnit": 0.88,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "aach-lidl-region-single-2026-12-07-0-75",
@@ -37,7 +37,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "aach-lidl-region-single-2026-12-10-0-75",
@@ -57,7 +57,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "aach-netto-netto-singener-strasse-16-aach-single-2026-12-07-0-99",
@@ -73,13 +73,13 @@
     "volumeLiters": 0.5,
     "price": 0.99,
     "pricePerUnit": 0.99,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "aach-penny-region-single-2026-12-07-0-88",
@@ -99,7 +99,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "allensbach-kaufland-region-single-2026-12-07-0-88",
@@ -113,13 +113,13 @@
     "volumeLiters": 0.5,
     "price": 0.88,
     "pricePerUnit": 0.88,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "allensbach-lidl-region-single-2026-12-07-0-75",
@@ -139,7 +139,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "allensbach-lidl-region-single-2026-12-10-0-75",
@@ -159,7 +159,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "allensbach-nahkauf-region-single-2026-12-07-0-89",
@@ -186,7 +186,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "allensbach-netto-netto-konstanzer-strasse-13-allensbach-single-2026-12-07-0-99",
@@ -202,13 +202,13 @@
     "volumeLiters": 0.5,
     "price": 0.99,
     "pricePerUnit": 0.99,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "allensbach-penny-region-single-2026-12-07-0-88",
@@ -228,7 +228,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "allensbach-penny-region-single-2026-12-10-0-99",
@@ -255,7 +255,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "bodman-ludwigshafen-kaufland-region-single-2026-12-07-0-88",
@@ -269,13 +269,13 @@
     "volumeLiters": 0.5,
     "price": 0.88,
     "pricePerUnit": 0.88,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "bodman-ludwigshafen-lidl-region-single-2026-12-07-0-75",
@@ -295,7 +295,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "bodman-ludwigshafen-lidl-region-single-2026-12-10-0-75",
@@ -315,7 +315,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "bodman-ludwigshafen-netto-region-single-2026-12-07-0-99",
@@ -329,13 +329,13 @@
     "volumeLiters": 0.5,
     "price": 0.99,
     "pricePerUnit": 0.99,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "bodman-ludwigshafen-penny-penny-breite-12-bodman-ludwigshafen-single-2026-12-07-0-88",
@@ -357,7 +357,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "bodman-ludwigshafen-penny-penny-breite-12-bodman-ludwigshafen-single-2026-12-10-0-99",
@@ -386,7 +386,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "bodman-ludwigshafen-rewe-region-single-2026-12-07-0-89",
@@ -413,7 +413,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "engen-kaufland-region-single-2026-12-07-0-88",
@@ -427,13 +427,13 @@
     "volumeLiters": 0.5,
     "price": 0.88,
     "pricePerUnit": 0.88,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "engen-lidl-lidl-hegaustrasse-3-engen-single-2026-12-07-0-75",
@@ -455,7 +455,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "engen-lidl-lidl-hegaustrasse-3-engen-single-2026-12-10-0-75",
@@ -477,7 +477,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "engen-netto-netto-breitestrasse-12-engen-single-2026-12-07-0-99",
@@ -493,13 +493,13 @@
     "volumeLiters": 0.5,
     "price": 0.99,
     "pricePerUnit": 0.99,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "engen-penny-region-single-2026-12-07-0-88",
@@ -519,7 +519,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "engen-penny-region-single-2026-12-10-0-99",
@@ -546,7 +546,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "gailingen-am-hochrhein-kaufland-region-single-2026-12-07-0-88",
@@ -560,13 +560,13 @@
     "volumeLiters": 0.5,
     "price": 0.88,
     "pricePerUnit": 0.88,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "gailingen-am-hochrhein-lidl-lidl-im-rheinauer-7-gailingen-am-hochrhein-single-2026-12-07-0-75",
@@ -588,7 +588,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "gailingen-am-hochrhein-lidl-lidl-im-rheinauer-7-gailingen-am-hochrhein-single-2026-12-10-0-75",
@@ -610,7 +610,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "gailingen-am-hochrhein-netto-region-single-2026-12-07-0-99",
@@ -624,13 +624,13 @@
     "volumeLiters": 0.5,
     "price": 0.99,
     "pricePerUnit": 0.99,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "gailingen-am-hochrhein-penny-region-single-2026-12-07-0-88",
@@ -650,7 +650,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "gailingen-am-hochrhein-penny-region-single-2026-12-10-0-99",
@@ -677,7 +677,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "gailingen-am-hochrhein-rewe-region-single-2026-12-07-0-89",
@@ -704,7 +704,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "gottmadingen-kaufland-region-single-2026-12-07-0-88",
@@ -718,13 +718,13 @@
     "volumeLiters": 0.5,
     "price": 0.88,
     "pricePerUnit": 0.88,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "gottmadingen-lidl-lidl-hauptstrasse-5-gottmadingen-single-2026-12-07-0-75",
@@ -746,7 +746,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "gottmadingen-lidl-lidl-hauptstrasse-5-gottmadingen-single-2026-12-10-0-75",
@@ -768,7 +768,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "gottmadingen-lidl-lidl-stockenweg-4-gottmadingen-single-2026-12-07-0-75",
@@ -790,7 +790,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "gottmadingen-lidl-lidl-stockenweg-4-gottmadingen-single-2026-12-10-0-75",
@@ -812,7 +812,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "gottmadingen-netto-region-single-2026-12-07-0-99",
@@ -826,13 +826,13 @@
     "volumeLiters": 0.5,
     "price": 0.99,
     "pricePerUnit": 0.99,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "gottmadingen-penny-region-single-2026-12-07-0-88",
@@ -852,7 +852,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "gottmadingen-penny-region-single-2026-12-10-0-99",
@@ -879,7 +879,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "gottmadingen-rewe-rewe-hauptstrasse-7-1-gottmadingen-single-2026-12-07-0-89",
@@ -908,7 +908,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "hilzingen-kaufland-region-single-2026-12-07-0-88",
@@ -922,13 +922,13 @@
     "volumeLiters": 0.5,
     "price": 0.88,
     "pricePerUnit": 0.88,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "hilzingen-lidl-region-single-2026-12-07-0-75",
@@ -948,7 +948,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "hilzingen-lidl-region-single-2026-12-10-0-75",
@@ -968,7 +968,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "hilzingen-netto-netto-bruehlstrasse-5-hilzingen-single-2026-12-07-0-99",
@@ -984,13 +984,13 @@
     "volumeLiters": 0.5,
     "price": 0.99,
     "pricePerUnit": 0.99,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "hilzingen-penny-region-single-2026-12-07-0-88",
@@ -1010,7 +1010,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "hilzingen-penny-region-single-2026-12-10-0-99",
@@ -1037,7 +1037,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "hilzingen-rewe-region-single-2026-12-07-0-89",
@@ -1064,7 +1064,27 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
+  },
+  {
+    "id": "hohenfels-kaufland-region-single-2026-12-07-0-88",
+    "city": "hohenfels",
+    "store": "Kaufland",
+    "chain": "Kaufland",
+    "address": "Filiale im Raum Hohenfels",
+    "product": "Monster Energy",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.5,
+    "price": 0.88,
+    "pricePerUnit": 0.88,
+    "regularPrice": 1.59,
+    "validFrom": "2026-12-07",
+    "validTo": "2026-12-12",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Monster",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "hohenfels-lidl-region-single-2026-12-07-0-75",
@@ -1084,7 +1104,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "hohenfels-lidl-region-single-2026-12-10-0-75",
@@ -1104,7 +1124,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "hohenfels-nahkauf-nahkauf-hauptstrasse-40-hohenfels-single-2026-12-07-0-89",
@@ -1133,7 +1153,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "hohenfels-netto-region-single-2026-12-07-0-99",
@@ -1147,13 +1167,13 @@
     "volumeLiters": 0.5,
     "price": 0.99,
     "pricePerUnit": 0.99,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "hohenfels-penny-region-single-2026-12-07-0-88",
@@ -1173,7 +1193,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "konstanz-kaufland-kaufland-carl-benz-strasse-22-konstanz-single-2026-12-07-0-88",
@@ -1189,13 +1209,13 @@
     "volumeLiters": 0.5,
     "price": 0.88,
     "pricePerUnit": 0.88,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "konstanz-kaufland-kaufland-zaehringerplatz-9-konstanz-single-2026-12-07-0-88",
@@ -1211,13 +1231,13 @@
     "volumeLiters": 0.5,
     "price": 0.88,
     "pricePerUnit": 0.88,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "konstanz-lidl-lidl-kreuzlinger-strasse-konstanz-single-2026-12-07-0-75",
@@ -1239,7 +1259,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "konstanz-lidl-lidl-kreuzlinger-strasse-konstanz-single-2026-12-10-0-75",
@@ -1261,7 +1281,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "konstanz-lidl-lidl-max-stromeyer-strasse-15-konstanz-single-2026-12-07-0-75",
@@ -1283,7 +1303,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "konstanz-lidl-lidl-max-stromeyer-strasse-15-konstanz-single-2026-12-10-0-75",
@@ -1305,7 +1325,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "konstanz-netto-netto-sepp-biehler-strasse-1-konstanz-single-2026-12-07-0-99",
@@ -1321,13 +1341,13 @@
     "volumeLiters": 0.5,
     "price": 0.99,
     "pricePerUnit": 0.99,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "konstanz-netto-netto-wendelsbergstrasse-4-konstanz-single-2026-12-07-0-99",
@@ -1343,13 +1363,13 @@
     "volumeLiters": 0.5,
     "price": 0.99,
     "pricePerUnit": 0.99,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "konstanz-penny-penny-mainaustrasse-konstanz-single-2026-12-07-0-88",
@@ -1371,7 +1391,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "konstanz-penny-penny-mainaustrasse-konstanz-single-2026-12-10-0-99",
@@ -1400,7 +1420,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "konstanz-penny-penny-sonnenbuehlstrasse-98-konstanz-single-2026-12-07-0-88",
@@ -1422,7 +1442,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "konstanz-penny-penny-sonnenbuehlstrasse-98-konstanz-single-2026-12-10-0-99",
@@ -1451,7 +1471,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "konstanz-penny-penny-stifterstrasse-65-konstanz-single-2026-12-07-0-88",
@@ -1473,7 +1493,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "konstanz-penny-penny-stifterstrasse-65-konstanz-single-2026-12-10-0-99",
@@ -1502,7 +1522,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "konstanz-penny-penny-wollmatinger-strasse-22-konstanz-single-2026-12-07-0-88",
@@ -1524,7 +1544,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "konstanz-penny-penny-wollmatinger-strasse-22-konstanz-single-2026-12-10-0-99",
@@ -1553,7 +1573,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "konstanz-rewe-rewe-max-stromeyer-strasse-55-konstanz-single-2026-12-07-0-89",
@@ -1582,7 +1602,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "konstanz-rewe-rewe-schneckenburgstrasse-3-konstanz-single-2026-12-07-0-89",
@@ -1611,7 +1631,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "leonberg-kaufland-kaufland-roemerstrasse-34-leonberg-single-2026-12-07-0-88",
@@ -1627,13 +1647,13 @@
     "volumeLiters": 0.5,
     "price": 0.88,
     "pricePerUnit": 0.88,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "leonberg-lidl-lidl-ditzinger-strasse-79-leonberg-single-2026-12-07-0-75",
@@ -1655,7 +1675,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "leonberg-lidl-lidl-ditzinger-strasse-79-leonberg-single-2026-12-10-0-75",
@@ -1677,7 +1697,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "leonberg-lidl-lidl-glemseckstrasse-65-leonberg-single-2026-12-07-0-75",
@@ -1699,7 +1719,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "leonberg-lidl-lidl-glemseckstrasse-65-leonberg-single-2026-12-10-0-75",
@@ -1721,7 +1741,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "leonberg-netto-netto-wilhelmstrasse-13-leonberg-single-2026-12-07-0-99",
@@ -1737,13 +1757,13 @@
     "volumeLiters": 0.5,
     "price": 0.99,
     "pricePerUnit": 0.99,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "leonberg-penny-region-single-2026-12-07-0-88",
@@ -1763,7 +1783,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "leonberg-penny-region-single-2026-12-10-0-99",
@@ -1790,7 +1810,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "leonberg-rewe-rewe-roemerstrasse-25-leonberg-single-2026-12-07-0-89",
@@ -1819,7 +1839,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "moos-kaufland-region-single-2026-12-07-0-88",
@@ -1833,13 +1853,13 @@
     "volumeLiters": 0.5,
     "price": 0.88,
     "pricePerUnit": 0.88,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "moos-lidl-region-single-2026-12-07-0-75",
@@ -1859,7 +1879,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "moos-lidl-region-single-2026-12-10-0-75",
@@ -1879,7 +1899,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "moos-nahkauf-region-single-2026-12-07-0-89",
@@ -1906,7 +1926,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "moos-netto-region-single-2026-12-07-0-99",
@@ -1920,13 +1940,13 @@
     "volumeLiters": 0.5,
     "price": 0.99,
     "pricePerUnit": 0.99,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "moos-penny-region-single-2026-12-07-0-88",
@@ -1946,7 +1966,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "moos-penny-region-single-2026-12-10-0-99",
@@ -1973,7 +1993,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "moos-rewe-region-single-2026-12-07-0-89",
@@ -2000,7 +2020,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "muehlhausen-ehingen-kaufland-region-single-2026-12-07-0-88",
@@ -2014,13 +2034,13 @@
     "volumeLiters": 0.5,
     "price": 0.88,
     "pricePerUnit": 0.88,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "muehlhausen-ehingen-lidl-region-single-2026-12-07-0-75",
@@ -2040,7 +2060,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "muehlhausen-ehingen-lidl-region-single-2026-12-10-0-75",
@@ -2060,7 +2080,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "muehlhausen-ehingen-netto-netto-hohenkraeher-bruehl-muehlhausen-ehingen-single-2026-12-07-0-99",
@@ -2076,13 +2096,13 @@
     "volumeLiters": 0.5,
     "price": 0.99,
     "pricePerUnit": 0.99,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "muehlhausen-ehingen-penny-region-single-2026-12-07-0-88",
@@ -2102,7 +2122,27 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
+  },
+  {
+    "id": "muehlhausen-ehingen-rewe-region-single-2026-12-07-0-89",
+    "city": "muehlhausen-ehingen",
+    "store": "Rewe",
+    "chain": "Rewe",
+    "address": "Filiale im Raum Mühlhausen-Ehingen",
+    "product": "Monster Energy (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.5,
+    "price": 0.89,
+    "pricePerUnit": 0.89,
+    "regularPrice": null,
+    "validFrom": "2026-12-07",
+    "validTo": "2026-12-12",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Monster",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "oehningen-kaufland-region-single-2026-12-07-0-88",
@@ -2116,13 +2156,13 @@
     "volumeLiters": 0.5,
     "price": 0.88,
     "pricePerUnit": 0.88,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "oehningen-lidl-lidl-hoeristrasse-3-oehningen-single-2026-12-07-0-75",
@@ -2144,7 +2184,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "oehningen-lidl-lidl-hoeristrasse-3-oehningen-single-2026-12-10-0-75",
@@ -2166,7 +2206,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "oehningen-netto-region-single-2026-12-07-0-99",
@@ -2180,13 +2220,13 @@
     "volumeLiters": 0.5,
     "price": 0.99,
     "pricePerUnit": 0.99,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "oehningen-penny-region-single-2026-12-07-0-88",
@@ -2206,7 +2246,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "oehningen-penny-region-single-2026-12-10-0-99",
@@ -2233,7 +2273,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "orsingen-nenzingen-kaufland-region-single-2026-12-07-0-88",
@@ -2247,13 +2287,13 @@
     "volumeLiters": 0.5,
     "price": 0.88,
     "pricePerUnit": 0.88,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "orsingen-nenzingen-lidl-region-single-2026-12-07-0-75",
@@ -2273,7 +2313,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "orsingen-nenzingen-lidl-region-single-2026-12-10-0-75",
@@ -2293,7 +2333,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "orsingen-nenzingen-netto-netto-am-alten-sportplatz-1-orsingen-nenzingen-single-2026-12-07-0-99",
@@ -2309,13 +2349,13 @@
     "volumeLiters": 0.5,
     "price": 0.99,
     "pricePerUnit": 0.99,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "orsingen-nenzingen-penny-region-single-2026-12-07-0-88",
@@ -2335,7 +2375,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "orsingen-nenzingen-penny-region-single-2026-12-10-0-99",
@@ -2362,7 +2402,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "radolfzell-am-bodensee-kaufland-kaufland-markthallenstrasse-1-radolfzell-am-bodensee-single-2026-12-07-0-88",
@@ -2378,13 +2418,13 @@
     "volumeLiters": 0.5,
     "price": 0.88,
     "pricePerUnit": 0.88,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "radolfzell-am-bodensee-lidl-lidl-lippenwiese-11-radolfzell-am-bodensee-single-2026-12-07-0-75",
@@ -2406,7 +2446,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "radolfzell-am-bodensee-lidl-lidl-lippenwiese-11-radolfzell-am-bodensee-single-2026-12-10-0-75",
@@ -2428,7 +2468,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "radolfzell-am-bodensee-nahkauf-nahkauf-konstanzer-strasse-26-radolfzell-am-bodensee-single-2026-12-07-0-89",
@@ -2457,7 +2497,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "radolfzell-am-bodensee-netto-netto-badener-strasse-32-radolfzell-am-bodensee-single-2026-12-07-0-99",
@@ -2473,13 +2513,13 @@
     "volumeLiters": 0.5,
     "price": 0.99,
     "pricePerUnit": 0.99,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "radolfzell-am-bodensee-penny-region-single-2026-12-07-0-88",
@@ -2499,7 +2539,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "radolfzell-am-bodensee-penny-region-single-2026-12-10-0-99",
@@ -2526,7 +2566,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "radolfzell-am-bodensee-rewe-rewe-boehringer-strasse-57-radolfzell-am-bodensee-single-2026-12-07-0-89",
@@ -2555,7 +2595,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "reichenau-kaufland-region-single-2026-12-07-0-88",
@@ -2569,13 +2609,13 @@
     "volumeLiters": 0.5,
     "price": 0.88,
     "pricePerUnit": 0.88,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "reichenau-lidl-lidl-am-wollmatinger-ried-2-reichenau-single-2026-12-07-0-75",
@@ -2597,7 +2637,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "reichenau-lidl-lidl-am-wollmatinger-ried-2-reichenau-single-2026-12-10-0-75",
@@ -2619,7 +2659,29 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
+  },
+  {
+    "id": "reichenau-nahkauf-nahkauf-am-voegelisberg-9-reichenau-single-2026-12-07-0-89",
+    "city": "reichenau",
+    "store": "Joe´s Nahkauf",
+    "chain": "Nahkauf",
+    "address": "Am Vögelisberg 9, 78479 Reichenau",
+    "lat": 47.694005,
+    "lon": 9.068558,
+    "product": "Monster Energy (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.5,
+    "price": 0.89,
+    "pricePerUnit": 0.89,
+    "regularPrice": null,
+    "validFrom": "2026-12-07",
+    "validTo": "2026-12-12",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Monster",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "reichenau-netto-region-single-2026-12-07-0-99",
@@ -2633,13 +2695,13 @@
     "volumeLiters": 0.5,
     "price": 0.99,
     "pricePerUnit": 0.99,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "reichenau-penny-region-single-2026-12-07-0-88",
@@ -2659,7 +2721,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "reichenau-penny-region-single-2026-12-10-0-99",
@@ -2686,7 +2748,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "reichenau-rewe-region-single-2026-12-07-0-89",
@@ -2713,7 +2775,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "rielasingen-worblingen-kaufland-region-single-2026-12-07-0-88",
@@ -2727,13 +2789,13 @@
     "volumeLiters": 0.5,
     "price": 0.88,
     "pricePerUnit": 0.88,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "rielasingen-worblingen-lidl-region-single-2026-12-07-0-75",
@@ -2753,7 +2815,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "rielasingen-worblingen-lidl-region-single-2026-12-10-0-75",
@@ -2773,7 +2835,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "rielasingen-worblingen-nahkauf-region-single-2026-12-07-0-89",
@@ -2800,7 +2862,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "rielasingen-worblingen-netto-netto-hauptstrasse-rielasingen-worblingen-single-2026-12-07-0-99",
@@ -2816,13 +2878,13 @@
     "volumeLiters": 0.5,
     "price": 0.99,
     "pricePerUnit": 0.99,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "rielasingen-worblingen-penny-penny-gaenseweide-10-rielasingen-worblingen-single-2026-12-07-0-88",
@@ -2844,7 +2906,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "rielasingen-worblingen-penny-penny-gaenseweide-10-rielasingen-worblingen-single-2026-12-10-0-99",
@@ -2873,7 +2935,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "rielasingen-worblingen-rewe-region-single-2026-12-07-0-89",
@@ -2900,7 +2962,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "singen-kaufland-kaufland-georg-fischer-strasse-15-singen-single-2026-12-07-0-88",
@@ -2916,13 +2978,13 @@
     "volumeLiters": 0.5,
     "price": 0.88,
     "pricePerUnit": 0.88,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "singen-lidl-lidl-heinrich-weber-platz-singen-single-2026-12-07-0-75",
@@ -2944,7 +3006,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "singen-lidl-lidl-heinrich-weber-platz-singen-single-2026-12-10-0-75",
@@ -2966,7 +3028,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "singen-lidl-lidl-rielasinger-strasse-singen-single-2026-12-07-0-75",
@@ -2988,7 +3050,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "singen-lidl-lidl-rielasinger-strasse-singen-single-2026-12-10-0-75",
@@ -3010,7 +3072,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "singen-nahkauf-nahkauf-uhlandstrasse-54-singen-single-2026-12-07-0-89",
@@ -3039,7 +3101,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "singen-netto-netto-hauptstrasse-rielasingen-worblingen-single-2026-12-07-0-99",
@@ -3055,13 +3117,13 @@
     "volumeLiters": 0.5,
     "price": 0.99,
     "pricePerUnit": 0.99,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "singen-penny-penny-gaenseweide-10-rielasingen-worblingen-single-2026-12-07-0-88",
@@ -3083,7 +3145,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "singen-penny-penny-gaenseweide-10-rielasingen-worblingen-single-2026-12-10-0-99",
@@ -3112,7 +3174,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "singen-rewe-rewe-forststrasse-14-singen-single-2026-12-07-0-89",
@@ -3141,7 +3203,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "singen-rewe-rewe-holzeckstrasse-2-singen-single-2026-12-07-0-89",
@@ -3170,7 +3232,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "singen-rewe-rewe-steisslinger-strasse-singen-single-2026-12-07-0-89",
@@ -3199,7 +3261,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "steisslingen-kaufland-region-single-2026-12-07-0-88",
@@ -3213,13 +3275,13 @@
     "volumeLiters": 0.5,
     "price": 0.88,
     "pricePerUnit": 0.88,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "steisslingen-lidl-region-single-2026-12-07-0-75",
@@ -3239,7 +3301,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "steisslingen-lidl-region-single-2026-12-10-0-75",
@@ -3259,7 +3321,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "steisslingen-netto-netto-singener-strasse-42a-steisslingen-single-2026-12-07-0-99",
@@ -3275,13 +3337,13 @@
     "volumeLiters": 0.5,
     "price": 0.99,
     "pricePerUnit": 0.99,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "steisslingen-penny-region-single-2026-12-07-0-88",
@@ -3301,7 +3363,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stockach-kaufland-region-single-2026-12-07-0-88",
@@ -3315,13 +3377,13 @@
     "volumeLiters": 0.5,
     "price": 0.88,
     "pricePerUnit": 0.88,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stockach-lidl-region-single-2026-12-07-0-75",
@@ -3341,7 +3403,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stockach-lidl-region-single-2026-12-10-0-75",
@@ -3361,7 +3423,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stockach-nahkauf-region-single-2026-12-07-0-89",
@@ -3388,7 +3450,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stockach-netto-region-single-2026-12-07-0-99",
@@ -3402,13 +3464,13 @@
     "volumeLiters": 0.5,
     "price": 0.99,
     "pricePerUnit": 0.99,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stockach-penny-region-single-2026-12-07-0-88",
@@ -3428,7 +3490,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stockach-penny-region-single-2026-12-10-0-99",
@@ -3455,7 +3517,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stockach-rewe-rewe-dillstrasse-2-stockach-single-2026-12-07-0-89",
@@ -3484,7 +3546,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stockach-rewe-rewe-oberdorfstrasse-stockach-single-2026-12-07-0-89",
@@ -3513,7 +3575,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-kaufland-kaufland-aldinger-strasse-70-stuttgart-single-2026-12-07-0-88",
@@ -3529,13 +3591,13 @@
     "volumeLiters": 0.5,
     "price": 0.88,
     "pricePerUnit": 0.88,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-kaufland-kaufland-augsburger-strasse-460-stuttgart-single-2026-12-07-0-88",
@@ -3551,13 +3613,13 @@
     "volumeLiters": 0.5,
     "price": 0.88,
     "pricePerUnit": 0.88,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-kaufland-kaufland-rembrandtstrasse-47-stuttgart-single-2026-12-07-0-88",
@@ -3573,13 +3635,13 @@
     "volumeLiters": 0.5,
     "price": 0.88,
     "pricePerUnit": 0.88,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-kaufland-kaufland-schwabenplatz-1-stuttgart-single-2026-12-07-0-88",
@@ -3595,13 +3657,13 @@
     "volumeLiters": 0.5,
     "price": 0.88,
     "pricePerUnit": 0.88,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-kaufland-kaufland-wildunger-strasse-2-4-stuttgart-single-2026-12-07-0-88",
@@ -3617,13 +3679,13 @@
     "volumeLiters": 0.5,
     "price": 0.88,
     "pricePerUnit": 0.88,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-lidl-lidl-adestrasse-30-stuttgart-single-2026-12-07-0-75",
@@ -3645,7 +3707,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-lidl-lidl-adestrasse-30-stuttgart-single-2026-12-10-0-75",
@@ -3667,7 +3729,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-lidl-lidl-blumenstrasse-18-20-stuttgart-single-2026-12-07-0-75",
@@ -3689,7 +3751,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-lidl-lidl-blumenstrasse-18-20-stuttgart-single-2026-12-10-0-75",
@@ -3711,7 +3773,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-lidl-lidl-bottroper-strasse-8a-stuttgart-single-2026-12-07-0-75",
@@ -3733,7 +3795,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-lidl-lidl-bottroper-strasse-8a-stuttgart-single-2026-12-10-0-75",
@@ -3755,7 +3817,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-lidl-lidl-gerlinger-strasse-96-stuttgart-single-2026-12-07-0-75",
@@ -3777,7 +3839,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-lidl-lidl-gerlinger-strasse-96-stuttgart-single-2026-12-10-0-75",
@@ -3799,7 +3861,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-lidl-lidl-griegstrasse-2-stuttgart-single-2026-12-07-0-75",
@@ -3821,7 +3883,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-lidl-lidl-griegstrasse-2-stuttgart-single-2026-12-10-0-75",
@@ -3843,7 +3905,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-lidl-lidl-hauptstaetter-strasse-111-stuttgart-single-2026-12-07-0-75",
@@ -3865,7 +3927,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-lidl-lidl-hauptstaetter-strasse-111-stuttgart-single-2026-12-10-0-75",
@@ -3887,7 +3949,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-lidl-lidl-heigelinstrasse-4-stuttgart-single-2026-12-07-0-75",
@@ -3909,7 +3971,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-lidl-lidl-heigelinstrasse-4-stuttgart-single-2026-12-10-0-75",
@@ -3931,7 +3993,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-lidl-lidl-heiligenwiesen-35-stuttgart-single-2026-12-07-0-75",
@@ -3953,7 +4015,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-lidl-lidl-heiligenwiesen-35-stuttgart-single-2026-12-10-0-75",
@@ -3975,7 +4037,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-lidl-lidl-hofener-strasse-126-stuttgart-single-2026-12-07-0-75",
@@ -3997,7 +4059,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-lidl-lidl-hofener-strasse-126-stuttgart-single-2026-12-10-0-75",
@@ -4019,7 +4081,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-lidl-lidl-marienstrasse-12-stuttgart-single-2026-12-07-0-75",
@@ -4041,7 +4103,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-lidl-lidl-marienstrasse-12-stuttgart-single-2026-12-10-0-75",
@@ -4063,7 +4125,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-lidl-lidl-osterbronnstrasse-50-stuttgart-single-2026-12-07-0-75",
@@ -4085,7 +4147,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-lidl-lidl-osterbronnstrasse-50-stuttgart-single-2026-12-10-0-75",
@@ -4107,7 +4169,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-lidl-lidl-pforzheimer-strasse-338-342-stuttgart-single-2026-12-07-0-75",
@@ -4129,7 +4191,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-lidl-lidl-pforzheimer-strasse-338-342-stuttgart-single-2026-12-10-0-75",
@@ -4151,7 +4213,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-lidl-lidl-rosensteinstrasse-55-stuttgart-single-2026-12-07-0-75",
@@ -4173,7 +4235,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-lidl-lidl-rosensteinstrasse-55-stuttgart-single-2026-12-10-0-75",
@@ -4195,7 +4257,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-lidl-lidl-schwabstrasse-91-stuttgart-single-2026-12-07-0-75",
@@ -4217,7 +4279,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-lidl-lidl-schwabstrasse-91-stuttgart-single-2026-12-10-0-75",
@@ -4239,7 +4301,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-lidl-lidl-stuttgarter-strasse-32-stuttgart-single-2026-12-07-0-75",
@@ -4261,7 +4323,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-lidl-lidl-stuttgarter-strasse-32-stuttgart-single-2026-12-10-0-75",
@@ -4283,7 +4345,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-lidl-lidl-unter-dem-birkenkopf-19-stuttgart-single-2026-12-07-0-75",
@@ -4305,7 +4367,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-lidl-lidl-unter-dem-birkenkopf-19-stuttgart-single-2026-12-10-0-75",
@@ -4327,7 +4389,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-lidl-lidl-vaihinger-strasse-115-stuttgart-single-2026-12-07-0-75",
@@ -4349,7 +4411,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-lidl-lidl-vaihinger-strasse-115-stuttgart-single-2026-12-10-0-75",
@@ -4371,7 +4433,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-lidl-lidl-wildunger-strasse-4-stuttgart-single-2026-12-07-0-75",
@@ -4393,7 +4455,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-lidl-lidl-wildunger-strasse-4-stuttgart-single-2026-12-10-0-75",
@@ -4415,7 +4477,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-netto-netto-aldinger-strasse-54-stuttgart-single-2026-12-07-0-99",
@@ -4431,13 +4493,13 @@
     "volumeLiters": 0.5,
     "price": 0.99,
     "pricePerUnit": 0.99,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-netto-netto-biklenstrasse-10-stuttgart-single-2026-12-07-0-99",
@@ -4453,13 +4515,13 @@
     "volumeLiters": 0.5,
     "price": 0.99,
     "pricePerUnit": 0.99,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-netto-netto-boeblinger-strasse-222-stuttgart-single-2026-12-07-0-99",
@@ -4475,13 +4537,13 @@
     "volumeLiters": 0.5,
     "price": 0.99,
     "pricePerUnit": 0.99,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-netto-netto-dr-steinheil-weg-4-stuttgart-single-2026-12-07-0-99",
@@ -4497,13 +4559,13 @@
     "volumeLiters": 0.5,
     "price": 0.99,
     "pricePerUnit": 0.99,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-netto-netto-elwertstrasse-stuttgart-single-2026-12-07-0-99",
@@ -4519,13 +4581,13 @@
     "volumeLiters": 0.5,
     "price": 0.99,
     "pricePerUnit": 0.99,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-netto-netto-filderhauptstrasse-49-stuttgart-single-2026-12-07-0-99",
@@ -4541,13 +4603,13 @@
     "volumeLiters": 0.5,
     "price": 0.99,
     "pricePerUnit": 0.99,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-netto-netto-freihofstrasse-6-stuttgart-single-2026-12-07-0-99",
@@ -4563,13 +4625,13 @@
     "volumeLiters": 0.5,
     "price": 0.99,
     "pricePerUnit": 0.99,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-netto-netto-heusteigstrasse-105-stuttgart-single-2026-12-07-0-99",
@@ -4585,13 +4647,13 @@
     "volumeLiters": 0.5,
     "price": 0.99,
     "pricePerUnit": 0.99,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-netto-netto-hohewartstrasse-stuttgart-single-2026-12-07-0-99",
@@ -4607,13 +4669,13 @@
     "volumeLiters": 0.5,
     "price": 0.99,
     "pricePerUnit": 0.99,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-netto-netto-kornbergstrasse-15-stuttgart-single-2026-12-07-0-99",
@@ -4629,13 +4691,13 @@
     "volumeLiters": 0.5,
     "price": 0.99,
     "pricePerUnit": 0.99,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-netto-netto-leharstrasse-5-stuttgart-single-2026-12-07-0-99",
@@ -4651,13 +4713,13 @@
     "volumeLiters": 0.5,
     "price": 0.99,
     "pricePerUnit": 0.99,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-netto-netto-meluner-strasse-2-6-stuttgart-single-2026-12-07-0-99",
@@ -4673,13 +4735,13 @@
     "volumeLiters": 0.5,
     "price": 0.99,
     "pricePerUnit": 0.99,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-netto-netto-memmingerstrasse-20-stuttgart-single-2026-12-07-0-99",
@@ -4695,13 +4757,13 @@
     "volumeLiters": 0.5,
     "price": 0.99,
     "pricePerUnit": 0.99,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-netto-netto-nagoldstrasse-55-stuttgart-single-2026-12-07-0-99",
@@ -4717,13 +4779,13 @@
     "volumeLiters": 0.5,
     "price": 0.99,
     "pricePerUnit": 0.99,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-netto-netto-schemppstrasse-83-stuttgart-single-2026-12-07-0-99",
@@ -4739,13 +4801,13 @@
     "volumeLiters": 0.5,
     "price": 0.99,
     "pricePerUnit": 0.99,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-netto-netto-thomas-mann-strasse-9-stuttgart-single-2026-12-07-0-99",
@@ -4761,13 +4823,13 @@
     "volumeLiters": 0.5,
     "price": 0.99,
     "pricePerUnit": 0.99,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-penny-penny-birkheckenstrasse-4-stuttgart-single-2026-12-07-0-88",
@@ -4789,7 +4851,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-penny-penny-birkheckenstrasse-4-stuttgart-single-2026-12-10-0-99",
@@ -4818,7 +4880,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-penny-penny-bottroper-strasse-16-stuttgart-single-2026-12-07-0-88",
@@ -4840,7 +4902,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-penny-penny-bottroper-strasse-16-stuttgart-single-2026-12-10-0-99",
@@ -4869,7 +4931,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-penny-penny-breitscheidstrasse-12-stuttgart-single-2026-12-07-0-88",
@@ -4891,7 +4953,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-penny-penny-breitscheidstrasse-12-stuttgart-single-2026-12-10-0-99",
@@ -4920,7 +4982,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-penny-penny-flamingoweg-stuttgart-single-2026-12-07-0-88",
@@ -4942,7 +5004,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-penny-penny-flamingoweg-stuttgart-single-2026-12-10-0-99",
@@ -4971,7 +5033,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-penny-penny-haldenrainstrasse-77-stuttgart-single-2026-12-07-0-88",
@@ -4993,7 +5055,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-penny-penny-haldenrainstrasse-77-stuttgart-single-2026-12-10-0-99",
@@ -5022,7 +5084,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-penny-penny-haussmannstrasse-103-stuttgart-single-2026-12-07-0-88",
@@ -5044,7 +5106,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-penny-penny-haussmannstrasse-103-stuttgart-single-2026-12-10-0-99",
@@ -5073,7 +5135,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-penny-penny-bildaeckerstrasse-stuttgart-single-2026-12-07-0-88",
@@ -5095,7 +5157,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-penny-penny-bildaeckerstrasse-stuttgart-single-2026-12-10-0-99",
@@ -5124,7 +5186,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-penny-penny-kleinknechtstrasse-stuttgart-single-2026-12-07-0-88",
@@ -5146,7 +5208,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-penny-penny-kleinknechtstrasse-stuttgart-single-2026-12-10-0-99",
@@ -5175,7 +5237,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-penny-penny-kroetenweg-3-stuttgart-single-2026-12-07-0-88",
@@ -5197,7 +5259,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-penny-penny-kroetenweg-3-stuttgart-single-2026-12-10-0-99",
@@ -5226,7 +5288,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-penny-penny-loewen-markt-5-stuttgart-single-2026-12-07-0-88",
@@ -5248,7 +5310,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-penny-penny-loewen-markt-5-stuttgart-single-2026-12-10-0-99",
@@ -5277,7 +5339,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-penny-penny-martha-schmidtmann-strasse-9-stuttgart-single-2026-12-07-0-88",
@@ -5299,7 +5361,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-penny-penny-martha-schmidtmann-strasse-9-stuttgart-single-2026-12-10-0-99",
@@ -5328,7 +5390,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-penny-penny-neckarstrasse-207-stuttgart-single-2026-12-07-0-88",
@@ -5350,7 +5412,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-penny-penny-neckarstrasse-207-stuttgart-single-2026-12-10-0-99",
@@ -5379,7 +5441,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-penny-penny-platz-am-alten-haus-stuttgart-single-2026-12-07-0-88",
@@ -5401,7 +5463,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-penny-penny-platz-am-alten-haus-stuttgart-single-2026-12-10-0-99",
@@ -5430,7 +5492,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-penny-penny-schwabstrasse-53-61-stuttgart-single-2026-12-07-0-88",
@@ -5452,7 +5514,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-penny-penny-schwabstrasse-53-61-stuttgart-single-2026-12-10-0-99",
@@ -5481,7 +5543,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-penny-penny-ulmer-strasse-205-stuttgart-single-2026-12-07-0-88",
@@ -5503,7 +5565,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-penny-penny-ulmer-strasse-205-stuttgart-single-2026-12-10-0-99",
@@ -5532,7 +5594,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-penny-penny-vera-vollmer-strasse-8-stuttgart-single-2026-12-07-0-88",
@@ -5554,7 +5616,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-penny-penny-vera-vollmer-strasse-8-stuttgart-single-2026-12-10-0-99",
@@ -5583,7 +5645,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-rewe-rewe-freihofstrasse-22-24-stuttgart-single-2026-12-07-0-89",
@@ -5612,7 +5674,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-rewe-rewe-ulmer-strasse-296-stuttgart-single-2026-12-07-0-89",
@@ -5641,7 +5703,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-rewe-rewe-ostendstrasse-90-stuttgart-single-2026-12-07-0-89",
@@ -5670,7 +5732,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-rewe-rewe-badstrasse-11-stuttgart-single-2026-12-07-0-89",
@@ -5699,7 +5761,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-rewe-rewe-naststrasse-17-stuttgart-single-2026-12-07-0-89",
@@ -5728,7 +5790,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-rewe-rewe-breitscheidstrasse-10-stuttgart-single-2026-12-07-0-89",
@@ -5757,7 +5819,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-rewe-rewe-burgunderstrasse-32-stuttgart-single-2026-12-07-0-89",
@@ -5786,7 +5848,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-rewe-rewe-vaihinger-strasse-49-stuttgart-single-2026-12-07-0-89",
@@ -5815,7 +5877,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-rewe-rewe-epplestrasse-40-44-stuttgart-single-2026-12-07-0-89",
@@ -5844,7 +5906,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-rewe-rewe-hauptstaetter-strasse-147-stuttgart-single-2026-12-07-0-89",
@@ -5873,7 +5935,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-rewe-rewe-industriestrasse-5-stuttgart-single-2026-12-07-0-89",
@@ -5902,7 +5964,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-rewe-rewe-kronenstrasse-7-stuttgart-single-2026-12-07-0-89",
@@ -5931,7 +5993,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-rewe-rewe-loewen-markt-5-stuttgart-single-2026-12-07-0-89",
@@ -5960,7 +6022,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-rewe-rewe-marienplatz-8-10-stuttgart-single-2026-12-07-0-89",
@@ -5989,7 +6051,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-rewe-rewe-olgastrasse-86-stuttgart-single-2026-12-07-0-89",
@@ -6018,7 +6080,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-rewe-rewe-ostendstrasse-75-stuttgart-single-2026-12-07-0-89",
@@ -6047,7 +6109,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-rewe-rewe-otto-hirsch-bruecken-17-stuttgart-single-2026-12-07-0-89",
@@ -6076,7 +6138,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-rewe-rewe-rotebuehlplatz-21-25-stuttgart-single-2026-12-07-0-89",
@@ -6105,7 +6167,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-rewe-rewe-rotenwaldstrasse-stuttgart-single-2026-12-07-0-89",
@@ -6134,7 +6196,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-rewe-rewe-rueckertstrasse-7-stuttgart-single-2026-12-07-0-89",
@@ -6163,7 +6225,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-rewe-rewe-schwabstrasse-43-stuttgart-single-2026-12-07-0-89",
@@ -6192,7 +6254,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-rewe-rewe-sontheimer-strasse-10-stuttgart-single-2026-12-07-0-89",
@@ -6221,7 +6283,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-rewe-rewe-sophie-tschorn-strasse-4-stuttgart-single-2026-12-07-0-89",
@@ -6250,7 +6312,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "stuttgart-rewe-rewe-unterlaender-strasse-49-stuttgart-single-2026-12-07-0-89",
@@ -6279,7 +6341,27 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
+  },
+  {
+    "id": "tengen-kaufland-region-single-2026-12-07-0-88",
+    "city": "tengen",
+    "store": "Kaufland",
+    "chain": "Kaufland",
+    "address": "Filiale im Raum Tengen",
+    "product": "Monster Energy",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.5,
+    "price": 0.88,
+    "pricePerUnit": 0.88,
+    "regularPrice": 1.59,
+    "validFrom": "2026-12-07",
+    "validTo": "2026-12-12",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Monster",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "tengen-lidl-region-single-2026-12-07-0-75",
@@ -6299,7 +6381,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "tengen-lidl-region-single-2026-12-10-0-75",
@@ -6319,7 +6401,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "tengen-netto-region-single-2026-12-07-0-99",
@@ -6333,13 +6415,13 @@
     "volumeLiters": 0.5,
     "price": 0.99,
     "pricePerUnit": 0.99,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "tengen-penny-region-single-2026-12-07-0-88",
@@ -6359,7 +6441,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "tengen-penny-region-single-2026-12-10-0-99",
@@ -6386,7 +6468,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "volkertshausen-kaufland-region-single-2026-12-07-0-88",
@@ -6400,13 +6482,13 @@
     "volumeLiters": 0.5,
     "price": 0.88,
     "pricePerUnit": 0.88,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "volkertshausen-lidl-region-single-2026-12-07-0-75",
@@ -6426,7 +6508,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "volkertshausen-lidl-region-single-2026-12-10-0-75",
@@ -6446,7 +6528,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "volkertshausen-netto-region-single-2026-12-07-0-99",
@@ -6460,13 +6542,13 @@
     "volumeLiters": 0.5,
     "price": 0.99,
     "pricePerUnit": 0.99,
-    "regularPrice": null,
+    "regularPrice": 1.59,
     "validFrom": "2026-12-07",
     "validTo": "2026-12-12",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   },
   {
     "id": "volkertshausen-penny-region-single-2026-12-07-0-88",
@@ -6486,6 +6568,6 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-06T12:28:37Z"
+    "lastUpdated": "2026-12-06T14:19:03Z"
   }
 ]
