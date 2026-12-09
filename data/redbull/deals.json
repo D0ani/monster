@@ -17,7 +17,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "aach-netto-netto-singener-strasse-16-aach-single-2026-12-07-0-99",
@@ -39,7 +39,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "aach-netto-netto-singener-strasse-16-aach-single-2026-12-10-0-99",
@@ -61,7 +61,29 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
+  },
+  {
+    "id": "allensbach-edeka-edeka-zum-riesenberg-5-allensbach-pack24-2026-12-10-20-40",
+    "city": "allensbach",
+    "store": "Edeka Baur",
+    "chain": "Edeka",
+    "address": "Zum Riesenberg 5, 78476 Allensbach",
+    "lat": 47.722814,
+    "lon": 9.072768,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack24",
+    "unitCount": 24,
+    "volumeLiters": 0.25,
+    "price": 20.4,
+    "pricePerUnit": 0.85,
+    "regularPrice": null,
+    "validFrom": "2026-12-10",
+    "validTo": "2026-12-16",
+    "note": "Preis je Dose beim Kauf im 24er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "allensbach-lidl-region-single-2026-12-14-0-99",
@@ -81,7 +103,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "allensbach-netto-netto-konstanzer-strasse-13-allensbach-single-2026-12-07-0-99",
@@ -103,7 +125,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "allensbach-netto-netto-konstanzer-strasse-13-allensbach-single-2026-12-10-0-99",
@@ -125,7 +147,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "bodman-ludwigshafen-lidl-region-single-2026-12-14-0-99",
@@ -145,7 +167,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "bodman-ludwigshafen-netto-region-single-2026-12-07-0-99",
@@ -165,7 +187,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "bodman-ludwigshafen-netto-region-single-2026-12-10-0-99",
@@ -185,7 +207,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "engen-lidl-lidl-hegaustrasse-3-engen-single-2026-12-14-0-99",
@@ -207,7 +229,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "engen-netto-netto-breitestrasse-12-engen-single-2026-12-07-0-99",
@@ -229,7 +251,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "engen-netto-netto-breitestrasse-12-engen-single-2026-12-10-0-99",
@@ -251,7 +273,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "gailingen-am-hochrhein-lidl-lidl-im-rheinauer-7-gailingen-am-hochrhein-single-2026-12-14-0-99",
@@ -273,7 +295,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "gailingen-am-hochrhein-netto-region-single-2026-12-07-0-99",
@@ -293,7 +315,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "gailingen-am-hochrhein-netto-region-single-2026-12-10-0-99",
@@ -313,7 +335,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "gottmadingen-lidl-lidl-hauptstrasse-5-gottmadingen-single-2026-12-14-0-99",
@@ -335,7 +357,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "gottmadingen-lidl-lidl-stockenweg-4-gottmadingen-single-2026-12-14-0-99",
@@ -357,7 +379,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "gottmadingen-netto-region-single-2026-12-07-0-99",
@@ -377,7 +399,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "gottmadingen-netto-region-single-2026-12-10-0-99",
@@ -397,7 +419,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "hilzingen-lidl-region-single-2026-12-14-0-99",
@@ -417,7 +439,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "hilzingen-netto-netto-bruehlstrasse-5-hilzingen-single-2026-12-07-0-99",
@@ -439,7 +461,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "hilzingen-netto-netto-bruehlstrasse-5-hilzingen-single-2026-12-10-0-99",
@@ -461,7 +483,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "hohenfels-lidl-region-single-2026-12-14-0-99",
@@ -481,7 +503,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "hohenfels-netto-region-single-2026-12-07-0-99",
@@ -501,7 +523,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "hohenfels-netto-region-single-2026-12-10-0-99",
@@ -521,7 +543,161 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
+  },
+  {
+    "id": "konstanz-edeka-edeka-riedstrasse-2-konstanz-pack24-2026-12-10-20-40",
+    "city": "konstanz",
+    "store": "EDEKA Baur",
+    "chain": "Edeka",
+    "address": "Riedstraße 2, 78467 Konstanz",
+    "lat": 47.687729,
+    "lon": 9.148081,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack24",
+    "unitCount": 24,
+    "volumeLiters": 0.25,
+    "price": 20.4,
+    "pricePerUnit": 0.85,
+    "regularPrice": null,
+    "validFrom": "2026-12-10",
+    "validTo": "2026-12-16",
+    "note": "Preis je Dose beim Kauf im 24er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-09T17:16:24Z"
+  },
+  {
+    "id": "konstanz-edeka-edeka-martin-schleyer-strasse-39-konstanz-pack24-2026-12-10-20-40",
+    "city": "konstanz",
+    "store": "EDEKA Baur",
+    "chain": "Edeka",
+    "address": "Martin-Schleyer-Straße 39, 78465 Konstanz",
+    "lat": 47.715296,
+    "lon": 9.171651,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack24",
+    "unitCount": 24,
+    "volumeLiters": 0.25,
+    "price": 20.4,
+    "pricePerUnit": 0.85,
+    "regularPrice": null,
+    "validFrom": "2026-12-10",
+    "validTo": "2026-12-16",
+    "note": "Preis je Dose beim Kauf im 24er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-09T17:16:24Z"
+  },
+  {
+    "id": "konstanz-edeka-edeka-bodanstrasse-20-konstanz-pack24-2026-12-10-20-40",
+    "city": "konstanz",
+    "store": "Edeka Bodanstraße",
+    "chain": "Edeka",
+    "address": "Bodanstraße 20, 78462 Konstanz",
+    "lat": 47.658351,
+    "lon": 9.174199,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack24",
+    "unitCount": 24,
+    "volumeLiters": 0.25,
+    "price": 20.4,
+    "pricePerUnit": 0.85,
+    "regularPrice": null,
+    "validFrom": "2026-12-10",
+    "validTo": "2026-12-16",
+    "note": "Preis je Dose beim Kauf im 24er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-09T17:16:24Z"
+  },
+  {
+    "id": "konstanz-edeka-edeka-reichenaustrasse-36-konstanz-pack24-2026-12-10-20-40",
+    "city": "konstanz",
+    "store": "Edeka Reichenaustraße",
+    "chain": "Edeka",
+    "address": "Reichenaustraße 36, 78467 Konstanz",
+    "lat": 47.672122,
+    "lon": 9.16757,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack24",
+    "unitCount": 24,
+    "volumeLiters": 0.25,
+    "price": 20.4,
+    "pricePerUnit": 0.85,
+    "regularPrice": null,
+    "validFrom": "2026-12-10",
+    "validTo": "2026-12-16",
+    "note": "Preis je Dose beim Kauf im 24er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-09T17:16:24Z"
+  },
+  {
+    "id": "konstanz-edeka-edeka-staader-strasse-2-konstanz-pack24-2026-12-10-20-40",
+    "city": "konstanz",
+    "store": "Edeka Staader Straße",
+    "chain": "Edeka",
+    "address": "Staader Straße 2, 78464 Konstanz",
+    "lat": 47.68063,
+    "lon": 9.202367,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack24",
+    "unitCount": 24,
+    "volumeLiters": 0.25,
+    "price": 20.4,
+    "pricePerUnit": 0.85,
+    "regularPrice": null,
+    "validFrom": "2026-12-10",
+    "validTo": "2026-12-16",
+    "note": "Preis je Dose beim Kauf im 24er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-09T17:16:24Z"
+  },
+  {
+    "id": "konstanz-edeka-edeka-gottlieber-strasse-34-konstanz-pack24-2026-12-10-20-40",
+    "city": "konstanz",
+    "store": "Edeka-Baur",
+    "chain": "Edeka",
+    "address": "Gottlieber Straße 34, 78462 Konstanz",
+    "lat": 47.662702,
+    "lon": 9.165439,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack24",
+    "unitCount": 24,
+    "volumeLiters": 0.25,
+    "price": 20.4,
+    "pricePerUnit": 0.85,
+    "regularPrice": null,
+    "validFrom": "2026-12-10",
+    "validTo": "2026-12-16",
+    "note": "Preis je Dose beim Kauf im 24er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-09T17:16:24Z"
+  },
+  {
+    "id": "konstanz-edeka-edeka-allensbacher-strasse-3-konstanz-pack24-2026-12-10-20-40",
+    "city": "konstanz",
+    "store": "Kaufhaus Okle",
+    "chain": "Edeka",
+    "address": "Allensbacher Straße 3, 78465 Konstanz",
+    "lat": 47.734108,
+    "lon": 9.11578,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack24",
+    "unitCount": 24,
+    "volumeLiters": 0.25,
+    "price": 20.4,
+    "pricePerUnit": 0.85,
+    "regularPrice": null,
+    "validFrom": "2026-12-10",
+    "validTo": "2026-12-16",
+    "note": "Preis je Dose beim Kauf im 24er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "konstanz-lidl-lidl-kreuzlinger-strasse-konstanz-single-2026-12-14-0-99",
@@ -543,7 +719,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "konstanz-lidl-lidl-max-stromeyer-strasse-15-konstanz-single-2026-12-14-0-99",
@@ -565,7 +741,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "konstanz-netto-netto-sepp-biehler-strasse-1-konstanz-single-2026-12-07-0-99",
@@ -587,7 +763,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "konstanz-netto-netto-sepp-biehler-strasse-1-konstanz-single-2026-12-10-0-99",
@@ -609,7 +785,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "konstanz-netto-netto-wendelsbergstrasse-4-konstanz-single-2026-12-07-0-99",
@@ -631,7 +807,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "konstanz-netto-netto-wendelsbergstrasse-4-konstanz-single-2026-12-10-0-99",
@@ -653,7 +829,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "leonberg-lidl-lidl-ditzinger-strasse-79-leonberg-single-2026-12-14-0-99",
@@ -675,7 +851,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "leonberg-lidl-lidl-glemseckstrasse-65-leonberg-single-2026-12-14-0-99",
@@ -697,7 +873,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "leonberg-netto-netto-wilhelmstrasse-13-leonberg-single-2026-12-07-0-99",
@@ -719,7 +895,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "leonberg-netto-netto-wilhelmstrasse-13-leonberg-single-2026-12-10-0-99",
@@ -741,7 +917,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "moos-lidl-region-single-2026-12-14-0-99",
@@ -761,7 +937,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "moos-netto-region-single-2026-12-07-0-99",
@@ -781,7 +957,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "moos-netto-region-single-2026-12-10-0-99",
@@ -801,7 +977,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "muehlhausen-ehingen-lidl-region-single-2026-12-14-0-99",
@@ -821,7 +997,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "muehlhausen-ehingen-netto-netto-hohenkraeher-bruehl-muehlhausen-ehingen-single-2026-12-07-0-99",
@@ -843,7 +1019,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "muehlhausen-ehingen-netto-netto-hohenkraeher-bruehl-muehlhausen-ehingen-single-2026-12-10-0-99",
@@ -865,7 +1041,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "oehningen-lidl-lidl-hoeristrasse-3-oehningen-single-2026-12-14-0-99",
@@ -887,7 +1063,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "oehningen-netto-region-single-2026-12-07-0-99",
@@ -907,7 +1083,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "oehningen-netto-region-single-2026-12-10-0-99",
@@ -927,7 +1103,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "orsingen-nenzingen-lidl-region-single-2026-12-14-0-99",
@@ -947,7 +1123,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "orsingen-nenzingen-netto-netto-am-alten-sportplatz-1-orsingen-nenzingen-single-2026-12-07-0-99",
@@ -969,7 +1145,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "orsingen-nenzingen-netto-netto-am-alten-sportplatz-1-orsingen-nenzingen-single-2026-12-10-0-99",
@@ -991,7 +1167,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "radolfzell-am-bodensee-lidl-lidl-lippenwiese-11-radolfzell-am-bodensee-single-2026-12-14-0-99",
@@ -1013,7 +1189,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "radolfzell-am-bodensee-netto-netto-badener-strasse-32-radolfzell-am-bodensee-single-2026-12-07-0-99",
@@ -1035,7 +1211,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "radolfzell-am-bodensee-netto-netto-badener-strasse-32-radolfzell-am-bodensee-single-2026-12-10-0-99",
@@ -1057,7 +1233,27 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
+  },
+  {
+    "id": "reichenau-edeka-region-pack24-2026-12-10-20-40",
+    "city": "reichenau",
+    "store": "Edeka",
+    "chain": "Edeka",
+    "address": "Filiale im Raum Reichenau",
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack24",
+    "unitCount": 24,
+    "volumeLiters": 0.25,
+    "price": 20.4,
+    "pricePerUnit": 0.85,
+    "regularPrice": null,
+    "validFrom": "2026-12-10",
+    "validTo": "2026-12-16",
+    "note": "Preis je Dose beim Kauf im 24er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "reichenau-lidl-lidl-am-wollmatinger-ried-2-reichenau-single-2026-12-14-0-99",
@@ -1079,7 +1275,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "reichenau-netto-region-single-2026-12-07-0-99",
@@ -1099,7 +1295,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "reichenau-netto-region-single-2026-12-10-0-99",
@@ -1119,7 +1315,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "rielasingen-worblingen-lidl-region-single-2026-12-14-0-99",
@@ -1139,7 +1335,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "rielasingen-worblingen-netto-netto-hauptstrasse-rielasingen-worblingen-single-2026-12-07-0-99",
@@ -1161,7 +1357,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "rielasingen-worblingen-netto-netto-hauptstrasse-rielasingen-worblingen-single-2026-12-10-0-99",
@@ -1183,7 +1379,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "singen-lidl-lidl-heinrich-weber-platz-singen-single-2026-12-14-0-99",
@@ -1205,7 +1401,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "singen-lidl-lidl-rielasinger-strasse-singen-single-2026-12-14-0-99",
@@ -1227,7 +1423,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "singen-netto-netto-hauptstrasse-rielasingen-worblingen-single-2026-12-07-0-99",
@@ -1249,7 +1445,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "singen-netto-netto-hauptstrasse-rielasingen-worblingen-single-2026-12-10-0-99",
@@ -1271,7 +1467,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "steisslingen-lidl-region-single-2026-12-14-0-99",
@@ -1291,7 +1487,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "steisslingen-netto-netto-singener-strasse-42a-steisslingen-single-2026-12-07-0-99",
@@ -1313,7 +1509,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "steisslingen-netto-netto-singener-strasse-42a-steisslingen-single-2026-12-10-0-99",
@@ -1335,7 +1531,51 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
+  },
+  {
+    "id": "stockach-edeka-edeka-zoznegger-strasse-23-stockach-pack24-2026-12-10-20-40",
+    "city": "stockach",
+    "store": "EDEKA Sulger",
+    "chain": "Edeka",
+    "address": "Zoznegger Straße 23, 78333 Stockach",
+    "lat": 47.856617,
+    "lon": 9.018066,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack24",
+    "unitCount": 24,
+    "volumeLiters": 0.25,
+    "price": 20.4,
+    "pricePerUnit": 0.85,
+    "regularPrice": null,
+    "validFrom": "2026-12-10",
+    "validTo": "2026-12-16",
+    "note": "Preis je Dose beim Kauf im 24er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-09T17:16:24Z"
+  },
+  {
+    "id": "stockach-edeka-edeka-bahnhofstrasse-10-stockach-pack24-2026-12-10-20-40",
+    "city": "stockach",
+    "store": "Edeka Bahnhofstraße",
+    "chain": "Edeka",
+    "address": "Bahnhofstraße 10, 78333 Stockach",
+    "lat": 47.850841,
+    "lon": 9.006542,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack24",
+    "unitCount": 24,
+    "volumeLiters": 0.25,
+    "price": 20.4,
+    "pricePerUnit": 0.85,
+    "regularPrice": null,
+    "validFrom": "2026-12-10",
+    "validTo": "2026-12-16",
+    "note": "Preis je Dose beim Kauf im 24er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stockach-lidl-region-single-2026-12-14-0-99",
@@ -1355,7 +1595,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stockach-netto-region-single-2026-12-07-0-99",
@@ -1375,7 +1615,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stockach-netto-region-single-2026-12-10-0-99",
@@ -1395,7 +1635,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-lidl-lidl-adestrasse-30-stuttgart-single-2026-12-14-0-99",
@@ -1417,7 +1657,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-lidl-lidl-blumenstrasse-18-20-stuttgart-single-2026-12-14-0-99",
@@ -1439,7 +1679,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-lidl-lidl-bottroper-strasse-8a-stuttgart-single-2026-12-14-0-99",
@@ -1461,7 +1701,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-lidl-lidl-gerlinger-strasse-96-stuttgart-single-2026-12-14-0-99",
@@ -1483,7 +1723,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-lidl-lidl-griegstrasse-2-stuttgart-single-2026-12-14-0-99",
@@ -1505,7 +1745,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-lidl-lidl-hauptstaetter-strasse-111-stuttgart-single-2026-12-14-0-99",
@@ -1527,7 +1767,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-lidl-lidl-heigelinstrasse-4-stuttgart-single-2026-12-14-0-99",
@@ -1549,7 +1789,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-lidl-lidl-heiligenwiesen-35-stuttgart-single-2026-12-14-0-99",
@@ -1571,7 +1811,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-lidl-lidl-hofener-strasse-126-stuttgart-single-2026-12-14-0-99",
@@ -1593,7 +1833,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-lidl-lidl-marienstrasse-12-stuttgart-single-2026-12-14-0-99",
@@ -1615,7 +1855,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-lidl-lidl-osterbronnstrasse-50-stuttgart-single-2026-12-14-0-99",
@@ -1637,7 +1877,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-lidl-lidl-pforzheimer-strasse-338-342-stuttgart-single-2026-12-14-0-99",
@@ -1659,7 +1899,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-lidl-lidl-rosensteinstrasse-55-stuttgart-single-2026-12-14-0-99",
@@ -1681,7 +1921,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-lidl-lidl-schwabstrasse-91-stuttgart-single-2026-12-14-0-99",
@@ -1703,7 +1943,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-lidl-lidl-stuttgarter-strasse-32-stuttgart-single-2026-12-14-0-99",
@@ -1725,7 +1965,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-lidl-lidl-unter-dem-birkenkopf-19-stuttgart-single-2026-12-14-0-99",
@@ -1747,7 +1987,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-lidl-lidl-vaihinger-strasse-115-stuttgart-single-2026-12-14-0-99",
@@ -1769,7 +2009,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-lidl-lidl-wildunger-strasse-4-stuttgart-single-2026-12-14-0-99",
@@ -1791,7 +2031,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-netto-netto-aldinger-strasse-54-stuttgart-single-2026-12-07-0-99",
@@ -1813,7 +2053,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-netto-netto-aldinger-strasse-54-stuttgart-single-2026-12-10-0-99",
@@ -1835,7 +2075,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-netto-netto-biklenstrasse-10-stuttgart-single-2026-12-07-0-99",
@@ -1857,7 +2097,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-netto-netto-biklenstrasse-10-stuttgart-single-2026-12-10-0-99",
@@ -1879,7 +2119,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-netto-netto-boeblinger-strasse-222-stuttgart-single-2026-12-07-0-99",
@@ -1901,7 +2141,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-netto-netto-boeblinger-strasse-222-stuttgart-single-2026-12-10-0-99",
@@ -1923,7 +2163,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-netto-netto-dr-steinheil-weg-4-stuttgart-single-2026-12-07-0-99",
@@ -1945,7 +2185,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-netto-netto-dr-steinheil-weg-4-stuttgart-single-2026-12-10-0-99",
@@ -1967,7 +2207,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-netto-netto-elwertstrasse-stuttgart-single-2026-12-07-0-99",
@@ -1989,7 +2229,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-netto-netto-elwertstrasse-stuttgart-single-2026-12-10-0-99",
@@ -2011,7 +2251,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-netto-netto-filderhauptstrasse-49-stuttgart-single-2026-12-07-0-99",
@@ -2033,7 +2273,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-netto-netto-filderhauptstrasse-49-stuttgart-single-2026-12-10-0-99",
@@ -2055,7 +2295,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-netto-netto-freihofstrasse-6-stuttgart-single-2026-12-07-0-99",
@@ -2077,7 +2317,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-netto-netto-freihofstrasse-6-stuttgart-single-2026-12-10-0-99",
@@ -2099,7 +2339,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-netto-netto-heusteigstrasse-105-stuttgart-single-2026-12-07-0-99",
@@ -2121,7 +2361,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-netto-netto-heusteigstrasse-105-stuttgart-single-2026-12-10-0-99",
@@ -2143,7 +2383,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-netto-netto-hohewartstrasse-stuttgart-single-2026-12-07-0-99",
@@ -2165,7 +2405,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-netto-netto-hohewartstrasse-stuttgart-single-2026-12-10-0-99",
@@ -2187,7 +2427,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-netto-netto-kornbergstrasse-15-stuttgart-single-2026-12-07-0-99",
@@ -2209,7 +2449,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-netto-netto-kornbergstrasse-15-stuttgart-single-2026-12-10-0-99",
@@ -2231,7 +2471,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-netto-netto-leharstrasse-5-stuttgart-single-2026-12-07-0-99",
@@ -2253,7 +2493,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-netto-netto-leharstrasse-5-stuttgart-single-2026-12-10-0-99",
@@ -2275,7 +2515,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-netto-netto-meluner-strasse-2-6-stuttgart-single-2026-12-07-0-99",
@@ -2297,7 +2537,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-netto-netto-meluner-strasse-2-6-stuttgart-single-2026-12-10-0-99",
@@ -2319,7 +2559,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-netto-netto-memmingerstrasse-20-stuttgart-single-2026-12-07-0-99",
@@ -2341,7 +2581,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-netto-netto-memmingerstrasse-20-stuttgart-single-2026-12-10-0-99",
@@ -2363,7 +2603,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-netto-netto-nagoldstrasse-55-stuttgart-single-2026-12-07-0-99",
@@ -2385,7 +2625,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-netto-netto-nagoldstrasse-55-stuttgart-single-2026-12-10-0-99",
@@ -2407,7 +2647,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-netto-netto-schemppstrasse-83-stuttgart-single-2026-12-07-0-99",
@@ -2429,7 +2669,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-netto-netto-schemppstrasse-83-stuttgart-single-2026-12-10-0-99",
@@ -2451,7 +2691,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-netto-netto-thomas-mann-strasse-9-stuttgart-single-2026-12-07-0-99",
@@ -2473,7 +2713,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "stuttgart-netto-netto-thomas-mann-strasse-9-stuttgart-single-2026-12-10-0-99",
@@ -2495,7 +2735,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "tengen-lidl-region-single-2026-12-14-0-99",
@@ -2515,7 +2755,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "tengen-netto-region-single-2026-12-07-0-99",
@@ -2535,7 +2775,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "tengen-netto-region-single-2026-12-10-0-99",
@@ -2555,7 +2795,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "volkertshausen-lidl-region-single-2026-12-14-0-99",
@@ -2575,7 +2815,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "volkertshausen-netto-region-single-2026-12-07-0-99",
@@ -2595,7 +2835,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   },
   {
     "id": "volkertshausen-netto-region-single-2026-12-10-0-99",
@@ -2615,6 +2855,6 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-08T16:34:28Z"
+    "lastUpdated": "2026-12-09T17:16:24Z"
   }
 ]
