@@ -6,8 +6,8 @@
   },
   "Kaufland": {
     "pricePerUnit": 1.49,
-    "seen": "2026-10-26",
-    "source": "marktguru"
+    "seen": "2026-12-14",
+    "source": "kaufDA"
   },
   "Lidl": {
     "pricePerUnit": 1.49,
@@ -24,6 +24,11 @@
     "seen": "2026-12-14",
     "source": "kaufDA"
   },
+  "Nahkauf": {
+    "pricePerUnit": 1.49,
+    "seen": "2026-12-14",
+    "source": "marktguru"
+  },
   "Netto": {
     "pricePerUnit": 1.49,
     "seen": "2026-12-07",
@@ -33,6 +38,11 @@
     "pricePerUnit": 1.49,
     "seen": "2026-12-14",
     "source": "kaufDA"
+  },
+  "Rewe": {
+    "pricePerUnit": 1.49,
+    "seen": "2026-12-14",
+    "source": "marktguru"
   },
   "Rossmann": {
     "pricePerUnit": 1.49,
