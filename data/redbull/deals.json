@@ -24,7 +24,7 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "aach-netto-netto-singener-strasse-16-aach-pack6-2026-12-21-4-99",
@@ -40,13 +40,35 @@
     "volumeLiters": 0.25,
     "price": 4.99,
     "pricePerUnit": 0.832,
-    "regularPrice": 8.94,
+    "regularPrice": null,
     "validFrom": "2026-12-21",
     "validTo": "2026-12-24",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
+  },
+  {
+    "id": "aach-netto-netto-singener-strasse-16-aach-multipack-2026-12-21-4-99",
+    "city": "aach",
+    "store": "Netto Singener Straße",
+    "chain": "Netto",
+    "address": "Singener Straße 16, 78267 Aach",
+    "lat": 47.841231,
+    "lon": 8.852674,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "multipack",
+    "unitCount": null,
+    "volumeLiters": 0.25,
+    "price": 4.99,
+    "pricePerUnit": null,
+    "regularPrice": 8.94,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Red-Bull",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "allensbach-lidl-region-pack24-2026-12-28-19-99",
@@ -73,7 +95,7 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "allensbach-netto-netto-konstanzer-strasse-13-allensbach-pack6-2026-12-21-4-99",
@@ -89,13 +111,35 @@
     "volumeLiters": 0.25,
     "price": 4.99,
     "pricePerUnit": 0.832,
-    "regularPrice": 8.94,
+    "regularPrice": null,
     "validFrom": "2026-12-21",
     "validTo": "2026-12-24",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
+  },
+  {
+    "id": "allensbach-netto-netto-konstanzer-strasse-13-allensbach-multipack-2026-12-21-4-99",
+    "city": "allensbach",
+    "store": "Netto Konstanzer Straße",
+    "chain": "Netto",
+    "address": "Konstanzer Straße 13, 78476 Allensbach",
+    "lat": 47.714969,
+    "lon": 9.068716,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "multipack",
+    "unitCount": null,
+    "volumeLiters": 0.25,
+    "price": 4.99,
+    "pricePerUnit": null,
+    "regularPrice": 8.94,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Red-Bull",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "bodman-ludwigshafen-lidl-region-pack24-2026-12-28-19-99",
@@ -122,7 +166,7 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "bodman-ludwigshafen-netto-region-pack6-2026-12-21-4-99",
@@ -136,13 +180,33 @@
     "volumeLiters": 0.25,
     "price": 4.99,
     "pricePerUnit": 0.832,
-    "regularPrice": 8.94,
+    "regularPrice": null,
     "validFrom": "2026-12-21",
     "validTo": "2026-12-24",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
+  },
+  {
+    "id": "bodman-ludwigshafen-netto-region-multipack-2026-12-21-4-99",
+    "city": "bodman-ludwigshafen",
+    "store": "Netto",
+    "chain": "Netto",
+    "address": "Filiale im Raum Bodman-Ludwigshafen",
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "multipack",
+    "unitCount": null,
+    "volumeLiters": 0.25,
+    "price": 4.99,
+    "pricePerUnit": null,
+    "regularPrice": 8.94,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Red-Bull",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "engen-lidl-lidl-hegaustrasse-3-engen-pack24-2026-12-28-19-99",
@@ -171,7 +235,7 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "engen-netto-netto-breitestrasse-12-engen-pack6-2026-12-21-4-99",
@@ -187,13 +251,35 @@
     "volumeLiters": 0.25,
     "price": 4.99,
     "pricePerUnit": 0.832,
-    "regularPrice": 8.94,
+    "regularPrice": null,
     "validFrom": "2026-12-21",
     "validTo": "2026-12-24",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
+  },
+  {
+    "id": "engen-netto-netto-breitestrasse-12-engen-multipack-2026-12-21-4-99",
+    "city": "engen",
+    "store": "Netto Breitestraße",
+    "chain": "Netto",
+    "address": "Breitestraße 12, 78234 Engen",
+    "lat": 47.855472,
+    "lon": 8.77448,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "multipack",
+    "unitCount": null,
+    "volumeLiters": 0.25,
+    "price": 4.99,
+    "pricePerUnit": null,
+    "regularPrice": 8.94,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Red-Bull",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "gailingen-am-hochrhein-lidl-lidl-im-rheinauer-7-gailingen-am-hochrhein-pack24-2026-12-28-19-99",
@@ -222,7 +308,7 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "gailingen-am-hochrhein-netto-region-pack6-2026-12-21-4-99",
@@ -236,13 +322,33 @@
     "volumeLiters": 0.25,
     "price": 4.99,
     "pricePerUnit": 0.832,
-    "regularPrice": 8.94,
+    "regularPrice": null,
     "validFrom": "2026-12-21",
     "validTo": "2026-12-24",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
+  },
+  {
+    "id": "gailingen-am-hochrhein-netto-region-multipack-2026-12-21-4-99",
+    "city": "gailingen-am-hochrhein",
+    "store": "Netto",
+    "chain": "Netto",
+    "address": "Filiale im Raum Gailingen am Hochrhein",
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "multipack",
+    "unitCount": null,
+    "volumeLiters": 0.25,
+    "price": 4.99,
+    "pricePerUnit": null,
+    "regularPrice": 8.94,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Red-Bull",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "gottmadingen-lidl-lidl-hauptstrasse-5-gottmadingen-pack24-2026-12-28-19-99",
@@ -271,7 +377,7 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "gottmadingen-lidl-lidl-stockenweg-4-gottmadingen-pack24-2026-12-28-19-99",
@@ -300,7 +406,7 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "gottmadingen-netto-region-pack6-2026-12-21-4-99",
@@ -314,13 +420,33 @@
     "volumeLiters": 0.25,
     "price": 4.99,
     "pricePerUnit": 0.832,
-    "regularPrice": 8.94,
+    "regularPrice": null,
     "validFrom": "2026-12-21",
     "validTo": "2026-12-24",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
+  },
+  {
+    "id": "gottmadingen-netto-region-multipack-2026-12-21-4-99",
+    "city": "gottmadingen",
+    "store": "Netto",
+    "chain": "Netto",
+    "address": "Filiale im Raum Gottmadingen",
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "multipack",
+    "unitCount": null,
+    "volumeLiters": 0.25,
+    "price": 4.99,
+    "pricePerUnit": null,
+    "regularPrice": 8.94,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Red-Bull",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "hilzingen-lidl-region-pack24-2026-12-28-19-99",
@@ -347,7 +473,7 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "hilzingen-netto-netto-bruehlstrasse-5-hilzingen-pack6-2026-12-21-4-99",
@@ -363,13 +489,35 @@
     "volumeLiters": 0.25,
     "price": 4.99,
     "pricePerUnit": 0.832,
-    "regularPrice": 8.94,
+    "regularPrice": null,
     "validFrom": "2026-12-21",
     "validTo": "2026-12-24",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
+  },
+  {
+    "id": "hilzingen-netto-netto-bruehlstrasse-5-hilzingen-multipack-2026-12-21-4-99",
+    "city": "hilzingen",
+    "store": "Netto Brühlstraße",
+    "chain": "Netto",
+    "address": "Brühlstraße 5, 78247 Hilzingen",
+    "lat": 47.760081,
+    "lon": 8.782909,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "multipack",
+    "unitCount": null,
+    "volumeLiters": 0.25,
+    "price": 4.99,
+    "pricePerUnit": null,
+    "regularPrice": 8.94,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Red-Bull",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "hohenfels-lidl-region-pack24-2026-12-28-19-99",
@@ -396,7 +544,7 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "hohenfels-netto-region-pack6-2026-12-21-4-99",
@@ -410,13 +558,33 @@
     "volumeLiters": 0.25,
     "price": 4.99,
     "pricePerUnit": 0.832,
-    "regularPrice": 8.94,
+    "regularPrice": null,
     "validFrom": "2026-12-21",
     "validTo": "2026-12-24",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
+  },
+  {
+    "id": "hohenfels-netto-region-multipack-2026-12-21-4-99",
+    "city": "hohenfels",
+    "store": "Netto",
+    "chain": "Netto",
+    "address": "Filiale im Raum Hohenfels",
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "multipack",
+    "unitCount": null,
+    "volumeLiters": 0.25,
+    "price": 4.99,
+    "pricePerUnit": null,
+    "regularPrice": 8.94,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Red-Bull",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "konstanz-lidl-lidl-kreuzlinger-strasse-konstanz-pack24-2026-12-28-19-99",
@@ -445,7 +613,7 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "konstanz-lidl-lidl-max-stromeyer-strasse-15-konstanz-pack24-2026-12-28-19-99",
@@ -474,7 +642,7 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "konstanz-netto-netto-sepp-biehler-strasse-1-konstanz-pack6-2026-12-21-4-99",
@@ -490,13 +658,35 @@
     "volumeLiters": 0.25,
     "price": 4.99,
     "pricePerUnit": 0.832,
-    "regularPrice": 8.94,
+    "regularPrice": null,
     "validFrom": "2026-12-21",
     "validTo": "2026-12-24",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
+  },
+  {
+    "id": "konstanz-netto-netto-sepp-biehler-strasse-1-konstanz-multipack-2026-12-21-4-99",
+    "city": "konstanz",
+    "store": "Netto Sepp-Biehler-Straße",
+    "chain": "Netto",
+    "address": "Sepp-Biehler-Straße 1, 78464 Konstanz",
+    "lat": 47.681321,
+    "lon": 9.200681,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "multipack",
+    "unitCount": null,
+    "volumeLiters": 0.25,
+    "price": 4.99,
+    "pricePerUnit": null,
+    "regularPrice": 8.94,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Red-Bull",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "konstanz-netto-netto-wendelsbergstrasse-4-konstanz-pack6-2026-12-21-4-99",
@@ -512,13 +702,35 @@
     "volumeLiters": 0.25,
     "price": 4.99,
     "pricePerUnit": 0.832,
-    "regularPrice": 8.94,
+    "regularPrice": null,
     "validFrom": "2026-12-21",
     "validTo": "2026-12-24",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
+  },
+  {
+    "id": "konstanz-netto-netto-wendelsbergstrasse-4-konstanz-multipack-2026-12-21-4-99",
+    "city": "konstanz",
+    "store": "Netto Wendelsbergstraße",
+    "chain": "Netto",
+    "address": "Wendelsbergstraße 4, 78465 Konstanz",
+    "lat": 47.73229,
+    "lon": 9.115077,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "multipack",
+    "unitCount": null,
+    "volumeLiters": 0.25,
+    "price": 4.99,
+    "pricePerUnit": null,
+    "regularPrice": 8.94,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Red-Bull",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "leonberg-lidl-lidl-ditzinger-strasse-79-leonberg-pack24-2026-12-28-19-99",
@@ -547,7 +759,7 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "leonberg-lidl-lidl-glemseckstrasse-65-leonberg-pack24-2026-12-28-19-99",
@@ -576,7 +788,7 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "leonberg-netto-netto-wilhelmstrasse-13-leonberg-pack6-2026-12-21-4-99",
@@ -592,13 +804,35 @@
     "volumeLiters": 0.25,
     "price": 4.99,
     "pricePerUnit": 0.832,
-    "regularPrice": 8.94,
+    "regularPrice": null,
     "validFrom": "2026-12-21",
     "validTo": "2026-12-24",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
+  },
+  {
+    "id": "leonberg-netto-netto-wilhelmstrasse-13-leonberg-multipack-2026-12-21-4-99",
+    "city": "leonberg",
+    "store": "Netto Wilhelmstraße",
+    "chain": "Netto",
+    "address": "Wilhelmstraße 13, 71229 Leonberg",
+    "lat": 48.790345,
+    "lon": 9.008857,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "multipack",
+    "unitCount": null,
+    "volumeLiters": 0.25,
+    "price": 4.99,
+    "pricePerUnit": null,
+    "regularPrice": 8.94,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Red-Bull",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "moos-lidl-region-pack24-2026-12-28-19-99",
@@ -625,7 +859,7 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "moos-netto-region-pack6-2026-12-21-4-99",
@@ -639,13 +873,33 @@
     "volumeLiters": 0.25,
     "price": 4.99,
     "pricePerUnit": 0.832,
-    "regularPrice": 8.94,
+    "regularPrice": null,
     "validFrom": "2026-12-21",
     "validTo": "2026-12-24",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
+  },
+  {
+    "id": "moos-netto-region-multipack-2026-12-21-4-99",
+    "city": "moos",
+    "store": "Netto",
+    "chain": "Netto",
+    "address": "Filiale im Raum Moos",
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "multipack",
+    "unitCount": null,
+    "volumeLiters": 0.25,
+    "price": 4.99,
+    "pricePerUnit": null,
+    "regularPrice": 8.94,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Red-Bull",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "muehlhausen-ehingen-lidl-region-pack24-2026-12-28-19-99",
@@ -672,7 +926,7 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "muehlhausen-ehingen-netto-netto-hohenkraeher-bruehl-muehlhausen-ehingen-pack6-2026-12-21-4-99",
@@ -688,13 +942,35 @@
     "volumeLiters": 0.25,
     "price": 4.99,
     "pricePerUnit": 0.832,
-    "regularPrice": 8.94,
+    "regularPrice": null,
     "validFrom": "2026-12-21",
     "validTo": "2026-12-24",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
+  },
+  {
+    "id": "muehlhausen-ehingen-netto-netto-hohenkraeher-bruehl-muehlhausen-ehingen-multipack-2026-12-21-4-99",
+    "city": "muehlhausen-ehingen",
+    "store": "Netto Hohenkräher Brühl",
+    "chain": "Netto",
+    "address": "Hohenkräher Brühl, 78259 Mühlhausen-Ehingen",
+    "lat": 47.802303,
+    "lon": 8.823278,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "multipack",
+    "unitCount": null,
+    "volumeLiters": 0.25,
+    "price": 4.99,
+    "pricePerUnit": null,
+    "regularPrice": 8.94,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Red-Bull",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "oehningen-lidl-lidl-hoeristrasse-3-oehningen-pack24-2026-12-28-19-99",
@@ -723,7 +999,7 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "oehningen-netto-region-pack6-2026-12-21-4-99",
@@ -737,13 +1013,33 @@
     "volumeLiters": 0.25,
     "price": 4.99,
     "pricePerUnit": 0.832,
-    "regularPrice": 8.94,
+    "regularPrice": null,
     "validFrom": "2026-12-21",
     "validTo": "2026-12-24",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
+  },
+  {
+    "id": "oehningen-netto-region-multipack-2026-12-21-4-99",
+    "city": "oehningen",
+    "store": "Netto",
+    "chain": "Netto",
+    "address": "Filiale im Raum Öhningen",
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "multipack",
+    "unitCount": null,
+    "volumeLiters": 0.25,
+    "price": 4.99,
+    "pricePerUnit": null,
+    "regularPrice": 8.94,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Red-Bull",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "orsingen-nenzingen-lidl-region-pack24-2026-12-28-19-99",
@@ -770,7 +1066,7 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "orsingen-nenzingen-netto-netto-am-alten-sportplatz-1-orsingen-nenzingen-pack6-2026-12-21-4-99",
@@ -786,13 +1082,35 @@
     "volumeLiters": 0.25,
     "price": 4.99,
     "pricePerUnit": 0.832,
-    "regularPrice": 8.94,
+    "regularPrice": null,
     "validFrom": "2026-12-21",
     "validTo": "2026-12-24",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
+  },
+  {
+    "id": "orsingen-nenzingen-netto-netto-am-alten-sportplatz-1-orsingen-nenzingen-multipack-2026-12-21-4-99",
+    "city": "orsingen-nenzingen",
+    "store": "Netto Am Alten Sportplatz",
+    "chain": "Netto",
+    "address": "Am Alten Sportplatz 1, 78359 Orsingen-Nenzingen",
+    "lat": 47.84052,
+    "lon": 8.936216,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "multipack",
+    "unitCount": null,
+    "volumeLiters": 0.25,
+    "price": 4.99,
+    "pricePerUnit": null,
+    "regularPrice": 8.94,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Red-Bull",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "radolfzell-am-bodensee-lidl-lidl-lippenwiese-11-radolfzell-am-bodensee-pack24-2026-12-28-19-99",
@@ -821,7 +1139,7 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "radolfzell-am-bodensee-netto-netto-badener-strasse-32-radolfzell-am-bodensee-pack6-2026-12-21-4-99",
@@ -843,7 +1161,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "radolfzell-am-bodensee-netto-netto-badener-strasse-32-radolfzell-am-bodensee-multipack-2026-12-21-4-99",
@@ -865,7 +1183,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "reichenau-lidl-lidl-am-wollmatinger-ried-2-reichenau-pack24-2026-12-28-19-99",
@@ -894,7 +1212,7 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "reichenau-netto-region-pack6-2026-12-21-4-99",
@@ -908,13 +1226,33 @@
     "volumeLiters": 0.25,
     "price": 4.99,
     "pricePerUnit": 0.832,
-    "regularPrice": 8.94,
+    "regularPrice": null,
     "validFrom": "2026-12-21",
     "validTo": "2026-12-24",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
+  },
+  {
+    "id": "reichenau-netto-region-multipack-2026-12-21-4-99",
+    "city": "reichenau",
+    "store": "Netto",
+    "chain": "Netto",
+    "address": "Filiale im Raum Reichenau",
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "multipack",
+    "unitCount": null,
+    "volumeLiters": 0.25,
+    "price": 4.99,
+    "pricePerUnit": null,
+    "regularPrice": 8.94,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Red-Bull",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "rielasingen-worblingen-lidl-region-pack24-2026-12-28-19-99",
@@ -941,7 +1279,7 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "rielasingen-worblingen-netto-netto-hauptstrasse-rielasingen-worblingen-pack6-2026-12-21-4-99",
@@ -957,13 +1295,35 @@
     "volumeLiters": 0.25,
     "price": 4.99,
     "pricePerUnit": 0.832,
-    "regularPrice": 8.94,
+    "regularPrice": null,
     "validFrom": "2026-12-21",
     "validTo": "2026-12-24",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
+  },
+  {
+    "id": "rielasingen-worblingen-netto-netto-hauptstrasse-rielasingen-worblingen-multipack-2026-12-21-4-99",
+    "city": "rielasingen-worblingen",
+    "store": "Netto Hauptstraße",
+    "chain": "Netto",
+    "address": "Hauptstraße, 78239 Rielasingen-Worblingen",
+    "lat": 47.734639,
+    "lon": 8.837111,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "multipack",
+    "unitCount": null,
+    "volumeLiters": 0.25,
+    "price": 4.99,
+    "pricePerUnit": null,
+    "regularPrice": 8.94,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Red-Bull",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "singen-lidl-lidl-heinrich-weber-platz-singen-pack24-2026-12-28-19-99",
@@ -992,7 +1352,7 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "singen-lidl-lidl-rielasinger-strasse-singen-pack24-2026-12-28-19-99",
@@ -1021,7 +1381,7 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "singen-netto-netto-hauptstrasse-rielasingen-worblingen-pack6-2026-12-21-4-99",
@@ -1037,13 +1397,35 @@
     "volumeLiters": 0.25,
     "price": 4.99,
     "pricePerUnit": 0.832,
-    "regularPrice": 8.94,
+    "regularPrice": null,
     "validFrom": "2026-12-21",
     "validTo": "2026-12-24",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
+  },
+  {
+    "id": "singen-netto-netto-hauptstrasse-rielasingen-worblingen-multipack-2026-12-21-4-99",
+    "city": "singen",
+    "store": "Netto Hauptstraße",
+    "chain": "Netto",
+    "address": "Hauptstraße, 78239 Rielasingen-Worblingen",
+    "lat": 47.734639,
+    "lon": 8.837111,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "multipack",
+    "unitCount": null,
+    "volumeLiters": 0.25,
+    "price": 4.99,
+    "pricePerUnit": null,
+    "regularPrice": 8.94,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Red-Bull",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "steisslingen-lidl-region-pack24-2026-12-28-19-99",
@@ -1070,7 +1452,7 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "steisslingen-netto-netto-singener-strasse-42a-steisslingen-pack6-2026-12-21-4-99",
@@ -1086,13 +1468,35 @@
     "volumeLiters": 0.25,
     "price": 4.99,
     "pricePerUnit": 0.832,
-    "regularPrice": 8.94,
+    "regularPrice": null,
     "validFrom": "2026-12-21",
     "validTo": "2026-12-24",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
+  },
+  {
+    "id": "steisslingen-netto-netto-singener-strasse-42a-steisslingen-multipack-2026-12-21-4-99",
+    "city": "steisslingen",
+    "store": "Netto Singener Straße",
+    "chain": "Netto",
+    "address": "Singener Straße 42a, 78256 Steißlingen",
+    "lat": 47.796549,
+    "lon": 8.920614,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "multipack",
+    "unitCount": null,
+    "volumeLiters": 0.25,
+    "price": 4.99,
+    "pricePerUnit": null,
+    "regularPrice": 8.94,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Red-Bull",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "stockach-lidl-region-pack24-2026-12-28-19-99",
@@ -1119,7 +1523,7 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "stockach-netto-region-pack6-2026-12-21-4-99",
@@ -1133,13 +1537,33 @@
     "volumeLiters": 0.25,
     "price": 4.99,
     "pricePerUnit": 0.832,
-    "regularPrice": 8.94,
+    "regularPrice": null,
     "validFrom": "2026-12-21",
     "validTo": "2026-12-24",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
+  },
+  {
+    "id": "stockach-netto-region-multipack-2026-12-21-4-99",
+    "city": "stockach",
+    "store": "Netto",
+    "chain": "Netto",
+    "address": "Filiale im Raum Stockach",
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "multipack",
+    "unitCount": null,
+    "volumeLiters": 0.25,
+    "price": 4.99,
+    "pricePerUnit": null,
+    "regularPrice": 8.94,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Red-Bull",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "stuttgart-lidl-lidl-adestrasse-30-stuttgart-pack24-2026-12-28-19-99",
@@ -1168,7 +1592,7 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "stuttgart-lidl-lidl-blumenstrasse-18-20-stuttgart-pack24-2026-12-28-19-99",
@@ -1197,7 +1621,7 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "stuttgart-lidl-lidl-bottroper-strasse-8a-stuttgart-pack24-2026-12-28-19-99",
@@ -1226,7 +1650,7 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "stuttgart-lidl-lidl-gerlinger-strasse-96-stuttgart-pack24-2026-12-28-19-99",
@@ -1255,7 +1679,7 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "stuttgart-lidl-lidl-griegstrasse-2-stuttgart-pack24-2026-12-28-19-99",
@@ -1284,7 +1708,7 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "stuttgart-lidl-lidl-hauptstaetter-strasse-111-stuttgart-pack24-2026-12-28-19-99",
@@ -1313,7 +1737,7 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "stuttgart-lidl-lidl-heigelinstrasse-4-stuttgart-pack24-2026-12-28-19-99",
@@ -1342,7 +1766,7 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "stuttgart-lidl-lidl-heiligenwiesen-35-stuttgart-pack24-2026-12-28-19-99",
@@ -1371,7 +1795,7 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "stuttgart-lidl-lidl-hofener-strasse-126-stuttgart-pack24-2026-12-28-19-99",
@@ -1400,7 +1824,7 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "stuttgart-lidl-lidl-marienstrasse-12-stuttgart-pack24-2026-12-28-19-99",
@@ -1429,7 +1853,7 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "stuttgart-lidl-lidl-osterbronnstrasse-50-stuttgart-pack24-2026-12-28-19-99",
@@ -1458,7 +1882,7 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "stuttgart-lidl-lidl-pforzheimer-strasse-338-342-stuttgart-pack24-2026-12-28-19-99",
@@ -1487,7 +1911,7 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "stuttgart-lidl-lidl-rosensteinstrasse-55-stuttgart-pack24-2026-12-28-19-99",
@@ -1516,7 +1940,7 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "stuttgart-lidl-lidl-schwabstrasse-91-stuttgart-pack24-2026-12-28-19-99",
@@ -1545,7 +1969,7 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "stuttgart-lidl-lidl-stuttgarter-strasse-32-stuttgart-pack24-2026-12-28-19-99",
@@ -1574,7 +1998,7 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "stuttgart-lidl-lidl-unter-dem-birkenkopf-19-stuttgart-pack24-2026-12-28-19-99",
@@ -1603,7 +2027,7 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "stuttgart-lidl-lidl-vaihinger-strasse-115-stuttgart-pack24-2026-12-28-19-99",
@@ -1632,7 +2056,7 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "stuttgart-lidl-lidl-wildunger-strasse-4-stuttgart-pack24-2026-12-28-19-99",
@@ -1661,7 +2085,7 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "stuttgart-netto-netto-aldinger-strasse-54-stuttgart-pack6-2026-12-21-4-99",
@@ -1677,13 +2101,35 @@
     "volumeLiters": 0.25,
     "price": 4.99,
     "pricePerUnit": 0.832,
-    "regularPrice": 8.94,
+    "regularPrice": null,
     "validFrom": "2026-12-21",
     "validTo": "2026-12-24",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
+  },
+  {
+    "id": "stuttgart-netto-netto-aldinger-strasse-54-stuttgart-multipack-2026-12-21-4-99",
+    "city": "stuttgart",
+    "store": "Netto Aldinger Straße",
+    "chain": "Netto",
+    "address": "Aldinger Straße 54, 70378 Stuttgart",
+    "lat": 48.839742,
+    "lon": 9.22735,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "multipack",
+    "unitCount": null,
+    "volumeLiters": 0.25,
+    "price": 4.99,
+    "pricePerUnit": null,
+    "regularPrice": 8.94,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Red-Bull",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "stuttgart-netto-netto-biklenstrasse-10-stuttgart-pack6-2026-12-21-4-99",
@@ -1699,13 +2145,35 @@
     "volumeLiters": 0.25,
     "price": 4.99,
     "pricePerUnit": 0.832,
-    "regularPrice": 8.94,
+    "regularPrice": null,
     "validFrom": "2026-12-21",
     "validTo": "2026-12-24",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
+  },
+  {
+    "id": "stuttgart-netto-netto-biklenstrasse-10-stuttgart-multipack-2026-12-21-4-99",
+    "city": "stuttgart",
+    "store": "Netto Biklenstraße",
+    "chain": "Netto",
+    "address": "Biklenstraße 10, 70327 Stuttgart",
+    "lat": 48.787591,
+    "lon": 9.248138,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "multipack",
+    "unitCount": null,
+    "volumeLiters": 0.25,
+    "price": 4.99,
+    "pricePerUnit": null,
+    "regularPrice": 8.94,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Red-Bull",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "stuttgart-netto-netto-boeblinger-strasse-222-stuttgart-pack6-2026-12-21-4-99",
@@ -1721,13 +2189,35 @@
     "volumeLiters": 0.25,
     "price": 4.99,
     "pricePerUnit": 0.832,
-    "regularPrice": 8.94,
+    "regularPrice": null,
     "validFrom": "2026-12-21",
     "validTo": "2026-12-24",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
+  },
+  {
+    "id": "stuttgart-netto-netto-boeblinger-strasse-222-stuttgart-multipack-2026-12-21-4-99",
+    "city": "stuttgart",
+    "store": "Netto Böblinger Straße",
+    "chain": "Netto",
+    "address": "Böblinger Straße 222, 70199 Stuttgart",
+    "lat": 48.757202,
+    "lon": 9.145708,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "multipack",
+    "unitCount": null,
+    "volumeLiters": 0.25,
+    "price": 4.99,
+    "pricePerUnit": null,
+    "regularPrice": 8.94,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Red-Bull",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "stuttgart-netto-netto-dr-steinheil-weg-4-stuttgart-pack6-2026-12-21-4-99",
@@ -1743,13 +2233,35 @@
     "volumeLiters": 0.25,
     "price": 4.99,
     "pricePerUnit": 0.832,
-    "regularPrice": 8.94,
+    "regularPrice": null,
     "validFrom": "2026-12-21",
     "validTo": "2026-12-24",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
+  },
+  {
+    "id": "stuttgart-netto-netto-dr-steinheil-weg-4-stuttgart-multipack-2026-12-21-4-99",
+    "city": "stuttgart",
+    "store": "Netto Dr.-Steinheil-Weg",
+    "chain": "Netto",
+    "address": "Dr.-Steinheil-Weg 4, 70599 Stuttgart",
+    "lat": 48.697782,
+    "lon": 9.216941,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "multipack",
+    "unitCount": null,
+    "volumeLiters": 0.25,
+    "price": 4.99,
+    "pricePerUnit": null,
+    "regularPrice": 8.94,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Red-Bull",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "stuttgart-netto-netto-elwertstrasse-stuttgart-pack6-2026-12-21-4-99",
@@ -1765,13 +2277,35 @@
     "volumeLiters": 0.25,
     "price": 4.99,
     "pricePerUnit": 0.832,
-    "regularPrice": 8.94,
+    "regularPrice": null,
     "validFrom": "2026-12-21",
     "validTo": "2026-12-24",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
+  },
+  {
+    "id": "stuttgart-netto-netto-elwertstrasse-stuttgart-multipack-2026-12-21-4-99",
+    "city": "stuttgart",
+    "store": "Netto Elwertstraße",
+    "chain": "Netto",
+    "address": "Elwertstraße, 70372 Stuttgart",
+    "lat": 48.799981,
+    "lon": 9.219706,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "multipack",
+    "unitCount": null,
+    "volumeLiters": 0.25,
+    "price": 4.99,
+    "pricePerUnit": null,
+    "regularPrice": 8.94,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Red-Bull",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "stuttgart-netto-netto-filderhauptstrasse-49-stuttgart-pack6-2026-12-21-4-99",
@@ -1787,13 +2321,35 @@
     "volumeLiters": 0.25,
     "price": 4.99,
     "pricePerUnit": 0.832,
-    "regularPrice": 8.94,
+    "regularPrice": null,
     "validFrom": "2026-12-21",
     "validTo": "2026-12-24",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
+  },
+  {
+    "id": "stuttgart-netto-netto-filderhauptstrasse-49-stuttgart-multipack-2026-12-21-4-99",
+    "city": "stuttgart",
+    "store": "Netto Filderhauptstraße",
+    "chain": "Netto",
+    "address": "Filderhauptstraße 49, 70599 Stuttgart",
+    "lat": 48.701172,
+    "lon": 9.209982,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "multipack",
+    "unitCount": null,
+    "volumeLiters": 0.25,
+    "price": 4.99,
+    "pricePerUnit": null,
+    "regularPrice": 8.94,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Red-Bull",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "stuttgart-netto-netto-freihofstrasse-6-stuttgart-pack6-2026-12-21-4-99",
@@ -1809,13 +2365,35 @@
     "volumeLiters": 0.25,
     "price": 4.99,
     "pricePerUnit": 0.832,
-    "regularPrice": 8.94,
+    "regularPrice": null,
     "validFrom": "2026-12-21",
     "validTo": "2026-12-24",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
+  },
+  {
+    "id": "stuttgart-netto-netto-freihofstrasse-6-stuttgart-multipack-2026-12-21-4-99",
+    "city": "stuttgart",
+    "store": "Netto Freihofstraße",
+    "chain": "Netto",
+    "address": "Freihofstraße 6, 70439 Stuttgart",
+    "lat": 48.848727,
+    "lon": 9.156081,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "multipack",
+    "unitCount": null,
+    "volumeLiters": 0.25,
+    "price": 4.99,
+    "pricePerUnit": null,
+    "regularPrice": 8.94,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Red-Bull",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "stuttgart-netto-netto-heusteigstrasse-105-stuttgart-pack6-2026-12-21-4-99",
@@ -1831,13 +2409,35 @@
     "volumeLiters": 0.25,
     "price": 4.99,
     "pricePerUnit": 0.832,
-    "regularPrice": 8.94,
+    "regularPrice": null,
     "validFrom": "2026-12-21",
     "validTo": "2026-12-24",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
+  },
+  {
+    "id": "stuttgart-netto-netto-heusteigstrasse-105-stuttgart-multipack-2026-12-21-4-99",
+    "city": "stuttgart",
+    "store": "Netto Heusteigstraße",
+    "chain": "Netto",
+    "address": "Heusteigstraße 105, 70180 Stuttgart",
+    "lat": 48.764515,
+    "lon": 9.17125,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "multipack",
+    "unitCount": null,
+    "volumeLiters": 0.25,
+    "price": 4.99,
+    "pricePerUnit": null,
+    "regularPrice": 8.94,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Red-Bull",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "stuttgart-netto-netto-hohewartstrasse-stuttgart-pack6-2026-12-21-4-99",
@@ -1853,13 +2453,35 @@
     "volumeLiters": 0.25,
     "price": 4.99,
     "pricePerUnit": 0.832,
-    "regularPrice": 8.94,
+    "regularPrice": null,
     "validFrom": "2026-12-21",
     "validTo": "2026-12-24",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
+  },
+  {
+    "id": "stuttgart-netto-netto-hohewartstrasse-stuttgart-multipack-2026-12-21-4-99",
+    "city": "stuttgart",
+    "store": "Netto Hohewartstraße",
+    "chain": "Netto",
+    "address": "Hohewartstraße, 70469 Stuttgart",
+    "lat": 48.808533,
+    "lon": 9.156347,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "multipack",
+    "unitCount": null,
+    "volumeLiters": 0.25,
+    "price": 4.99,
+    "pricePerUnit": null,
+    "regularPrice": 8.94,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Red-Bull",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "stuttgart-netto-netto-kornbergstrasse-15-stuttgart-pack6-2026-12-21-4-99",
@@ -1875,13 +2497,35 @@
     "volumeLiters": 0.25,
     "price": 4.99,
     "pricePerUnit": 0.832,
-    "regularPrice": 8.94,
+    "regularPrice": null,
     "validFrom": "2026-12-21",
     "validTo": "2026-12-24",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
+  },
+  {
+    "id": "stuttgart-netto-netto-kornbergstrasse-15-stuttgart-multipack-2026-12-21-4-99",
+    "city": "stuttgart",
+    "store": "Netto Kornbergstraße",
+    "chain": "Netto",
+    "address": "Kornbergstraße 15, 70176 Stuttgart",
+    "lat": 48.783554,
+    "lon": 9.161836,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "multipack",
+    "unitCount": null,
+    "volumeLiters": 0.25,
+    "price": 4.99,
+    "pricePerUnit": null,
+    "regularPrice": 8.94,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Red-Bull",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "stuttgart-netto-netto-leharstrasse-5-stuttgart-pack6-2026-12-21-4-99",
@@ -1897,13 +2541,35 @@
     "volumeLiters": 0.25,
     "price": 4.99,
     "pricePerUnit": 0.832,
-    "regularPrice": 8.94,
+    "regularPrice": null,
     "validFrom": "2026-12-21",
     "validTo": "2026-12-24",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
+  },
+  {
+    "id": "stuttgart-netto-netto-leharstrasse-5-stuttgart-multipack-2026-12-21-4-99",
+    "city": "stuttgart",
+    "store": "Netto Leharstraße",
+    "chain": "Netto",
+    "address": "Leharstraße 5, 70195 Stuttgart",
+    "lat": 48.781485,
+    "lon": 9.131893,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "multipack",
+    "unitCount": null,
+    "volumeLiters": 0.25,
+    "price": 4.99,
+    "pricePerUnit": null,
+    "regularPrice": 8.94,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Red-Bull",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "stuttgart-netto-netto-meluner-strasse-2-6-stuttgart-pack6-2026-12-21-4-99",
@@ -1919,13 +2585,35 @@
     "volumeLiters": 0.25,
     "price": 4.99,
     "pricePerUnit": 0.832,
-    "regularPrice": 8.94,
+    "regularPrice": null,
     "validFrom": "2026-12-21",
     "validTo": "2026-12-24",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
+  },
+  {
+    "id": "stuttgart-netto-netto-meluner-strasse-2-6-stuttgart-multipack-2026-12-21-4-99",
+    "city": "stuttgart",
+    "store": "Netto Meluner Straße",
+    "chain": "Netto",
+    "address": "Meluner Straße 2-6, 70569 Stuttgart",
+    "lat": 48.738603,
+    "lon": 9.092404,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "multipack",
+    "unitCount": null,
+    "volumeLiters": 0.25,
+    "price": 4.99,
+    "pricePerUnit": null,
+    "regularPrice": 8.94,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Red-Bull",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "stuttgart-netto-netto-memmingerstrasse-20-stuttgart-pack6-2026-12-21-4-99",
@@ -1941,13 +2629,35 @@
     "volumeLiters": 0.25,
     "price": 4.99,
     "pricePerUnit": 0.832,
-    "regularPrice": 8.94,
+    "regularPrice": null,
     "validFrom": "2026-12-21",
     "validTo": "2026-12-24",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
+  },
+  {
+    "id": "stuttgart-netto-netto-memmingerstrasse-20-stuttgart-multipack-2026-12-21-4-99",
+    "city": "stuttgart",
+    "store": "Netto Memmingerstraße",
+    "chain": "Netto",
+    "address": "Memmingerstraße 20, 70374 Stuttgart",
+    "lat": 48.810461,
+    "lon": 9.229589,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "multipack",
+    "unitCount": null,
+    "volumeLiters": 0.25,
+    "price": 4.99,
+    "pricePerUnit": null,
+    "regularPrice": 8.94,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Red-Bull",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "stuttgart-netto-netto-nagoldstrasse-55-stuttgart-pack6-2026-12-21-4-99",
@@ -1963,13 +2673,35 @@
     "volumeLiters": 0.25,
     "price": 4.99,
     "pricePerUnit": 0.832,
-    "regularPrice": 8.94,
+    "regularPrice": null,
     "validFrom": "2026-12-21",
     "validTo": "2026-12-24",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
+  },
+  {
+    "id": "stuttgart-netto-netto-nagoldstrasse-55-stuttgart-multipack-2026-12-21-4-99",
+    "city": "stuttgart",
+    "store": "Netto Nagoldstraße",
+    "chain": "Netto",
+    "address": "Nagoldstraße 55, 70376 Stuttgart",
+    "lat": 48.820175,
+    "lon": 9.218281,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "multipack",
+    "unitCount": null,
+    "volumeLiters": 0.25,
+    "price": 4.99,
+    "pricePerUnit": null,
+    "regularPrice": 8.94,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Red-Bull",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "stuttgart-netto-netto-schemppstrasse-83-stuttgart-pack6-2026-12-21-4-99",
@@ -1985,13 +2717,35 @@
     "volumeLiters": 0.25,
     "price": 4.99,
     "pricePerUnit": 0.832,
-    "regularPrice": 8.94,
+    "regularPrice": null,
     "validFrom": "2026-12-21",
     "validTo": "2026-12-24",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
+  },
+  {
+    "id": "stuttgart-netto-netto-schemppstrasse-83-stuttgart-multipack-2026-12-21-4-99",
+    "city": "stuttgart",
+    "store": "Netto Schemppstraße",
+    "chain": "Netto",
+    "address": "Schemppstraße 83, 70619 Stuttgart",
+    "lat": 48.739664,
+    "lon": 9.21965,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "multipack",
+    "unitCount": null,
+    "volumeLiters": 0.25,
+    "price": 4.99,
+    "pricePerUnit": null,
+    "regularPrice": 8.94,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Red-Bull",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "stuttgart-netto-netto-thomas-mann-strasse-9-stuttgart-pack6-2026-12-21-4-99",
@@ -2007,13 +2761,35 @@
     "volumeLiters": 0.25,
     "price": 4.99,
     "pricePerUnit": 0.832,
-    "regularPrice": 8.94,
+    "regularPrice": null,
     "validFrom": "2026-12-21",
     "validTo": "2026-12-24",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
+  },
+  {
+    "id": "stuttgart-netto-netto-thomas-mann-strasse-9-stuttgart-multipack-2026-12-21-4-99",
+    "city": "stuttgart",
+    "store": "Netto Thomas-Mann-Straße",
+    "chain": "Netto",
+    "address": "Thomas-Mann-Straße 9, 70469 Stuttgart",
+    "lat": 48.807027,
+    "lon": 9.146719,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "multipack",
+    "unitCount": null,
+    "volumeLiters": 0.25,
+    "price": 4.99,
+    "pricePerUnit": null,
+    "regularPrice": 8.94,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Red-Bull",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "tengen-lidl-region-pack24-2026-12-28-19-99",
@@ -2040,7 +2816,7 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "tengen-netto-region-pack6-2026-12-21-4-99",
@@ -2054,13 +2830,33 @@
     "volumeLiters": 0.25,
     "price": 4.99,
     "pricePerUnit": 0.832,
-    "regularPrice": 8.94,
+    "regularPrice": null,
     "validFrom": "2026-12-21",
     "validTo": "2026-12-24",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
+  },
+  {
+    "id": "tengen-netto-region-multipack-2026-12-21-4-99",
+    "city": "tengen",
+    "store": "Netto",
+    "chain": "Netto",
+    "address": "Filiale im Raum Tengen",
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "multipack",
+    "unitCount": null,
+    "volumeLiters": 0.25,
+    "price": 4.99,
+    "pricePerUnit": null,
+    "regularPrice": 8.94,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Red-Bull",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "volkertshausen-lidl-region-pack24-2026-12-28-19-99",
@@ -2087,7 +2883,7 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
   },
   {
     "id": "volkertshausen-netto-region-pack6-2026-12-21-4-99",
@@ -2101,12 +2897,32 @@
     "volumeLiters": 0.25,
     "price": 4.99,
     "pricePerUnit": 0.832,
-    "regularPrice": 8.94,
+    "regularPrice": null,
     "validFrom": "2026-12-21",
     "validTo": "2026-12-24",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T09:42:43Z"
+    "lastUpdated": "2026-12-20T10:45:00Z"
+  },
+  {
+    "id": "volkertshausen-netto-region-multipack-2026-12-21-4-99",
+    "city": "volkertshausen",
+    "store": "Netto",
+    "chain": "Netto",
+    "address": "Filiale im Raum Volkertshausen",
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "multipack",
+    "unitCount": null,
+    "volumeLiters": 0.25,
+    "price": 4.99,
+    "pricePerUnit": null,
+    "regularPrice": 8.94,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Red-Bull",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-20T10:45:00Z"
   }
 ]
