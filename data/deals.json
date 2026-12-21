@@ -17,25 +17,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
-  },
-  {
-    "id": "aach-mueller-region-multipack-2026-12-13-12-99",
-    "city": "aach",
-    "store": "Müller",
-    "chain": "Müller",
-    "address": "Filiale im Raum Aach",
-    "product": "Monster Energy Ultra (versch. Sorten)",
-    "packType": "multipack",
-    "unitCount": null,
-    "price": 12.99,
-    "pricePerUnit": null,
-    "regularPrice": 14.99,
-    "validFrom": "2026-12-13",
-    "validTo": "2026-12-24",
-    "source": "https://www.kaufda.de/Angebote/Monster",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "allensbach-edeka-edeka-zum-riesenberg-5-allensbach-single-2026-12-21-0-88",
@@ -55,27 +37,9 @@
     "validFrom": "2026-12-21",
     "validTo": "2026-12-24",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Monster",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-20T10:44:03Z"
-  },
-  {
-    "id": "allensbach-mueller-region-multipack-2026-12-13-12-99",
-    "city": "allensbach",
-    "store": "Müller",
-    "chain": "Müller",
-    "address": "Filiale im Raum Allensbach",
-    "product": "Monster Energy Ultra (versch. Sorten)",
-    "packType": "multipack",
-    "unitCount": null,
-    "price": 12.99,
-    "pricePerUnit": null,
-    "regularPrice": 14.99,
-    "validFrom": "2026-12-13",
-    "validTo": "2026-12-24",
-    "source": "https://www.kaufda.de/Angebote/Monster",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "source": "https://www.marktguru.de/b/monster-energy",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "allensbach-trinkgut-region-single-2026-12-21-0-88",
@@ -95,7 +59,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "bodman-ludwigshafen-edeka-edeka-salzbachaecker-9-bodman-ludwigshafen-single-2026-12-21-0-88",
@@ -117,25 +81,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
-  },
-  {
-    "id": "bodman-ludwigshafen-mueller-region-multipack-2026-12-13-12-99",
-    "city": "bodman-ludwigshafen",
-    "store": "Müller",
-    "chain": "Müller",
-    "address": "Filiale im Raum Bodman-Ludwigshafen",
-    "product": "Monster Energy Ultra (versch. Sorten)",
-    "packType": "multipack",
-    "unitCount": null,
-    "price": 12.99,
-    "pricePerUnit": null,
-    "regularPrice": 14.99,
-    "validFrom": "2026-12-13",
-    "validTo": "2026-12-24",
-    "source": "https://www.kaufda.de/Angebote/Monster",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "bodman-ludwigshafen-trinkgut-region-single-2026-12-21-0-88",
@@ -155,7 +101,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "engen-edeka-edeka-hegaustrasse-5a-engen-single-2026-12-21-0-88",
@@ -177,7 +123,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "gailingen-am-hochrhein-edeka-edeka-auf-der-hoehe-4-gailingen-am-hochrhein-single-2026-12-21-0-88",
@@ -199,25 +145,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
-  },
-  {
-    "id": "gailingen-am-hochrhein-mueller-region-multipack-2026-12-13-12-99",
-    "city": "gailingen-am-hochrhein",
-    "store": "Müller",
-    "chain": "Müller",
-    "address": "Filiale im Raum Gailingen am Hochrhein",
-    "product": "Monster Energy Ultra (versch. Sorten)",
-    "packType": "multipack",
-    "unitCount": null,
-    "price": 12.99,
-    "pricePerUnit": null,
-    "regularPrice": 14.99,
-    "validFrom": "2026-12-13",
-    "validTo": "2026-12-24",
-    "source": "https://www.kaufda.de/Angebote/Monster",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "gottmadingen-edeka-edeka-erwin-dietrich-strasse-6-gottmadingen-single-2026-12-21-0-88",
@@ -239,27 +167,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
-  },
-  {
-    "id": "gottmadingen-mueller-mueller-hauptstrasse-gottmadingen-multipack-2026-12-13-12-99",
-    "city": "gottmadingen",
-    "store": "Müller Hauptstraße",
-    "chain": "Müller",
-    "address": "Hauptstraße, 78244 Gottmadingen",
-    "lat": 47.736531,
-    "lon": 8.772592,
-    "product": "Monster Energy Ultra (versch. Sorten)",
-    "packType": "multipack",
-    "unitCount": null,
-    "price": 12.99,
-    "pricePerUnit": null,
-    "regularPrice": 14.99,
-    "validFrom": "2026-12-13",
-    "validTo": "2026-12-24",
-    "source": "https://www.kaufda.de/Angebote/Monster",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "hilzingen-edeka-edeka-sportgelaende-hilzingen-single-2026-12-21-0-88",
@@ -281,25 +189,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
-  },
-  {
-    "id": "hilzingen-mueller-region-multipack-2026-12-13-12-99",
-    "city": "hilzingen",
-    "store": "Müller",
-    "chain": "Müller",
-    "address": "Filiale im Raum Hilzingen",
-    "product": "Monster Energy Ultra (versch. Sorten)",
-    "packType": "multipack",
-    "unitCount": null,
-    "price": 12.99,
-    "pricePerUnit": null,
-    "regularPrice": 14.99,
-    "validFrom": "2026-12-13",
-    "validTo": "2026-12-24",
-    "source": "https://www.kaufda.de/Angebote/Monster",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "hohenfels-edeka-region-single-2026-12-21-0-88",
@@ -319,25 +209,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
-  },
-  {
-    "id": "hohenfels-mueller-region-multipack-2026-12-13-12-99",
-    "city": "hohenfels",
-    "store": "Müller",
-    "chain": "Müller",
-    "address": "Filiale im Raum Hohenfels",
-    "product": "Monster Energy Ultra (versch. Sorten)",
-    "packType": "multipack",
-    "unitCount": null,
-    "price": 12.99,
-    "pricePerUnit": null,
-    "regularPrice": 14.99,
-    "validFrom": "2026-12-13",
-    "validTo": "2026-12-24",
-    "source": "https://www.kaufda.de/Angebote/Monster",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "hohenfels-trinkgut-region-single-2026-12-21-0-88",
@@ -357,7 +229,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "konstanz-edeka-edeka-riedstrasse-2-konstanz-single-2026-12-21-0-88",
@@ -379,7 +251,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "konstanz-edeka-edeka-martin-schleyer-strasse-39-konstanz-single-2026-12-21-0-88",
@@ -401,7 +273,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "konstanz-edeka-edeka-bodanstrasse-20-konstanz-single-2026-12-21-0-88",
@@ -423,7 +295,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "konstanz-edeka-edeka-reichenaustrasse-36-konstanz-single-2026-12-21-0-88",
@@ -445,7 +317,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "konstanz-edeka-edeka-staader-strasse-2-konstanz-single-2026-12-21-0-88",
@@ -467,7 +339,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "konstanz-edeka-edeka-gottlieber-strasse-34-konstanz-single-2026-12-21-0-88",
@@ -489,7 +361,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "konstanz-edeka-edeka-allensbacher-strasse-3-konstanz-single-2026-12-21-0-88",
@@ -511,7 +383,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "konstanz-marktkauf-region-single-2026-12-21-0-88",
@@ -531,27 +403,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-20T10:44:03Z"
-  },
-  {
-    "id": "konstanz-mueller-mueller-marktstaette-13-konstanz-multipack-2026-12-13-12-99",
-    "city": "konstanz",
-    "store": "Müller Marktstätte",
-    "chain": "Müller",
-    "address": "Marktstätte 13, 78462 Konstanz",
-    "lat": 47.660164,
-    "lon": 9.175549,
-    "product": "Monster Energy Ultra (versch. Sorten)",
-    "packType": "multipack",
-    "unitCount": null,
-    "price": 12.99,
-    "pricePerUnit": null,
-    "regularPrice": 14.99,
-    "validFrom": "2026-12-13",
-    "validTo": "2026-12-24",
-    "source": "https://www.kaufda.de/Angebote/Monster",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "leonberg-edeka-edeka-leonberger-strasse-98-110-leonberg-single-2026-12-21-0-88",
@@ -573,7 +425,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "leonberg-edeka-edeka-ditzinger-strasse-77-leonberg-single-2026-12-21-0-88",
@@ -595,7 +447,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "leonberg-marktkauf-region-single-2026-12-21-0-88",
@@ -615,25 +467,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-20T10:44:03Z"
-  },
-  {
-    "id": "leonberg-mueller-region-multipack-2026-12-13-12-99",
-    "city": "leonberg",
-    "store": "Müller",
-    "chain": "Müller",
-    "address": "Filiale im Raum Leonberg",
-    "product": "Monster Energy Ultra (versch. Sorten)",
-    "packType": "multipack",
-    "unitCount": null,
-    "price": 12.99,
-    "pricePerUnit": null,
-    "regularPrice": 14.99,
-    "validFrom": "2026-12-13",
-    "validTo": "2026-12-24",
-    "source": "https://www.kaufda.de/Angebote/Monster",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "moos-edeka-edeka-radolfzeller-strasse-1-moos-single-2026-12-21-0-88",
@@ -655,25 +489,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
-  },
-  {
-    "id": "moos-mueller-region-multipack-2026-12-13-12-99",
-    "city": "moos",
-    "store": "Müller",
-    "chain": "Müller",
-    "address": "Filiale im Raum Moos",
-    "product": "Monster Energy Ultra (versch. Sorten)",
-    "packType": "multipack",
-    "unitCount": null,
-    "price": 12.99,
-    "pricePerUnit": null,
-    "regularPrice": 14.99,
-    "validFrom": "2026-12-13",
-    "validTo": "2026-12-24",
-    "source": "https://www.kaufda.de/Angebote/Monster",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "muehlhausen-ehingen-edeka-region-single-2026-12-21-0-88",
@@ -693,25 +509,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
-  },
-  {
-    "id": "muehlhausen-ehingen-mueller-region-multipack-2026-12-13-12-99",
-    "city": "muehlhausen-ehingen",
-    "store": "Müller",
-    "chain": "Müller",
-    "address": "Filiale im Raum Mühlhausen-Ehingen",
-    "product": "Monster Energy Ultra (versch. Sorten)",
-    "packType": "multipack",
-    "unitCount": null,
-    "price": 12.99,
-    "pricePerUnit": null,
-    "regularPrice": 14.99,
-    "validFrom": "2026-12-13",
-    "validTo": "2026-12-24",
-    "source": "https://www.kaufda.de/Angebote/Monster",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "oehningen-edeka-region-single-2026-12-21-0-88",
@@ -731,7 +529,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "orsingen-nenzingen-edeka-region-single-2026-12-21-0-88",
@@ -751,25 +549,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
-  },
-  {
-    "id": "orsingen-nenzingen-mueller-region-multipack-2026-12-13-12-99",
-    "city": "orsingen-nenzingen",
-    "store": "Müller",
-    "chain": "Müller",
-    "address": "Filiale im Raum Orsingen-Nenzingen",
-    "product": "Monster Energy Ultra (versch. Sorten)",
-    "packType": "multipack",
-    "unitCount": null,
-    "price": 12.99,
-    "pricePerUnit": null,
-    "regularPrice": 14.99,
-    "validFrom": "2026-12-13",
-    "validTo": "2026-12-24",
-    "source": "https://www.kaufda.de/Angebote/Monster",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "orsingen-nenzingen-trinkgut-region-single-2026-12-21-0-88",
@@ -789,7 +569,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "radolfzell-am-bodensee-edeka-edeka-stockacher-strasse-radolfzell-am-bodensee-single-2026-12-21-0-88",
@@ -811,27 +591,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
-  },
-  {
-    "id": "radolfzell-am-bodensee-mueller-mueller-hoellturm-passage-radolfzell-am-bodensee-multipack-2026-12-13-12-99",
-    "city": "radolfzell-am-bodensee",
-    "store": "Müller Höllturm-Passage",
-    "chain": "Müller",
-    "address": "Höllturm-Passage, 78315 Radolfzell am Bodensee",
-    "lat": 47.738134,
-    "lon": 8.971237,
-    "product": "Monster Energy Ultra (versch. Sorten)",
-    "packType": "multipack",
-    "unitCount": null,
-    "price": 12.99,
-    "pricePerUnit": null,
-    "regularPrice": 14.99,
-    "validFrom": "2026-12-13",
-    "validTo": "2026-12-24",
-    "source": "https://www.kaufda.de/Angebote/Monster",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "radolfzell-am-bodensee-trinkgut-region-single-2026-12-21-0-88",
@@ -851,7 +611,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "reichenau-edeka-region-single-2026-12-21-0-88",
@@ -869,27 +629,9 @@
     "validFrom": "2026-12-21",
     "validTo": "2026-12-24",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Monster",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-20T10:44:03Z"
-  },
-  {
-    "id": "reichenau-mueller-region-multipack-2026-12-13-12-99",
-    "city": "reichenau",
-    "store": "Müller",
-    "chain": "Müller",
-    "address": "Filiale im Raum Reichenau",
-    "product": "Monster Energy Ultra (versch. Sorten)",
-    "packType": "multipack",
-    "unitCount": null,
-    "price": 12.99,
-    "pricePerUnit": null,
-    "regularPrice": 14.99,
-    "validFrom": "2026-12-13",
-    "validTo": "2026-12-24",
-    "source": "https://www.kaufda.de/Angebote/Monster",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "source": "https://www.marktguru.de/b/monster-energy",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "rielasingen-worblingen-edeka-edeka-zeppelinstrasse-4-rielasingen-worblingen-single-2026-12-21-0-88",
@@ -911,25 +653,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
-  },
-  {
-    "id": "rielasingen-worblingen-mueller-region-multipack-2026-12-13-12-99",
-    "city": "rielasingen-worblingen",
-    "store": "Müller",
-    "chain": "Müller",
-    "address": "Filiale im Raum Rielasingen-Worblingen",
-    "product": "Monster Energy Ultra (versch. Sorten)",
-    "packType": "multipack",
-    "unitCount": null,
-    "price": 12.99,
-    "pricePerUnit": null,
-    "regularPrice": 14.99,
-    "validFrom": "2026-12-13",
-    "validTo": "2026-12-24",
-    "source": "https://www.kaufda.de/Angebote/Monster",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "singen-edeka-edeka-bahnhofstrasse-29-singen-single-2026-12-21-0-88",
@@ -951,7 +675,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "singen-edeka-edeka-zeppelinstrasse-4-rielasingen-worblingen-single-2026-12-21-0-88",
@@ -973,7 +697,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "singen-edeka-edeka-unter-den-tannen-singen-single-2026-12-21-0-88",
@@ -995,27 +719,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
-  },
-  {
-    "id": "singen-mueller-mueller-bahnhofstrasse-29-singen-multipack-2026-12-13-12-99",
-    "city": "singen",
-    "store": "Müller Bahnhofstraße",
-    "chain": "Müller",
-    "address": "Bahnhofstraße 29, 78224 Singen (Hohentwiel)",
-    "lat": 47.759632,
-    "lon": 8.840563,
-    "product": "Monster Energy Ultra (versch. Sorten)",
-    "packType": "multipack",
-    "unitCount": null,
-    "price": 12.99,
-    "pricePerUnit": null,
-    "regularPrice": 14.99,
-    "validFrom": "2026-12-13",
-    "validTo": "2026-12-24",
-    "source": "https://www.kaufda.de/Angebote/Monster",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "singen-trinkgut-region-single-2026-12-21-0-88",
@@ -1035,7 +739,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "steisslingen-edeka-region-single-2026-12-21-0-88",
@@ -1055,25 +759,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
-  },
-  {
-    "id": "steisslingen-mueller-region-multipack-2026-12-13-12-99",
-    "city": "steisslingen",
-    "store": "Müller",
-    "chain": "Müller",
-    "address": "Filiale im Raum Steißlingen",
-    "product": "Monster Energy Ultra (versch. Sorten)",
-    "packType": "multipack",
-    "unitCount": null,
-    "price": 12.99,
-    "pricePerUnit": null,
-    "regularPrice": 14.99,
-    "validFrom": "2026-12-13",
-    "validTo": "2026-12-24",
-    "source": "https://www.kaufda.de/Angebote/Monster",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "steisslingen-trinkgut-region-single-2026-12-21-0-88",
@@ -1093,7 +779,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "stockach-edeka-edeka-zoznegger-strasse-23-stockach-single-2026-12-21-0-88",
@@ -1115,7 +801,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "stockach-edeka-edeka-bahnhofstrasse-10-stockach-single-2026-12-21-0-88",
@@ -1137,27 +823,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
-  },
-  {
-    "id": "stockach-mueller-mueller-goethestrasse-1-stockach-multipack-2026-12-13-12-99",
-    "city": "stockach",
-    "store": "Müller Goethestraße",
-    "chain": "Müller",
-    "address": "Goethestraße 1, 78333 Stockach",
-    "lat": 47.85112,
-    "lon": 9.010361,
-    "product": "Monster Energy Ultra (versch. Sorten)",
-    "packType": "multipack",
-    "unitCount": null,
-    "price": 12.99,
-    "pricePerUnit": null,
-    "regularPrice": 14.99,
-    "validFrom": "2026-12-13",
-    "validTo": "2026-12-24",
-    "source": "https://www.kaufda.de/Angebote/Monster",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "stockach-trinkgut-region-single-2026-12-21-0-88",
@@ -1177,7 +843,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "stuttgart-edeka-edeka-burgenlandstrasse-stuttgart-single-2026-12-21-0-88",
@@ -1199,7 +865,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "stuttgart-edeka-edeka-schemppstrasse-stuttgart-single-2026-12-21-0-88",
@@ -1221,7 +887,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "stuttgart-edeka-edeka-hackstrasse-2-1-stuttgart-single-2026-12-21-0-88",
@@ -1243,7 +909,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "stuttgart-edeka-edeka-flamingoweg-stuttgart-single-2026-12-21-0-88",
@@ -1265,7 +931,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "stuttgart-edeka-edeka-loewentorstrasse-257-stuttgart-single-2026-12-21-0-88",
@@ -1287,7 +953,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "stuttgart-edeka-edeka-griegstrasse-25-stuttgart-single-2026-12-21-0-88",
@@ -1309,7 +975,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "stuttgart-edeka-edeka-am-kochenhof-10-stuttgart-single-2026-12-21-0-88",
@@ -1331,7 +997,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "stuttgart-edeka-edeka-hauptstrasse-5-stuttgart-single-2026-12-21-0-88",
@@ -1353,7 +1019,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "stuttgart-edeka-edeka-kirchheimer-strasse-67-stuttgart-single-2026-12-21-0-88",
@@ -1375,7 +1041,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "stuttgart-edeka-edeka-epplestrasse-4-stuttgart-single-2026-12-21-0-88",
@@ -1397,7 +1063,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "stuttgart-edeka-edeka-europaplatz-20-stuttgart-single-2026-12-21-0-88",
@@ -1419,7 +1085,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "stuttgart-edeka-edeka-gaisburgstrasse-stuttgart-single-2026-12-21-0-88",
@@ -1441,7 +1107,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "stuttgart-edeka-edeka-grazer-strasse-34-stuttgart-single-2026-12-21-0-88",
@@ -1463,7 +1129,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "stuttgart-edeka-edeka-herdweg-24-stuttgart-single-2026-12-21-0-88",
@@ -1485,7 +1151,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "stuttgart-edeka-edeka-schlossstrasse-104-stuttgart-single-2026-12-21-0-88",
@@ -1507,7 +1173,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "stuttgart-edeka-edeka-ludwigsburger-strasse-109-stuttgart-single-2026-12-21-0-88",
@@ -1529,7 +1195,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "stuttgart-edeka-edeka-sophienstrasse-21-stuttgart-single-2026-12-21-0-88",
@@ -1551,7 +1217,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "stuttgart-edeka-edeka-stammheimer-strasse-stuttgart-single-2026-12-21-0-88",
@@ -1573,7 +1239,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "stuttgart-edeka-edeka-wallensteinstrasse-stuttgart-single-2026-12-21-0-88",
@@ -1595,7 +1261,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "stuttgart-edeka-edeka-rosensteinstrasse-37b-stuttgart-single-2026-12-21-0-88",
@@ -1617,7 +1283,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "stuttgart-edeka-edeka-wollgrasweg-stuttgart-single-2026-12-21-0-88",
@@ -1639,7 +1305,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "stuttgart-edeka-edeka-im-asemwald-46-stuttgart-single-2026-12-21-0-88",
@@ -1661,7 +1327,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "stuttgart-marktkauf-region-single-2026-12-21-0-88",
@@ -1681,127 +1347,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-20T10:44:03Z"
-  },
-  {
-    "id": "stuttgart-mueller-mueller-marktplatz-4-stuttgart-multipack-2026-12-13-12-99",
-    "city": "stuttgart",
-    "store": "Müller Beauty Store",
-    "chain": "Müller",
-    "address": "Marktplatz 4, 70173 Stuttgart",
-    "lat": 48.775427,
-    "lon": 9.177689,
-    "product": "Monster Energy Ultra (versch. Sorten)",
-    "packType": "multipack",
-    "unitCount": null,
-    "price": 12.99,
-    "pricePerUnit": null,
-    "regularPrice": 14.99,
-    "validFrom": "2026-12-13",
-    "validTo": "2026-12-24",
-    "source": "https://www.kaufda.de/Angebote/Monster",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-20T10:44:03Z"
-  },
-  {
-    "id": "stuttgart-mueller-mueller-europaplatz-20-stuttgart-multipack-2026-12-13-12-99",
-    "city": "stuttgart",
-    "store": "Müller Europaplatz",
-    "chain": "Müller",
-    "address": "Europaplatz 20, 70565 Stuttgart",
-    "lat": 48.713699,
-    "lon": 9.160236,
-    "product": "Monster Energy Ultra (versch. Sorten)",
-    "packType": "multipack",
-    "unitCount": null,
-    "price": 12.99,
-    "pricePerUnit": null,
-    "regularPrice": 14.99,
-    "validFrom": "2026-12-13",
-    "validTo": "2026-12-24",
-    "source": "https://www.kaufda.de/Angebote/Monster",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-20T10:44:03Z"
-  },
-  {
-    "id": "stuttgart-mueller-mueller-hauptstrasse-5-stuttgart-multipack-2026-12-13-12-99",
-    "city": "stuttgart",
-    "store": "Müller Hauptstraße",
-    "chain": "Müller",
-    "address": "Hauptstraße 5, 70563 Stuttgart",
-    "lat": 48.729439,
-    "lon": 9.112288,
-    "product": "Monster Energy Ultra (versch. Sorten)",
-    "packType": "multipack",
-    "unitCount": null,
-    "price": 12.99,
-    "pricePerUnit": null,
-    "regularPrice": 14.99,
-    "validFrom": "2026-12-13",
-    "validTo": "2026-12-24",
-    "source": "https://www.kaufda.de/Angebote/Monster",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-20T10:44:03Z"
-  },
-  {
-    "id": "stuttgart-mueller-mueller-koenigstrasse-5-stuttgart-multipack-2026-12-13-12-99",
-    "city": "stuttgart",
-    "store": "Müller Königstraße",
-    "chain": "Müller",
-    "address": "Königstraße 5, 70173 Stuttgart",
-    "lat": 48.780202,
-    "lon": 9.180166,
-    "product": "Monster Energy Ultra (versch. Sorten)",
-    "packType": "multipack",
-    "unitCount": null,
-    "price": 12.99,
-    "pricePerUnit": null,
-    "regularPrice": 14.99,
-    "validFrom": "2026-12-13",
-    "validTo": "2026-12-24",
-    "source": "https://www.kaufda.de/Angebote/Monster",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-20T10:44:03Z"
-  },
-  {
-    "id": "stuttgart-mueller-mueller-otto-hirsch-bruecken-17-stuttgart-multipack-2026-12-13-12-99",
-    "city": "stuttgart",
-    "store": "Müller Otto-Hirsch-Brücken",
-    "chain": "Müller",
-    "address": "Otto-Hirsch-Brücken 17, 70329 Stuttgart",
-    "lat": 48.760772,
-    "lon": 9.25541,
-    "product": "Monster Energy Ultra (versch. Sorten)",
-    "packType": "multipack",
-    "unitCount": null,
-    "price": 12.99,
-    "pricePerUnit": null,
-    "regularPrice": 14.99,
-    "validFrom": "2026-12-13",
-    "validTo": "2026-12-24",
-    "source": "https://www.kaufda.de/Angebote/Monster",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-20T10:44:03Z"
-  },
-  {
-    "id": "stuttgart-mueller-mueller-wildunger-strasse-2-4-stuttgart-multipack-2026-12-13-12-99",
-    "city": "stuttgart",
-    "store": "Müller Wildunger Straße",
-    "chain": "Müller",
-    "address": "Wildunger Straße 2-4, 70372 Stuttgart",
-    "lat": 48.80152,
-    "lon": 9.221288,
-    "product": "Monster Energy Ultra (versch. Sorten)",
-    "packType": "multipack",
-    "unitCount": null,
-    "price": 12.99,
-    "pricePerUnit": null,
-    "regularPrice": 14.99,
-    "validFrom": "2026-12-13",
-    "validTo": "2026-12-24",
-    "source": "https://www.kaufda.de/Angebote/Monster",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "tengen-edeka-edeka-marktstrasse-9-tengen-single-2026-12-21-0-88",
@@ -1823,7 +1369,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   },
   {
     "id": "volkertshausen-edeka-edeka-baerenloh-2-volkertshausen-single-2026-12-21-0-88",
@@ -1845,24 +1391,6 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-20T10:44:03Z"
-  },
-  {
-    "id": "volkertshausen-mueller-region-multipack-2026-12-13-12-99",
-    "city": "volkertshausen",
-    "store": "Müller",
-    "chain": "Müller",
-    "address": "Filiale im Raum Volkertshausen",
-    "product": "Monster Energy Ultra (versch. Sorten)",
-    "packType": "multipack",
-    "unitCount": null,
-    "price": 12.99,
-    "pricePerUnit": null,
-    "regularPrice": 14.99,
-    "validFrom": "2026-12-13",
-    "validTo": "2026-12-24",
-    "source": "https://www.kaufda.de/Angebote/Monster",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-20T10:44:03Z"
+    "lastUpdated": "2026-12-21T11:06:30Z"
   }
 ]
