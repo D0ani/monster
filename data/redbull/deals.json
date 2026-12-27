@@ -16,7 +16,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -35,9 +35,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "aach-kaufland-region-single-2026-12-28-0-75",
@@ -57,7 +57,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "aach-lidl-region-pack24-2026-12-28-19-99",
@@ -84,7 +84,27 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "aach-lidl-region-pack12-2027-01-07-10-99",
+    "city": "aach",
+    "store": "Lidl",
+    "chain": "Lidl",
+    "address": "Filiale im Raum Aach",
+    "product": "Red Bull",
+    "packType": "pack12",
+    "unitCount": 12,
+    "volumeLiters": 0.25,
+    "price": 10.99,
+    "pricePerUnit": 0.916,
+    "regularPrice": null,
+    "validFrom": "2027-01-07",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 3,00 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "aach-penny-region-single-2026-12-28-0-75",
@@ -104,7 +124,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "allensbach-aldi-sued-aldi-sued-prof-maier-leibnitz-strasse-14-allensbach-single-2026-12-28-0-75",
@@ -125,7 +145,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -146,9 +166,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "allensbach-kaufland-region-single-2026-12-28-0-75",
@@ -168,7 +188,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "allensbach-lidl-region-pack24-2026-12-28-19-99",
@@ -195,7 +215,27 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "allensbach-lidl-region-pack12-2027-01-07-10-99",
+    "city": "allensbach",
+    "store": "Lidl",
+    "chain": "Lidl",
+    "address": "Filiale im Raum Allensbach",
+    "product": "Red Bull",
+    "packType": "pack12",
+    "unitCount": 12,
+    "volumeLiters": 0.25,
+    "price": 10.99,
+    "pricePerUnit": 0.916,
+    "regularPrice": null,
+    "validFrom": "2027-01-07",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 3,00 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "allensbach-nahkauf-region-single-2026-12-28-0-99",
@@ -213,9 +253,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "allensbach-penny-region-single-2026-12-28-0-75",
@@ -235,7 +275,34 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "allensbach-penny-region-pack4-2026-12-28-3-96",
+    "city": "allensbach",
+    "store": "Penny",
+    "chain": "Penny",
+    "address": "Filiale im Raum Allensbach",
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack4",
+    "unitCount": 4,
+    "volumeLiters": 0.25,
+    "price": 3.96,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-12-28",
+    "validTo": "2027-01-02",
+    "app": {
+      "name": "PENNY-App",
+      "required": false,
+      "price": 3.0,
+      "bonus": null,
+      "text": "Mit PENNY-App nur 3,00 €"
+    },
+    "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "allensbach-thomas-philipps-region-single-2026-12-28-0-92",
@@ -255,7 +322,27 @@
     "note": "zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "allensbach-trinkgut-region-single-2026-12-28-0-79",
+    "city": "allensbach",
+    "store": "Trinkgut",
+    "chain": "Trinkgut",
+    "address": "Filiale im Raum Allensbach",
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.25,
+    "price": 0.79,
+    "pricePerUnit": 0.79,
+    "regularPrice": null,
+    "validFrom": "2026-12-28",
+    "validTo": "2027-01-02",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "bodman-ludwigshafen-aldi-sued-region-single-2026-12-28-0-75",
@@ -274,7 +361,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "bodman-ludwigshafen-edeka-edeka-salzbachaecker-9-bodman-ludwigshafen-single-2026-12-28-0-79",
@@ -294,9 +381,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "bodman-ludwigshafen-kaufland-region-single-2026-12-28-0-75",
@@ -316,7 +403,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "bodman-ludwigshafen-lidl-region-pack24-2026-12-28-19-99",
@@ -343,7 +430,27 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "bodman-ludwigshafen-lidl-region-pack12-2027-01-07-10-99",
+    "city": "bodman-ludwigshafen",
+    "store": "Lidl",
+    "chain": "Lidl",
+    "address": "Filiale im Raum Bodman-Ludwigshafen",
+    "product": "Red Bull",
+    "packType": "pack12",
+    "unitCount": 12,
+    "volumeLiters": 0.25,
+    "price": 10.99,
+    "pricePerUnit": 0.916,
+    "regularPrice": null,
+    "validFrom": "2027-01-07",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 3,00 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "bodman-ludwigshafen-penny-penny-breite-12-bodman-ludwigshafen-single-2026-12-28-0-75",
@@ -365,7 +472,36 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "bodman-ludwigshafen-penny-penny-breite-12-bodman-ludwigshafen-pack4-2026-12-28-3-96",
+    "city": "bodman-ludwigshafen",
+    "store": "PENNY Bodman",
+    "chain": "Penny",
+    "address": "Breite 12, 78351 Bodman-Ludwigshafen",
+    "lat": 47.803906,
+    "lon": 9.025161,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack4",
+    "unitCount": 4,
+    "volumeLiters": 0.25,
+    "price": 3.96,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-12-28",
+    "validTo": "2027-01-02",
+    "app": {
+      "name": "PENNY-App",
+      "required": false,
+      "price": 3.0,
+      "bonus": null,
+      "text": "Mit PENNY-App nur 3,00 €"
+    },
+    "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "bodman-ludwigshafen-rewe-region-single-2026-12-28-0-99",
@@ -383,9 +519,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "bodman-ludwigshafen-thomas-philipps-region-single-2026-12-28-0-92",
@@ -405,7 +541,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "bodman-ludwigshafen-trinkgut-region-single-2026-12-28-0-79",
@@ -423,9 +559,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "engen-aldi-sued-aldi-sued-hegaustrasse-4-engen-single-2026-12-28-0-75",
@@ -446,7 +582,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -467,9 +603,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "engen-kaufland-region-single-2026-12-28-0-75",
@@ -489,7 +625,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "engen-lidl-lidl-hegaustrasse-3-engen-pack24-2026-12-28-19-99",
@@ -518,7 +654,29 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "engen-lidl-lidl-hegaustrasse-3-engen-pack12-2027-01-07-10-99",
+    "city": "engen",
+    "store": "Lidl Hegaustraße",
+    "chain": "Lidl",
+    "address": "Hegaustraße 3, 78234 Engen",
+    "lat": 47.855727,
+    "lon": 8.770267,
+    "product": "Red Bull",
+    "packType": "pack12",
+    "unitCount": 12,
+    "volumeLiters": 0.25,
+    "price": 10.99,
+    "pricePerUnit": 0.916,
+    "regularPrice": null,
+    "validFrom": "2027-01-07",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 3,00 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "engen-penny-region-single-2026-12-28-0-75",
@@ -538,7 +696,34 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "engen-penny-region-pack4-2026-12-28-3-96",
+    "city": "engen",
+    "store": "Penny",
+    "chain": "Penny",
+    "address": "Filiale im Raum Engen",
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack4",
+    "unitCount": 4,
+    "volumeLiters": 0.25,
+    "price": 3.96,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-12-28",
+    "validTo": "2027-01-02",
+    "app": {
+      "name": "PENNY-App",
+      "required": false,
+      "price": 3.0,
+      "bonus": null,
+      "text": "Mit PENNY-App nur 3,00 €"
+    },
+    "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "engen-thomas-philipps-region-single-2026-12-28-0-92",
@@ -558,7 +743,7 @@
     "note": "zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "gailingen-am-hochrhein-aldi-sued-aldi-sued-auf-der-hoehe-2-gailingen-am-hochrhein-single-2026-12-28-0-75",
@@ -579,7 +764,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -600,9 +785,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "gailingen-am-hochrhein-kaufland-region-single-2026-12-28-0-75",
@@ -622,7 +807,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "gailingen-am-hochrhein-lidl-lidl-im-rheinauer-7-gailingen-am-hochrhein-pack24-2026-12-28-19-99",
@@ -651,7 +836,29 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "gailingen-am-hochrhein-lidl-lidl-im-rheinauer-7-gailingen-am-hochrhein-pack12-2027-01-07-10-99",
+    "city": "gailingen-am-hochrhein",
+    "store": "Lidl Im Rheinauer",
+    "chain": "Lidl",
+    "address": "Im Rheinauer 7, 78262 Gailingen am Hochrhein",
+    "lat": 47.696969,
+    "lon": 8.746105,
+    "product": "Red Bull",
+    "packType": "pack12",
+    "unitCount": 12,
+    "volumeLiters": 0.25,
+    "price": 10.99,
+    "pricePerUnit": 0.916,
+    "regularPrice": null,
+    "validFrom": "2027-01-07",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 3,00 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "gailingen-am-hochrhein-penny-region-single-2026-12-28-0-75",
@@ -671,7 +878,34 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "gailingen-am-hochrhein-penny-region-pack4-2026-12-28-3-96",
+    "city": "gailingen-am-hochrhein",
+    "store": "Penny",
+    "chain": "Penny",
+    "address": "Filiale im Raum Gailingen am Hochrhein",
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack4",
+    "unitCount": 4,
+    "volumeLiters": 0.25,
+    "price": 3.96,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-12-28",
+    "validTo": "2027-01-02",
+    "app": {
+      "name": "PENNY-App",
+      "required": false,
+      "price": 3.0,
+      "bonus": null,
+      "text": "Mit PENNY-App nur 3,00 €"
+    },
+    "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "gailingen-am-hochrhein-rewe-region-single-2026-12-28-0-99",
@@ -689,9 +923,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "gottmadingen-aldi-sued-aldi-sued-kornblumenweg-39-gottmadingen-single-2026-12-28-0-75",
@@ -712,7 +946,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -733,9 +967,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "gottmadingen-kaufland-region-single-2026-12-28-0-75",
@@ -755,7 +989,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "gottmadingen-lidl-lidl-hauptstrasse-5-gottmadingen-pack24-2026-12-28-19-99",
@@ -784,7 +1018,29 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "gottmadingen-lidl-lidl-hauptstrasse-5-gottmadingen-pack12-2027-01-07-10-99",
+    "city": "gottmadingen",
+    "store": "Lidl Hauptstraße",
+    "chain": "Lidl",
+    "address": "Hauptstraße 5, 78244 Gottmadingen",
+    "lat": 47.736988,
+    "lon": 8.771831,
+    "product": "Red Bull",
+    "packType": "pack12",
+    "unitCount": 12,
+    "volumeLiters": 0.25,
+    "price": 10.99,
+    "pricePerUnit": 0.916,
+    "regularPrice": null,
+    "validFrom": "2027-01-07",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 3,00 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "gottmadingen-lidl-lidl-stockenweg-4-gottmadingen-pack24-2026-12-28-19-99",
@@ -813,7 +1069,29 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "gottmadingen-lidl-lidl-stockenweg-4-gottmadingen-pack12-2027-01-07-10-99",
+    "city": "gottmadingen",
+    "store": "Lidl Stockenweg",
+    "chain": "Lidl",
+    "address": "Stockenweg 4, 78244 Gottmadingen",
+    "lat": 47.737992,
+    "lon": 8.739336,
+    "product": "Red Bull",
+    "packType": "pack12",
+    "unitCount": 12,
+    "volumeLiters": 0.25,
+    "price": 10.99,
+    "pricePerUnit": 0.916,
+    "regularPrice": null,
+    "validFrom": "2027-01-07",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 3,00 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "gottmadingen-penny-region-single-2026-12-28-0-75",
@@ -833,7 +1111,34 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "gottmadingen-penny-region-pack4-2026-12-28-3-96",
+    "city": "gottmadingen",
+    "store": "Penny",
+    "chain": "Penny",
+    "address": "Filiale im Raum Gottmadingen",
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack4",
+    "unitCount": 4,
+    "volumeLiters": 0.25,
+    "price": 3.96,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-12-28",
+    "validTo": "2027-01-02",
+    "app": {
+      "name": "PENNY-App",
+      "required": false,
+      "price": 3.0,
+      "bonus": null,
+      "text": "Mit PENNY-App nur 3,00 €"
+    },
+    "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "gottmadingen-rewe-rewe-hauptstrasse-7-1-gottmadingen-single-2026-12-28-0-99",
@@ -853,9 +1158,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "hilzingen-aldi-sued-region-single-2026-12-28-0-75",
@@ -874,7 +1179,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -895,9 +1200,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "hilzingen-kaufland-region-single-2026-12-28-0-75",
@@ -917,7 +1222,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "hilzingen-lidl-region-pack24-2026-12-28-19-99",
@@ -944,7 +1249,27 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "hilzingen-lidl-region-pack12-2027-01-07-10-99",
+    "city": "hilzingen",
+    "store": "Lidl",
+    "chain": "Lidl",
+    "address": "Filiale im Raum Hilzingen",
+    "product": "Red Bull",
+    "packType": "pack12",
+    "unitCount": 12,
+    "volumeLiters": 0.25,
+    "price": 10.99,
+    "pricePerUnit": 0.916,
+    "regularPrice": null,
+    "validFrom": "2027-01-07",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 3,00 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "hilzingen-penny-region-single-2026-12-28-0-75",
@@ -964,7 +1289,34 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "hilzingen-penny-region-pack4-2026-12-28-3-96",
+    "city": "hilzingen",
+    "store": "Penny",
+    "chain": "Penny",
+    "address": "Filiale im Raum Hilzingen",
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack4",
+    "unitCount": 4,
+    "volumeLiters": 0.25,
+    "price": 3.96,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-12-28",
+    "validTo": "2027-01-02",
+    "app": {
+      "name": "PENNY-App",
+      "required": false,
+      "price": 3.0,
+      "bonus": null,
+      "text": "Mit PENNY-App nur 3,00 €"
+    },
+    "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "hilzingen-rewe-region-single-2026-12-28-0-99",
@@ -982,9 +1334,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "hohenfels-aldi-sued-region-single-2026-12-28-0-75",
@@ -1003,7 +1355,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -1022,9 +1374,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "hohenfels-kaufland-region-single-2026-12-28-0-75",
@@ -1044,7 +1396,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "hohenfels-lidl-region-pack24-2026-12-28-19-99",
@@ -1071,7 +1423,27 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "hohenfels-lidl-region-pack12-2027-01-07-10-99",
+    "city": "hohenfels",
+    "store": "Lidl",
+    "chain": "Lidl",
+    "address": "Filiale im Raum Hohenfels",
+    "product": "Red Bull",
+    "packType": "pack12",
+    "unitCount": 12,
+    "volumeLiters": 0.25,
+    "price": 10.99,
+    "pricePerUnit": 0.916,
+    "regularPrice": null,
+    "validFrom": "2027-01-07",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 3,00 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "hohenfels-nahkauf-nahkauf-hauptstrasse-40-hohenfels-single-2026-12-28-0-99",
@@ -1091,9 +1463,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "hohenfels-penny-region-single-2026-12-28-0-75",
@@ -1113,7 +1485,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "hohenfels-thomas-philipps-region-single-2026-12-28-0-92",
@@ -1133,7 +1505,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "hohenfels-trinkgut-region-single-2026-12-28-0-79",
@@ -1151,9 +1523,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "konstanz-aldi-sued-aldi-sued-bodanplatz-1-konstanz-single-2026-12-28-0-75",
@@ -1174,7 +1546,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -1196,7 +1568,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -1217,9 +1589,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "konstanz-edeka-edeka-martin-schleyer-strasse-39-konstanz-single-2026-12-28-0-79",
@@ -1239,9 +1611,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "konstanz-edeka-edeka-bodanstrasse-20-konstanz-single-2026-12-28-0-79",
@@ -1261,9 +1633,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "konstanz-edeka-edeka-reichenaustrasse-36-konstanz-single-2026-12-28-0-79",
@@ -1283,9 +1655,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "konstanz-edeka-edeka-staader-strasse-2-konstanz-single-2026-12-28-0-79",
@@ -1305,9 +1677,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "konstanz-edeka-edeka-gottlieber-strasse-34-konstanz-single-2026-12-28-0-79",
@@ -1327,9 +1699,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "konstanz-edeka-edeka-allensbacher-strasse-3-konstanz-single-2026-12-28-0-79",
@@ -1349,9 +1721,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "konstanz-kaufland-kaufland-carl-benz-strasse-22-konstanz-single-2026-12-28-0-75",
@@ -1373,7 +1745,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "konstanz-kaufland-kaufland-zaehringerplatz-9-konstanz-single-2026-12-28-0-75",
@@ -1395,7 +1767,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "konstanz-lidl-lidl-kreuzlinger-strasse-konstanz-pack24-2026-12-28-19-99",
@@ -1424,7 +1796,29 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "konstanz-lidl-lidl-kreuzlinger-strasse-konstanz-pack12-2027-01-07-10-99",
+    "city": "konstanz",
+    "store": "Lidl Kreuzlinger Straße",
+    "chain": "Lidl",
+    "address": "Kreuzlinger Straße, 78462 Konstanz",
+    "lat": 47.657168,
+    "lon": 9.171389,
+    "product": "Red Bull",
+    "packType": "pack12",
+    "unitCount": 12,
+    "volumeLiters": 0.25,
+    "price": 10.99,
+    "pricePerUnit": 0.916,
+    "regularPrice": null,
+    "validFrom": "2027-01-07",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 3,00 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "konstanz-lidl-lidl-max-stromeyer-strasse-15-konstanz-pack24-2026-12-28-19-99",
@@ -1453,7 +1847,29 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "konstanz-lidl-lidl-max-stromeyer-strasse-15-konstanz-pack12-2027-01-07-10-99",
+    "city": "konstanz",
+    "store": "Lidl Max-Stromeyer-Straße",
+    "chain": "Lidl",
+    "address": "Max-Stromeyer-Straße 15, 78467 Konstanz",
+    "lat": 47.674345,
+    "lon": 9.165263,
+    "product": "Red Bull",
+    "packType": "pack12",
+    "unitCount": 12,
+    "volumeLiters": 0.25,
+    "price": 10.99,
+    "pricePerUnit": 0.916,
+    "regularPrice": null,
+    "validFrom": "2027-01-07",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 3,00 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "konstanz-marktkauf-region-single-2026-12-28-0-79",
@@ -1473,7 +1889,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "konstanz-penny-penny-mainaustrasse-konstanz-single-2026-12-28-0-75",
@@ -1495,7 +1911,36 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "konstanz-penny-penny-mainaustrasse-konstanz-pack4-2026-12-28-3-96",
+    "city": "konstanz",
+    "store": "Penny Mainaustraße",
+    "chain": "Penny",
+    "address": "Mainaustraße, 78464 Konstanz",
+    "lat": 47.682075,
+    "lon": 9.202275,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack4",
+    "unitCount": 4,
+    "volumeLiters": 0.25,
+    "price": 3.96,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-12-28",
+    "validTo": "2027-01-02",
+    "app": {
+      "name": "PENNY-App",
+      "required": false,
+      "price": 3.0,
+      "bonus": null,
+      "text": "Mit PENNY-App nur 3,00 €"
+    },
+    "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "konstanz-penny-penny-sonnenbuehlstrasse-98-konstanz-single-2026-12-28-0-75",
@@ -1517,7 +1962,36 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "konstanz-penny-penny-sonnenbuehlstrasse-98-konstanz-pack4-2026-12-28-3-96",
+    "city": "konstanz",
+    "store": "Penny Sonnenbühlstraße",
+    "chain": "Penny",
+    "address": "Sonnenbühlstraße 98, 78464 Konstanz",
+    "lat": 47.675538,
+    "lon": 9.197383,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack4",
+    "unitCount": 4,
+    "volumeLiters": 0.25,
+    "price": 3.96,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-12-28",
+    "validTo": "2027-01-02",
+    "app": {
+      "name": "PENNY-App",
+      "required": false,
+      "price": 3.0,
+      "bonus": null,
+      "text": "Mit PENNY-App nur 3,00 €"
+    },
+    "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "konstanz-penny-penny-stifterstrasse-65-konstanz-single-2026-12-28-0-75",
@@ -1539,7 +2013,36 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "konstanz-penny-penny-stifterstrasse-65-konstanz-pack4-2026-12-28-3-96",
+    "city": "konstanz",
+    "store": "Penny Stifterstraße",
+    "chain": "Penny",
+    "address": "Stifterstraße 65, 78467 Konstanz",
+    "lat": 47.687451,
+    "lon": 9.156281,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack4",
+    "unitCount": 4,
+    "volumeLiters": 0.25,
+    "price": 3.96,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-12-28",
+    "validTo": "2027-01-02",
+    "app": {
+      "name": "PENNY-App",
+      "required": false,
+      "price": 3.0,
+      "bonus": null,
+      "text": "Mit PENNY-App nur 3,00 €"
+    },
+    "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "konstanz-penny-penny-wollmatinger-strasse-22-konstanz-single-2026-12-28-0-75",
@@ -1561,7 +2064,36 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "konstanz-penny-penny-wollmatinger-strasse-22-konstanz-pack4-2026-12-28-3-96",
+    "city": "konstanz",
+    "store": "Penny Wollmatinger Straße",
+    "chain": "Penny",
+    "address": "Wollmatinger Straße 22, 78467 Konstanz",
+    "lat": 47.676141,
+    "lon": 9.18017,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack4",
+    "unitCount": 4,
+    "volumeLiters": 0.25,
+    "price": 3.96,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-12-28",
+    "validTo": "2027-01-02",
+    "app": {
+      "name": "PENNY-App",
+      "required": false,
+      "price": 3.0,
+      "bonus": null,
+      "text": "Mit PENNY-App nur 3,00 €"
+    },
+    "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "konstanz-rewe-rewe-max-stromeyer-strasse-55-konstanz-single-2026-12-28-0-99",
@@ -1581,9 +2113,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "konstanz-rewe-rewe-schneckenburgstrasse-3-konstanz-single-2026-12-28-0-99",
@@ -1603,9 +2135,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "konstanz-thomas-philipps-region-single-2026-12-28-0-92",
@@ -1625,7 +2157,7 @@
     "note": "zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "leonberg-aldi-sued-aldi-sued-schweizermuehle-9-leonberg-single-2026-12-28-0-75",
@@ -1646,7 +2178,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -1668,7 +2200,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -1689,9 +2221,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "leonberg-edeka-edeka-ditzinger-strasse-77-leonberg-single-2026-12-28-0-79",
@@ -1711,9 +2243,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "leonberg-kaufland-kaufland-roemerstrasse-34-leonberg-single-2026-12-28-0-75",
@@ -1735,7 +2267,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "leonberg-lidl-lidl-ditzinger-strasse-79-leonberg-pack24-2026-12-28-19-99",
@@ -1764,7 +2296,29 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "leonberg-lidl-lidl-ditzinger-strasse-79-leonberg-pack12-2027-01-07-10-99",
+    "city": "leonberg",
+    "store": "Lidl Ditzinger Straße",
+    "chain": "Lidl",
+    "address": "Ditzinger Straße 79, 71229 Leonberg",
+    "lat": 48.817635,
+    "lon": 9.026732,
+    "product": "Red Bull",
+    "packType": "pack12",
+    "unitCount": 12,
+    "volumeLiters": 0.25,
+    "price": 10.99,
+    "pricePerUnit": 0.916,
+    "regularPrice": null,
+    "validFrom": "2027-01-07",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 3,00 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "leonberg-lidl-lidl-glemseckstrasse-65-leonberg-pack24-2026-12-28-19-99",
@@ -1793,7 +2347,29 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "leonberg-lidl-lidl-glemseckstrasse-65-leonberg-pack12-2027-01-07-10-99",
+    "city": "leonberg",
+    "store": "Lidl Glemseckstraße",
+    "chain": "Lidl",
+    "address": "Glemseckstraße 65, 71229 Leonberg",
+    "lat": 48.784908,
+    "lon": 9.019853,
+    "product": "Red Bull",
+    "packType": "pack12",
+    "unitCount": 12,
+    "volumeLiters": 0.25,
+    "price": 10.99,
+    "pricePerUnit": 0.916,
+    "regularPrice": null,
+    "validFrom": "2027-01-07",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 3,00 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "leonberg-marktkauf-region-single-2026-12-28-0-79",
@@ -1813,7 +2389,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "leonberg-penny-region-single-2026-12-28-0-75",
@@ -1833,7 +2409,34 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "leonberg-penny-region-pack4-2026-12-28-3-96",
+    "city": "leonberg",
+    "store": "Penny",
+    "chain": "Penny",
+    "address": "Filiale im Raum Leonberg",
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack4",
+    "unitCount": 4,
+    "volumeLiters": 0.25,
+    "price": 3.96,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-12-28",
+    "validTo": "2027-01-02",
+    "app": {
+      "name": "PENNY-App",
+      "required": false,
+      "price": 3.0,
+      "bonus": null,
+      "text": "Mit PENNY-App nur 3,00 €"
+    },
+    "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "leonberg-rewe-rewe-roemerstrasse-25-leonberg-single-2026-12-28-0-99",
@@ -1853,9 +2456,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "moos-aldi-sued-region-single-2026-12-28-0-75",
@@ -1874,7 +2477,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -1895,9 +2498,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "moos-kaufland-region-single-2026-12-28-0-75",
@@ -1917,7 +2520,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "moos-lidl-region-pack24-2026-12-28-19-99",
@@ -1944,7 +2547,47 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "moos-lidl-region-pack12-2027-01-07-10-99",
+    "city": "moos",
+    "store": "Lidl",
+    "chain": "Lidl",
+    "address": "Filiale im Raum Moos",
+    "product": "Red Bull",
+    "packType": "pack12",
+    "unitCount": 12,
+    "volumeLiters": 0.25,
+    "price": 10.99,
+    "pricePerUnit": 0.916,
+    "regularPrice": null,
+    "validFrom": "2027-01-07",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 3,00 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "moos-nahkauf-region-single-2026-12-28-0-99",
+    "city": "moos",
+    "store": "Nahkauf",
+    "chain": "Nahkauf",
+    "address": "Filiale im Raum Moos",
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.25,
+    "price": 0.99,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-12-28",
+    "validTo": "2027-01-02",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "moos-penny-region-single-2026-12-28-0-75",
@@ -1964,7 +2607,34 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "moos-penny-region-pack4-2026-12-28-3-96",
+    "city": "moos",
+    "store": "Penny",
+    "chain": "Penny",
+    "address": "Filiale im Raum Moos",
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack4",
+    "unitCount": 4,
+    "volumeLiters": 0.25,
+    "price": 3.96,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-12-28",
+    "validTo": "2027-01-02",
+    "app": {
+      "name": "PENNY-App",
+      "required": false,
+      "price": 3.0,
+      "bonus": null,
+      "text": "Mit PENNY-App nur 3,00 €"
+    },
+    "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "moos-rewe-region-single-2026-12-28-0-99",
@@ -1982,9 +2652,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "muehlhausen-ehingen-aldi-sued-aldi-sued-hohenkraeher-bruehl-27-muehlhausen-ehingen-single-2026-12-28-0-75",
@@ -2005,7 +2675,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -2024,9 +2694,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "muehlhausen-ehingen-kaufland-region-single-2026-12-28-0-75",
@@ -2046,7 +2716,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "muehlhausen-ehingen-lidl-region-pack24-2026-12-28-19-99",
@@ -2073,7 +2743,27 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "muehlhausen-ehingen-lidl-region-pack12-2027-01-07-10-99",
+    "city": "muehlhausen-ehingen",
+    "store": "Lidl",
+    "chain": "Lidl",
+    "address": "Filiale im Raum Mühlhausen-Ehingen",
+    "product": "Red Bull",
+    "packType": "pack12",
+    "unitCount": 12,
+    "volumeLiters": 0.25,
+    "price": 10.99,
+    "pricePerUnit": 0.916,
+    "regularPrice": null,
+    "validFrom": "2027-01-07",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 3,00 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "muehlhausen-ehingen-penny-region-single-2026-12-28-0-75",
@@ -2093,7 +2783,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "muehlhausen-ehingen-rewe-region-single-2026-12-28-0-99",
@@ -2113,7 +2803,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "oehningen-aldi-sued-region-single-2026-12-28-0-75",
@@ -2132,7 +2822,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -2151,9 +2841,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "oehningen-kaufland-region-single-2026-12-28-0-75",
@@ -2173,7 +2863,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "oehningen-lidl-lidl-hoeristrasse-3-oehningen-pack24-2026-12-28-19-99",
@@ -2202,7 +2892,29 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "oehningen-lidl-lidl-hoeristrasse-3-oehningen-pack12-2027-01-07-10-99",
+    "city": "oehningen",
+    "store": "Lidl Höristraße",
+    "chain": "Lidl",
+    "address": "Höristraße 3, 78337 Öhningen",
+    "lat": 47.66004,
+    "lon": 8.889323,
+    "product": "Red Bull",
+    "packType": "pack12",
+    "unitCount": 12,
+    "volumeLiters": 0.25,
+    "price": 10.99,
+    "pricePerUnit": 0.916,
+    "regularPrice": null,
+    "validFrom": "2027-01-07",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 3,00 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "oehningen-penny-region-single-2026-12-28-0-75",
@@ -2222,7 +2934,34 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "oehningen-penny-region-pack4-2026-12-28-3-96",
+    "city": "oehningen",
+    "store": "Penny",
+    "chain": "Penny",
+    "address": "Filiale im Raum Öhningen",
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack4",
+    "unitCount": 4,
+    "volumeLiters": 0.25,
+    "price": 3.96,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-12-28",
+    "validTo": "2027-01-02",
+    "app": {
+      "name": "PENNY-App",
+      "required": false,
+      "price": 3.0,
+      "bonus": null,
+      "text": "Mit PENNY-App nur 3,00 €"
+    },
+    "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "orsingen-nenzingen-aldi-sued-region-single-2026-12-28-0-75",
@@ -2241,7 +2980,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -2260,9 +2999,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "orsingen-nenzingen-kaufland-region-single-2026-12-28-0-75",
@@ -2282,7 +3021,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "orsingen-nenzingen-lidl-region-pack24-2026-12-28-19-99",
@@ -2309,7 +3048,27 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "orsingen-nenzingen-lidl-region-pack12-2027-01-07-10-99",
+    "city": "orsingen-nenzingen",
+    "store": "Lidl",
+    "chain": "Lidl",
+    "address": "Filiale im Raum Orsingen-Nenzingen",
+    "product": "Red Bull",
+    "packType": "pack12",
+    "unitCount": 12,
+    "volumeLiters": 0.25,
+    "price": 10.99,
+    "pricePerUnit": 0.916,
+    "regularPrice": null,
+    "validFrom": "2027-01-07",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 3,00 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "orsingen-nenzingen-penny-region-single-2026-12-28-0-75",
@@ -2329,7 +3088,34 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "orsingen-nenzingen-penny-region-pack4-2026-12-28-3-96",
+    "city": "orsingen-nenzingen",
+    "store": "Penny",
+    "chain": "Penny",
+    "address": "Filiale im Raum Orsingen-Nenzingen",
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack4",
+    "unitCount": 4,
+    "volumeLiters": 0.25,
+    "price": 3.96,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-12-28",
+    "validTo": "2027-01-02",
+    "app": {
+      "name": "PENNY-App",
+      "required": false,
+      "price": 3.0,
+      "bonus": null,
+      "text": "Mit PENNY-App nur 3,00 €"
+    },
+    "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "orsingen-nenzingen-trinkgut-region-single-2026-12-28-0-79",
@@ -2347,9 +3133,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "radolfzell-am-bodensee-aldi-sued-aldi-sued-eisenbahnstrasse-1-2-radolfzell-am-bodensee-single-2026-12-28-0-75",
@@ -2370,7 +3156,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -2391,9 +3177,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "radolfzell-am-bodensee-kaufland-kaufland-markthallenstrasse-1-radolfzell-am-bodensee-single-2026-12-28-0-75",
@@ -2415,7 +3201,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "radolfzell-am-bodensee-lidl-lidl-lippenwiese-11-radolfzell-am-bodensee-pack24-2026-12-28-19-99",
@@ -2444,7 +3230,29 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "radolfzell-am-bodensee-lidl-lidl-lippenwiese-11-radolfzell-am-bodensee-pack12-2027-01-07-10-99",
+    "city": "radolfzell-am-bodensee",
+    "store": "Lidl Lippenwiese",
+    "chain": "Lidl",
+    "address": "Lippenwiese 11, 78315 Radolfzell am Bodensee",
+    "lat": 47.745386,
+    "lon": 8.954539,
+    "product": "Red Bull",
+    "packType": "pack12",
+    "unitCount": 12,
+    "volumeLiters": 0.25,
+    "price": 10.99,
+    "pricePerUnit": 0.916,
+    "regularPrice": null,
+    "validFrom": "2027-01-07",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 3,00 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "radolfzell-am-bodensee-nahkauf-nahkauf-konstanzer-strasse-26-radolfzell-am-bodensee-single-2026-12-28-0-99",
@@ -2464,9 +3272,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "radolfzell-am-bodensee-penny-region-single-2026-12-28-0-75",
@@ -2486,7 +3294,34 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "radolfzell-am-bodensee-penny-region-pack4-2026-12-28-3-96",
+    "city": "radolfzell-am-bodensee",
+    "store": "Penny",
+    "chain": "Penny",
+    "address": "Filiale im Raum Radolfzell am Bodensee",
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack4",
+    "unitCount": 4,
+    "volumeLiters": 0.25,
+    "price": 3.96,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-12-28",
+    "validTo": "2027-01-02",
+    "app": {
+      "name": "PENNY-App",
+      "required": false,
+      "price": 3.0,
+      "bonus": null,
+      "text": "Mit PENNY-App nur 3,00 €"
+    },
+    "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "radolfzell-am-bodensee-rewe-rewe-boehringer-strasse-57-radolfzell-am-bodensee-single-2026-12-28-0-99",
@@ -2506,9 +3341,29 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "radolfzell-am-bodensee-trinkgut-region-single-2026-12-28-0-79",
+    "city": "radolfzell-am-bodensee",
+    "store": "Trinkgut",
+    "chain": "Trinkgut",
+    "address": "Filiale im Raum Radolfzell am Bodensee",
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.25,
+    "price": 0.79,
+    "pricePerUnit": 0.79,
+    "regularPrice": null,
+    "validFrom": "2026-12-28",
+    "validTo": "2027-01-02",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "reichenau-aldi-sued-region-single-2026-12-28-0-75",
@@ -2527,7 +3382,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -2546,9 +3401,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "reichenau-kaufland-region-single-2026-12-28-0-75",
@@ -2568,7 +3423,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "reichenau-lidl-lidl-am-wollmatinger-ried-2-reichenau-pack24-2026-12-28-19-99",
@@ -2597,7 +3452,29 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "reichenau-lidl-lidl-am-wollmatinger-ried-2-reichenau-pack12-2027-01-07-10-99",
+    "city": "reichenau",
+    "store": "Lidl Am Wollmatinger Ried",
+    "chain": "Lidl",
+    "address": "Am Wollmatinger Ried 2, 78479 Reichenau",
+    "lat": 47.688431,
+    "lon": 9.123445,
+    "product": "Red Bull",
+    "packType": "pack12",
+    "unitCount": 12,
+    "volumeLiters": 0.25,
+    "price": 10.99,
+    "pricePerUnit": 0.916,
+    "regularPrice": null,
+    "validFrom": "2027-01-07",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 3,00 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "reichenau-nahkauf-nahkauf-am-voegelisberg-9-reichenau-single-2026-12-28-0-99",
@@ -2619,7 +3496,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "reichenau-penny-region-single-2026-12-28-0-75",
@@ -2639,7 +3516,54 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "reichenau-penny-region-pack4-2026-12-28-3-96",
+    "city": "reichenau",
+    "store": "Penny",
+    "chain": "Penny",
+    "address": "Filiale im Raum Reichenau",
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack4",
+    "unitCount": 4,
+    "volumeLiters": 0.25,
+    "price": 3.96,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-12-28",
+    "validTo": "2027-01-02",
+    "app": {
+      "name": "PENNY-App",
+      "required": false,
+      "price": 3.0,
+      "bonus": null,
+      "text": "Mit PENNY-App nur 3,00 €"
+    },
+    "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "reichenau-rewe-region-single-2026-12-28-0-99",
+    "city": "reichenau",
+    "store": "Rewe",
+    "chain": "Rewe",
+    "address": "Filiale im Raum Reichenau",
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.25,
+    "price": 0.99,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-12-28",
+    "validTo": "2027-01-02",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "reichenau-thomas-philipps-region-single-2026-12-28-0-92",
@@ -2659,7 +3583,7 @@
     "note": "zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "rielasingen-worblingen-aldi-sued-aldi-sued-werner-von-siemens-strasse-3-rielasingen-worblingen-single-2026-12-28-0-75",
@@ -2680,7 +3604,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -2701,9 +3625,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "rielasingen-worblingen-kaufland-region-single-2026-12-28-0-75",
@@ -2723,7 +3647,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "rielasingen-worblingen-lidl-region-pack24-2026-12-28-19-99",
@@ -2750,7 +3674,47 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "rielasingen-worblingen-lidl-region-pack12-2027-01-07-10-99",
+    "city": "rielasingen-worblingen",
+    "store": "Lidl",
+    "chain": "Lidl",
+    "address": "Filiale im Raum Rielasingen-Worblingen",
+    "product": "Red Bull",
+    "packType": "pack12",
+    "unitCount": 12,
+    "volumeLiters": 0.25,
+    "price": 10.99,
+    "pricePerUnit": 0.916,
+    "regularPrice": null,
+    "validFrom": "2027-01-07",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 3,00 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "rielasingen-worblingen-nahkauf-region-single-2026-12-28-0-99",
+    "city": "rielasingen-worblingen",
+    "store": "Nahkauf",
+    "chain": "Nahkauf",
+    "address": "Filiale im Raum Rielasingen-Worblingen",
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.25,
+    "price": 0.99,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-12-28",
+    "validTo": "2027-01-02",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "rielasingen-worblingen-penny-penny-gaenseweide-10-rielasingen-worblingen-single-2026-12-28-0-75",
@@ -2772,7 +3736,36 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "rielasingen-worblingen-penny-penny-gaenseweide-10-rielasingen-worblingen-pack4-2026-12-28-3-96",
+    "city": "rielasingen-worblingen",
+    "store": "Penny Gänseweide",
+    "chain": "Penny",
+    "address": "Gänseweide 10, 78239 Rielasingen-Worblingen",
+    "lat": 47.728431,
+    "lon": 8.850241,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack4",
+    "unitCount": 4,
+    "volumeLiters": 0.25,
+    "price": 3.96,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-12-28",
+    "validTo": "2027-01-02",
+    "app": {
+      "name": "PENNY-App",
+      "required": false,
+      "price": 3.0,
+      "bonus": null,
+      "text": "Mit PENNY-App nur 3,00 €"
+    },
+    "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "rielasingen-worblingen-rewe-region-single-2026-12-28-0-99",
@@ -2790,9 +3783,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "singen-aldi-sued-aldi-sued-industriestrasse-5-singen-single-2026-12-28-0-75",
@@ -2813,7 +3806,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -2835,7 +3828,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -2857,7 +3850,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -2878,9 +3871,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "singen-edeka-edeka-zeppelinstrasse-4-rielasingen-worblingen-single-2026-12-28-0-79",
@@ -2900,9 +3893,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "singen-edeka-edeka-unter-den-tannen-singen-single-2026-12-28-0-79",
@@ -2922,9 +3915,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "singen-kaufland-kaufland-georg-fischer-strasse-15-singen-single-2026-12-28-0-75",
@@ -2946,7 +3939,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "singen-lidl-lidl-heinrich-weber-platz-singen-pack24-2026-12-28-19-99",
@@ -2975,7 +3968,29 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "singen-lidl-lidl-heinrich-weber-platz-singen-pack12-2027-01-07-10-99",
+    "city": "singen",
+    "store": "Lidl Heinrich-Weber-Platz",
+    "chain": "Lidl",
+    "address": "Heinrich-Weber-Platz, 78224 Singen (Hohentwiel)",
+    "lat": 47.763013,
+    "lon": 8.838263,
+    "product": "Red Bull",
+    "packType": "pack12",
+    "unitCount": 12,
+    "volumeLiters": 0.25,
+    "price": 10.99,
+    "pricePerUnit": 0.916,
+    "regularPrice": null,
+    "validFrom": "2027-01-07",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 3,00 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "singen-lidl-lidl-rielasinger-strasse-singen-pack24-2026-12-28-19-99",
@@ -3004,7 +4019,29 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "singen-lidl-lidl-rielasinger-strasse-singen-pack12-2027-01-07-10-99",
+    "city": "singen",
+    "store": "Lidl Rielasinger Straße",
+    "chain": "Lidl",
+    "address": "Rielasinger Straße, 78224 Singen (Hohentwiel)",
+    "lat": 47.755149,
+    "lon": 8.839668,
+    "product": "Red Bull",
+    "packType": "pack12",
+    "unitCount": 12,
+    "volumeLiters": 0.25,
+    "price": 10.99,
+    "pricePerUnit": 0.916,
+    "regularPrice": null,
+    "validFrom": "2027-01-07",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 3,00 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "singen-nahkauf-nahkauf-uhlandstrasse-54-singen-single-2026-12-28-0-99",
@@ -3024,9 +4061,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "singen-penny-penny-gaenseweide-10-rielasingen-worblingen-single-2026-12-28-0-75",
@@ -3048,7 +4085,36 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "singen-penny-penny-gaenseweide-10-rielasingen-worblingen-pack4-2026-12-28-3-96",
+    "city": "singen",
+    "store": "Penny Gänseweide",
+    "chain": "Penny",
+    "address": "Gänseweide 10, 78239 Rielasingen-Worblingen",
+    "lat": 47.728431,
+    "lon": 8.850241,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack4",
+    "unitCount": 4,
+    "volumeLiters": 0.25,
+    "price": 3.96,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-12-28",
+    "validTo": "2027-01-02",
+    "app": {
+      "name": "PENNY-App",
+      "required": false,
+      "price": 3.0,
+      "bonus": null,
+      "text": "Mit PENNY-App nur 3,00 €"
+    },
+    "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "singen-rewe-rewe-forststrasse-14-singen-single-2026-12-28-0-99",
@@ -3068,9 +4134,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "singen-rewe-rewe-holzeckstrasse-2-singen-single-2026-12-28-0-99",
@@ -3090,9 +4156,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "singen-rewe-rewe-steisslinger-strasse-singen-single-2026-12-28-0-99",
@@ -3112,9 +4178,29 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "singen-trinkgut-region-single-2026-12-28-0-79",
+    "city": "singen",
+    "store": "Trinkgut",
+    "chain": "Trinkgut",
+    "address": "Filiale im Raum Singen",
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.25,
+    "price": 0.79,
+    "pricePerUnit": 0.79,
+    "regularPrice": null,
+    "validFrom": "2026-12-28",
+    "validTo": "2027-01-02",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "steisslingen-aldi-sued-region-single-2026-12-28-0-75",
@@ -3133,7 +4219,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -3152,9 +4238,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "steisslingen-kaufland-region-single-2026-12-28-0-75",
@@ -3174,7 +4260,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "steisslingen-lidl-region-pack24-2026-12-28-19-99",
@@ -3201,7 +4287,27 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "steisslingen-lidl-region-pack12-2027-01-07-10-99",
+    "city": "steisslingen",
+    "store": "Lidl",
+    "chain": "Lidl",
+    "address": "Filiale im Raum Steißlingen",
+    "product": "Red Bull",
+    "packType": "pack12",
+    "unitCount": 12,
+    "volumeLiters": 0.25,
+    "price": 10.99,
+    "pricePerUnit": 0.916,
+    "regularPrice": null,
+    "validFrom": "2027-01-07",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 3,00 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "steisslingen-penny-region-single-2026-12-28-0-75",
@@ -3221,7 +4327,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "steisslingen-trinkgut-region-single-2026-12-28-0-79",
@@ -3239,9 +4345,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stockach-aldi-sued-aldi-sued-messkircher-strasse-2-stockach-single-2026-12-28-0-75",
@@ -3262,7 +4368,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -3284,7 +4390,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -3305,9 +4411,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stockach-edeka-edeka-bahnhofstrasse-10-stockach-single-2026-12-28-0-79",
@@ -3327,9 +4433,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stockach-kaufland-region-single-2026-12-28-0-75",
@@ -3349,7 +4455,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stockach-lidl-region-pack24-2026-12-28-19-99",
@@ -3376,7 +4482,47 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "stockach-lidl-region-pack12-2027-01-07-10-99",
+    "city": "stockach",
+    "store": "Lidl",
+    "chain": "Lidl",
+    "address": "Filiale im Raum Stockach",
+    "product": "Red Bull",
+    "packType": "pack12",
+    "unitCount": 12,
+    "volumeLiters": 0.25,
+    "price": 10.99,
+    "pricePerUnit": 0.916,
+    "regularPrice": null,
+    "validFrom": "2027-01-07",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 3,00 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "stockach-nahkauf-region-single-2026-12-28-0-99",
+    "city": "stockach",
+    "store": "Nahkauf",
+    "chain": "Nahkauf",
+    "address": "Filiale im Raum Stockach",
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.25,
+    "price": 0.99,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-12-28",
+    "validTo": "2027-01-02",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stockach-penny-region-single-2026-12-28-0-75",
@@ -3396,7 +4542,34 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "stockach-penny-region-pack4-2026-12-28-3-96",
+    "city": "stockach",
+    "store": "Penny",
+    "chain": "Penny",
+    "address": "Filiale im Raum Stockach",
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack4",
+    "unitCount": 4,
+    "volumeLiters": 0.25,
+    "price": 3.96,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-12-28",
+    "validTo": "2027-01-02",
+    "app": {
+      "name": "PENNY-App",
+      "required": false,
+      "price": 3.0,
+      "bonus": null,
+      "text": "Mit PENNY-App nur 3,00 €"
+    },
+    "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stockach-rewe-rewe-dillstrasse-2-stockach-single-2026-12-28-0-99",
@@ -3416,9 +4589,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stockach-rewe-rewe-oberdorfstrasse-stockach-single-2026-12-28-0-99",
@@ -3438,9 +4611,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stockach-thomas-philipps-region-single-2026-12-28-0-92",
@@ -3460,7 +4633,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stockach-trinkgut-region-single-2026-12-28-0-79",
@@ -3478,9 +4651,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-aldi-sued-aldi-sued-adalbert-stifter-strasse-103-stuttgart-single-2026-12-28-0-75",
@@ -3501,7 +4674,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -3523,7 +4696,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -3545,7 +4718,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -3567,7 +4740,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -3589,7 +4762,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -3611,7 +4784,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -3633,7 +4806,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -3655,7 +4828,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -3677,7 +4850,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -3699,7 +4872,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -3721,7 +4894,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -3743,7 +4916,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -3765,7 +4938,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -3787,7 +4960,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -3809,7 +4982,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -3831,7 +5004,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -3853,7 +5026,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -3875,7 +5048,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -3897,7 +5070,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -3918,9 +5091,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-edeka-edeka-schemppstrasse-stuttgart-single-2026-12-28-0-79",
@@ -3940,9 +5113,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-edeka-edeka-hackstrasse-2-1-stuttgart-single-2026-12-28-0-79",
@@ -3962,9 +5135,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-edeka-edeka-flamingoweg-stuttgart-single-2026-12-28-0-79",
@@ -3984,9 +5157,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-edeka-edeka-loewentorstrasse-257-stuttgart-single-2026-12-28-0-79",
@@ -4006,9 +5179,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-edeka-edeka-griegstrasse-25-stuttgart-single-2026-12-28-0-79",
@@ -4028,9 +5201,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-edeka-edeka-am-kochenhof-10-stuttgart-single-2026-12-28-0-79",
@@ -4050,9 +5223,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-edeka-edeka-hauptstrasse-5-stuttgart-single-2026-12-28-0-79",
@@ -4072,9 +5245,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-edeka-edeka-kirchheimer-strasse-67-stuttgart-single-2026-12-28-0-79",
@@ -4094,9 +5267,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-edeka-edeka-epplestrasse-4-stuttgart-single-2026-12-28-0-79",
@@ -4116,9 +5289,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-edeka-edeka-europaplatz-20-stuttgart-single-2026-12-28-0-79",
@@ -4138,9 +5311,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-edeka-edeka-gaisburgstrasse-stuttgart-single-2026-12-28-0-79",
@@ -4160,9 +5333,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-edeka-edeka-grazer-strasse-34-stuttgart-single-2026-12-28-0-79",
@@ -4182,9 +5355,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-edeka-edeka-herdweg-24-stuttgart-single-2026-12-28-0-79",
@@ -4204,9 +5377,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-edeka-edeka-schlossstrasse-104-stuttgart-single-2026-12-28-0-79",
@@ -4226,9 +5399,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-edeka-edeka-ludwigsburger-strasse-109-stuttgart-single-2026-12-28-0-79",
@@ -4248,9 +5421,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-edeka-edeka-sophienstrasse-21-stuttgart-single-2026-12-28-0-79",
@@ -4270,9 +5443,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-edeka-edeka-stammheimer-strasse-stuttgart-single-2026-12-28-0-79",
@@ -4292,9 +5465,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-edeka-edeka-wallensteinstrasse-stuttgart-single-2026-12-28-0-79",
@@ -4314,9 +5487,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-edeka-edeka-rosensteinstrasse-37b-stuttgart-single-2026-12-28-0-79",
@@ -4336,9 +5509,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-edeka-edeka-wollgrasweg-stuttgart-single-2026-12-28-0-79",
@@ -4358,9 +5531,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-edeka-edeka-im-asemwald-46-stuttgart-single-2026-12-28-0-79",
@@ -4380,9 +5553,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-kaufland-kaufland-aldinger-strasse-70-stuttgart-single-2026-12-28-0-75",
@@ -4404,7 +5577,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-kaufland-kaufland-augsburger-strasse-460-stuttgart-single-2026-12-28-0-75",
@@ -4426,7 +5599,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-kaufland-kaufland-rembrandtstrasse-47-stuttgart-single-2026-12-28-0-75",
@@ -4448,7 +5621,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-kaufland-kaufland-schwabenplatz-1-stuttgart-single-2026-12-28-0-75",
@@ -4470,7 +5643,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-kaufland-kaufland-wildunger-strasse-2-4-stuttgart-single-2026-12-28-0-75",
@@ -4492,7 +5665,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-lidl-lidl-adestrasse-30-stuttgart-pack24-2026-12-28-19-99",
@@ -4521,7 +5694,29 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "stuttgart-lidl-lidl-adestrasse-30-stuttgart-pack12-2027-01-07-10-99",
+    "city": "stuttgart",
+    "store": "Lidl Adestraße",
+    "chain": "Lidl",
+    "address": "Adestraße 30, 70435 Stuttgart",
+    "lat": 48.834945,
+    "lon": 9.158489,
+    "product": "Red Bull",
+    "packType": "pack12",
+    "unitCount": 12,
+    "volumeLiters": 0.25,
+    "price": 10.99,
+    "pricePerUnit": 0.916,
+    "regularPrice": null,
+    "validFrom": "2027-01-07",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 3,00 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-lidl-lidl-blumenstrasse-18-20-stuttgart-pack24-2026-12-28-19-99",
@@ -4550,7 +5745,29 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "stuttgart-lidl-lidl-blumenstrasse-18-20-stuttgart-pack12-2027-01-07-10-99",
+    "city": "stuttgart",
+    "store": "Lidl Blumenstraße",
+    "chain": "Lidl",
+    "address": "Blumenstraße 18-20, 70182 Stuttgart",
+    "lat": 48.773416,
+    "lon": 9.185823,
+    "product": "Red Bull",
+    "packType": "pack12",
+    "unitCount": 12,
+    "volumeLiters": 0.25,
+    "price": 10.99,
+    "pricePerUnit": 0.916,
+    "regularPrice": null,
+    "validFrom": "2027-01-07",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 3,00 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-lidl-lidl-bottroper-strasse-8a-stuttgart-pack24-2026-12-28-19-99",
@@ -4579,7 +5796,29 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "stuttgart-lidl-lidl-bottroper-strasse-8a-stuttgart-pack12-2027-01-07-10-99",
+    "city": "stuttgart",
+    "store": "Lidl Bottroper Straße",
+    "chain": "Lidl",
+    "address": "Bottroper Straße 8a, 70376 Stuttgart",
+    "lat": 48.818177,
+    "lon": 9.213746,
+    "product": "Red Bull",
+    "packType": "pack12",
+    "unitCount": 12,
+    "volumeLiters": 0.25,
+    "price": 10.99,
+    "pricePerUnit": 0.916,
+    "regularPrice": null,
+    "validFrom": "2027-01-07",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 3,00 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-lidl-lidl-gerlinger-strasse-96-stuttgart-pack24-2026-12-28-19-99",
@@ -4608,7 +5847,29 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "stuttgart-lidl-lidl-gerlinger-strasse-96-stuttgart-pack12-2027-01-07-10-99",
+    "city": "stuttgart",
+    "store": "Lidl Gerlinger Straße",
+    "chain": "Lidl",
+    "address": "Gerlinger Straße 96, 70499 Stuttgart",
+    "lat": 48.814325,
+    "lon": 9.086336,
+    "product": "Red Bull",
+    "packType": "pack12",
+    "unitCount": 12,
+    "volumeLiters": 0.25,
+    "price": 10.99,
+    "pricePerUnit": 0.916,
+    "regularPrice": null,
+    "validFrom": "2027-01-07",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 3,00 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-lidl-lidl-griegstrasse-2-stuttgart-pack24-2026-12-28-19-99",
@@ -4637,7 +5898,29 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "stuttgart-lidl-lidl-griegstrasse-2-stuttgart-pack12-2027-01-07-10-99",
+    "city": "stuttgart",
+    "store": "Lidl Griegstraße",
+    "chain": "Lidl",
+    "address": "Griegstraße 2, 70195 Stuttgart",
+    "lat": 48.778784,
+    "lon": 9.125611,
+    "product": "Red Bull",
+    "packType": "pack12",
+    "unitCount": 12,
+    "volumeLiters": 0.25,
+    "price": 10.99,
+    "pricePerUnit": 0.916,
+    "regularPrice": null,
+    "validFrom": "2027-01-07",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 3,00 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-lidl-lidl-hauptstaetter-strasse-111-stuttgart-pack24-2026-12-28-19-99",
@@ -4666,7 +5949,29 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "stuttgart-lidl-lidl-hauptstaetter-strasse-111-stuttgart-pack12-2027-01-07-10-99",
+    "city": "stuttgart",
+    "store": "Lidl Hauptstätter Straße",
+    "chain": "Lidl",
+    "address": "Hauptstätter Straße 111, 70178 Stuttgart",
+    "lat": 48.767082,
+    "lon": 9.172417,
+    "product": "Red Bull",
+    "packType": "pack12",
+    "unitCount": 12,
+    "volumeLiters": 0.25,
+    "price": 10.99,
+    "pricePerUnit": 0.916,
+    "regularPrice": null,
+    "validFrom": "2027-01-07",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 3,00 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-lidl-lidl-heigelinstrasse-4-stuttgart-pack24-2026-12-28-19-99",
@@ -4695,7 +6000,29 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "stuttgart-lidl-lidl-heigelinstrasse-4-stuttgart-pack12-2027-01-07-10-99",
+    "city": "stuttgart",
+    "store": "Lidl Heigelinstraße",
+    "chain": "Lidl",
+    "address": "Heigelinstraße 4, 70567 Stuttgart",
+    "lat": 48.71346,
+    "lon": 9.164836,
+    "product": "Red Bull",
+    "packType": "pack12",
+    "unitCount": 12,
+    "volumeLiters": 0.25,
+    "price": 10.99,
+    "pricePerUnit": 0.916,
+    "regularPrice": null,
+    "validFrom": "2027-01-07",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 3,00 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-lidl-lidl-heiligenwiesen-35-stuttgart-pack24-2026-12-28-19-99",
@@ -4724,7 +6051,29 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "stuttgart-lidl-lidl-heiligenwiesen-35-stuttgart-pack12-2027-01-07-10-99",
+    "city": "stuttgart",
+    "store": "Lidl Heiligenwiesen",
+    "chain": "Lidl",
+    "address": "Heiligenwiesen 35, 70327 Stuttgart",
+    "lat": 48.762574,
+    "lon": 9.253384,
+    "product": "Red Bull",
+    "packType": "pack12",
+    "unitCount": 12,
+    "volumeLiters": 0.25,
+    "price": 10.99,
+    "pricePerUnit": 0.916,
+    "regularPrice": null,
+    "validFrom": "2027-01-07",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 3,00 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-lidl-lidl-hofener-strasse-126-stuttgart-pack24-2026-12-28-19-99",
@@ -4753,7 +6102,29 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "stuttgart-lidl-lidl-hofener-strasse-126-stuttgart-pack12-2027-01-07-10-99",
+    "city": "stuttgart",
+    "store": "Lidl Hofener Straße",
+    "chain": "Lidl",
+    "address": "Hofener Straße 126, 70374 Stuttgart",
+    "lat": 48.814506,
+    "lon": 9.226944,
+    "product": "Red Bull",
+    "packType": "pack12",
+    "unitCount": 12,
+    "volumeLiters": 0.25,
+    "price": 10.99,
+    "pricePerUnit": 0.916,
+    "regularPrice": null,
+    "validFrom": "2027-01-07",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 3,00 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-lidl-lidl-marienstrasse-12-stuttgart-pack24-2026-12-28-19-99",
@@ -4782,7 +6153,29 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "stuttgart-lidl-lidl-marienstrasse-12-stuttgart-pack12-2027-01-07-10-99",
+    "city": "stuttgart",
+    "store": "Lidl Marienstraße",
+    "chain": "Lidl",
+    "address": "Marienstraße 12, 70178 Stuttgart",
+    "lat": 48.773496,
+    "lon": 9.17324,
+    "product": "Red Bull",
+    "packType": "pack12",
+    "unitCount": 12,
+    "volumeLiters": 0.25,
+    "price": 10.99,
+    "pricePerUnit": 0.916,
+    "regularPrice": null,
+    "validFrom": "2027-01-07",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 3,00 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-lidl-lidl-osterbronnstrasse-50-stuttgart-pack24-2026-12-28-19-99",
@@ -4811,7 +6204,29 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "stuttgart-lidl-lidl-osterbronnstrasse-50-stuttgart-pack12-2027-01-07-10-99",
+    "city": "stuttgart",
+    "store": "Lidl Osterbronnstraße",
+    "chain": "Lidl",
+    "address": "Osterbronnstraße 50, 70565 Stuttgart",
+    "lat": 48.718555,
+    "lon": 9.112562,
+    "product": "Red Bull",
+    "packType": "pack12",
+    "unitCount": 12,
+    "volumeLiters": 0.25,
+    "price": 10.99,
+    "pricePerUnit": 0.916,
+    "regularPrice": null,
+    "validFrom": "2027-01-07",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 3,00 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-lidl-lidl-pforzheimer-strasse-338-342-stuttgart-pack24-2026-12-28-19-99",
@@ -4840,7 +6255,29 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "stuttgart-lidl-lidl-pforzheimer-strasse-338-342-stuttgart-pack12-2027-01-07-10-99",
+    "city": "stuttgart",
+    "store": "Lidl Pforzheimer Straße",
+    "chain": "Lidl",
+    "address": "Pforzheimer Straße 338-342, 70499 Stuttgart",
+    "lat": 48.814127,
+    "lon": 9.116653,
+    "product": "Red Bull",
+    "packType": "pack12",
+    "unitCount": 12,
+    "volumeLiters": 0.25,
+    "price": 10.99,
+    "pricePerUnit": 0.916,
+    "regularPrice": null,
+    "validFrom": "2027-01-07",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 3,00 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-lidl-lidl-rosensteinstrasse-55-stuttgart-pack24-2026-12-28-19-99",
@@ -4869,7 +6306,29 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "stuttgart-lidl-lidl-rosensteinstrasse-55-stuttgart-pack12-2027-01-07-10-99",
+    "city": "stuttgart",
+    "store": "Lidl Rosensteinstraße",
+    "chain": "Lidl",
+    "address": "Rosensteinstraße 55, 70191 Stuttgart",
+    "lat": 48.799038,
+    "lon": 9.194116,
+    "product": "Red Bull",
+    "packType": "pack12",
+    "unitCount": 12,
+    "volumeLiters": 0.25,
+    "price": 10.99,
+    "pricePerUnit": 0.916,
+    "regularPrice": null,
+    "validFrom": "2027-01-07",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 3,00 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-lidl-lidl-schwabstrasse-91-stuttgart-pack24-2026-12-28-19-99",
@@ -4898,7 +6357,29 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "stuttgart-lidl-lidl-schwabstrasse-91-stuttgart-pack12-2027-01-07-10-99",
+    "city": "stuttgart",
+    "store": "Lidl Schwabstraße",
+    "chain": "Lidl",
+    "address": "Schwabstraße 91, 70193 Stuttgart",
+    "lat": 48.775486,
+    "lon": 9.155695,
+    "product": "Red Bull",
+    "packType": "pack12",
+    "unitCount": 12,
+    "volumeLiters": 0.25,
+    "price": 10.99,
+    "pricePerUnit": 0.916,
+    "regularPrice": null,
+    "validFrom": "2027-01-07",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 3,00 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-lidl-lidl-stuttgarter-strasse-32-stuttgart-pack24-2026-12-28-19-99",
@@ -4927,7 +6408,29 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "stuttgart-lidl-lidl-stuttgarter-strasse-32-stuttgart-pack12-2027-01-07-10-99",
+    "city": "stuttgart",
+    "store": "Lidl Stuttgarter Straße",
+    "chain": "Lidl",
+    "address": "Stuttgarter Straße 32, 70469 Stuttgart",
+    "lat": 48.811307,
+    "lon": 9.165502,
+    "product": "Red Bull",
+    "packType": "pack12",
+    "unitCount": 12,
+    "volumeLiters": 0.25,
+    "price": 10.99,
+    "pricePerUnit": 0.916,
+    "regularPrice": null,
+    "validFrom": "2027-01-07",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 3,00 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-lidl-lidl-unter-dem-birkenkopf-19-stuttgart-pack24-2026-12-28-19-99",
@@ -4956,7 +6459,29 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "stuttgart-lidl-lidl-unter-dem-birkenkopf-19-stuttgart-pack12-2027-01-07-10-99",
+    "city": "stuttgart",
+    "store": "Lidl Unter dem Birkenkopf",
+    "chain": "Lidl",
+    "address": "Unter dem Birkenkopf 19, 70197 Stuttgart",
+    "lat": 48.768418,
+    "lon": 9.140883,
+    "product": "Red Bull",
+    "packType": "pack12",
+    "unitCount": 12,
+    "volumeLiters": 0.25,
+    "price": 10.99,
+    "pricePerUnit": 0.916,
+    "regularPrice": null,
+    "validFrom": "2027-01-07",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 3,00 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-lidl-lidl-vaihinger-strasse-115-stuttgart-pack24-2026-12-28-19-99",
@@ -4985,7 +6510,29 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "stuttgart-lidl-lidl-vaihinger-strasse-115-stuttgart-pack12-2027-01-07-10-99",
+    "city": "stuttgart",
+    "store": "Lidl Vaihinger Straße",
+    "chain": "Lidl",
+    "address": "Vaihinger Straße 115, 70567 Stuttgart",
+    "lat": 48.727742,
+    "lon": 9.138525,
+    "product": "Red Bull",
+    "packType": "pack12",
+    "unitCount": 12,
+    "volumeLiters": 0.25,
+    "price": 10.99,
+    "pricePerUnit": 0.916,
+    "regularPrice": null,
+    "validFrom": "2027-01-07",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 3,00 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-lidl-lidl-wildunger-strasse-4-stuttgart-pack24-2026-12-28-19-99",
@@ -5014,7 +6561,29 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "stuttgart-lidl-lidl-wildunger-strasse-4-stuttgart-pack12-2027-01-07-10-99",
+    "city": "stuttgart",
+    "store": "Lidl Wildunger Straße",
+    "chain": "Lidl",
+    "address": "Wildunger Straße 4, 70372 Stuttgart",
+    "lat": 48.801292,
+    "lon": 9.222041,
+    "product": "Red Bull",
+    "packType": "pack12",
+    "unitCount": 12,
+    "volumeLiters": 0.25,
+    "price": 10.99,
+    "pricePerUnit": 0.916,
+    "regularPrice": null,
+    "validFrom": "2027-01-07",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 3,00 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-marktkauf-region-single-2026-12-28-0-79",
@@ -5034,7 +6603,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-penny-penny-birkheckenstrasse-4-stuttgart-single-2026-12-28-0-75",
@@ -5056,7 +6625,36 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "stuttgart-penny-penny-birkheckenstrasse-4-stuttgart-pack4-2026-12-28-3-96",
+    "city": "stuttgart",
+    "store": "Penny Birkheckenstraße",
+    "chain": "Penny",
+    "address": "Birkheckenstraße 4, 70599 Stuttgart",
+    "lat": 48.722528,
+    "lon": 9.208899,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack4",
+    "unitCount": 4,
+    "volumeLiters": 0.25,
+    "price": 3.96,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-12-28",
+    "validTo": "2027-01-02",
+    "app": {
+      "name": "PENNY-App",
+      "required": false,
+      "price": 3.0,
+      "bonus": null,
+      "text": "Mit PENNY-App nur 3,00 €"
+    },
+    "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-penny-penny-bottroper-strasse-16-stuttgart-single-2026-12-28-0-75",
@@ -5078,7 +6676,36 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "stuttgart-penny-penny-bottroper-strasse-16-stuttgart-pack4-2026-12-28-3-96",
+    "city": "stuttgart",
+    "store": "Penny Bottroper Straße",
+    "chain": "Penny",
+    "address": "Bottroper Straße 16, 70376 Stuttgart",
+    "lat": 48.817935,
+    "lon": 9.214864,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack4",
+    "unitCount": 4,
+    "volumeLiters": 0.25,
+    "price": 3.96,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-12-28",
+    "validTo": "2027-01-02",
+    "app": {
+      "name": "PENNY-App",
+      "required": false,
+      "price": 3.0,
+      "bonus": null,
+      "text": "Mit PENNY-App nur 3,00 €"
+    },
+    "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-penny-penny-breitscheidstrasse-12-stuttgart-single-2026-12-28-0-75",
@@ -5100,7 +6727,36 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "stuttgart-penny-penny-breitscheidstrasse-12-stuttgart-pack4-2026-12-28-3-96",
+    "city": "stuttgart",
+    "store": "Penny Breitscheidstraße",
+    "chain": "Penny",
+    "address": "Breitscheidstraße 12, 70174 Stuttgart",
+    "lat": 48.779593,
+    "lon": 9.167273,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack4",
+    "unitCount": 4,
+    "volumeLiters": 0.25,
+    "price": 3.96,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-12-28",
+    "validTo": "2027-01-02",
+    "app": {
+      "name": "PENNY-App",
+      "required": false,
+      "price": 3.0,
+      "bonus": null,
+      "text": "Mit PENNY-App nur 3,00 €"
+    },
+    "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-penny-penny-flamingoweg-stuttgart-single-2026-12-28-0-75",
@@ -5122,7 +6778,36 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "stuttgart-penny-penny-flamingoweg-stuttgart-pack4-2026-12-28-3-96",
+    "city": "stuttgart",
+    "store": "Penny Flamingoweg",
+    "chain": "Penny",
+    "address": "Flamingoweg, 70378 Stuttgart",
+    "lat": 48.830137,
+    "lon": 9.231361,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack4",
+    "unitCount": 4,
+    "volumeLiters": 0.25,
+    "price": 3.96,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-12-28",
+    "validTo": "2027-01-02",
+    "app": {
+      "name": "PENNY-App",
+      "required": false,
+      "price": 3.0,
+      "bonus": null,
+      "text": "Mit PENNY-App nur 3,00 €"
+    },
+    "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-penny-penny-haldenrainstrasse-77-stuttgart-single-2026-12-28-0-75",
@@ -5144,7 +6829,36 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "stuttgart-penny-penny-haldenrainstrasse-77-stuttgart-pack4-2026-12-28-3-96",
+    "city": "stuttgart",
+    "store": "Penny Haldenrainstraße",
+    "chain": "Penny",
+    "address": "Haldenrainstraße 77, 70437 Stuttgart",
+    "lat": 48.831133,
+    "lon": 9.186727,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack4",
+    "unitCount": 4,
+    "volumeLiters": 0.25,
+    "price": 3.96,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-12-28",
+    "validTo": "2027-01-02",
+    "app": {
+      "name": "PENNY-App",
+      "required": false,
+      "price": 3.0,
+      "bonus": null,
+      "text": "Mit PENNY-App nur 3,00 €"
+    },
+    "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-penny-penny-haussmannstrasse-103-stuttgart-single-2026-12-28-0-75",
@@ -5166,7 +6880,36 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "stuttgart-penny-penny-haussmannstrasse-103-stuttgart-pack4-2026-12-28-3-96",
+    "city": "stuttgart",
+    "store": "Penny Haußmannstraße",
+    "chain": "Penny",
+    "address": "Haußmannstraße 103, 70188 Stuttgart",
+    "lat": 48.785543,
+    "lon": 9.200104,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack4",
+    "unitCount": 4,
+    "volumeLiters": 0.25,
+    "price": 3.96,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-12-28",
+    "validTo": "2027-01-02",
+    "app": {
+      "name": "PENNY-App",
+      "required": false,
+      "price": 3.0,
+      "bonus": null,
+      "text": "Mit PENNY-App nur 3,00 €"
+    },
+    "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-penny-penny-bildaeckerstrasse-stuttgart-single-2026-12-28-0-75",
@@ -5188,7 +6931,36 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "stuttgart-penny-penny-bildaeckerstrasse-stuttgart-pack4-2026-12-28-3-96",
+    "city": "stuttgart",
+    "store": "Penny Heumaden",
+    "chain": "Penny",
+    "address": "Bildäckerstraße, 70186 Stuttgart",
+    "lat": 48.746103,
+    "lon": 9.232279,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack4",
+    "unitCount": 4,
+    "volumeLiters": 0.25,
+    "price": 3.96,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-12-28",
+    "validTo": "2027-01-02",
+    "app": {
+      "name": "PENNY-App",
+      "required": false,
+      "price": 3.0,
+      "bonus": null,
+      "text": "Mit PENNY-App nur 3,00 €"
+    },
+    "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-penny-penny-kleinknechtstrasse-stuttgart-single-2026-12-28-0-75",
@@ -5210,7 +6982,36 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "stuttgart-penny-penny-kleinknechtstrasse-stuttgart-pack4-2026-12-28-3-96",
+    "city": "stuttgart",
+    "store": "Penny Kleinknechtstraße",
+    "chain": "Penny",
+    "address": "Kleinknechtstraße, 70567 Stuttgart",
+    "lat": 48.726662,
+    "lon": 9.151094,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack4",
+    "unitCount": 4,
+    "volumeLiters": 0.25,
+    "price": 3.96,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-12-28",
+    "validTo": "2027-01-02",
+    "app": {
+      "name": "PENNY-App",
+      "required": false,
+      "price": 3.0,
+      "bonus": null,
+      "text": "Mit PENNY-App nur 3,00 €"
+    },
+    "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-penny-penny-kroetenweg-3-stuttgart-single-2026-12-28-0-75",
@@ -5232,7 +7033,36 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "stuttgart-penny-penny-kroetenweg-3-stuttgart-pack4-2026-12-28-3-96",
+    "city": "stuttgart",
+    "store": "Penny Krötenweg",
+    "chain": "Penny",
+    "address": "Krötenweg 3, 70499 Stuttgart",
+    "lat": 48.803948,
+    "lon": 9.090631,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack4",
+    "unitCount": 4,
+    "volumeLiters": 0.25,
+    "price": 3.96,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-12-28",
+    "validTo": "2027-01-02",
+    "app": {
+      "name": "PENNY-App",
+      "required": false,
+      "price": 3.0,
+      "bonus": null,
+      "text": "Mit PENNY-App nur 3,00 €"
+    },
+    "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-penny-penny-loewen-markt-5-stuttgart-single-2026-12-28-0-75",
@@ -5254,7 +7084,36 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "stuttgart-penny-penny-loewen-markt-5-stuttgart-pack4-2026-12-28-3-96",
+    "city": "stuttgart",
+    "store": "Penny Löwen-Markt",
+    "chain": "Penny",
+    "address": "Löwen-Markt 5, 70499 Stuttgart",
+    "lat": 48.814475,
+    "lon": 9.113511,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack4",
+    "unitCount": 4,
+    "volumeLiters": 0.25,
+    "price": 3.96,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-12-28",
+    "validTo": "2027-01-02",
+    "app": {
+      "name": "PENNY-App",
+      "required": false,
+      "price": 3.0,
+      "bonus": null,
+      "text": "Mit PENNY-App nur 3,00 €"
+    },
+    "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-penny-penny-martha-schmidtmann-strasse-9-stuttgart-single-2026-12-28-0-75",
@@ -5276,7 +7135,36 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "stuttgart-penny-penny-martha-schmidtmann-strasse-9-stuttgart-pack4-2026-12-28-3-96",
+    "city": "stuttgart",
+    "store": "Penny Martha-Schmidtmann-Straße",
+    "chain": "Penny",
+    "address": "Martha-Schmidtmann-Straße 9, 70374 Stuttgart",
+    "lat": 48.808271,
+    "lon": 9.233264,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack4",
+    "unitCount": 4,
+    "volumeLiters": 0.25,
+    "price": 3.96,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-12-28",
+    "validTo": "2027-01-02",
+    "app": {
+      "name": "PENNY-App",
+      "required": false,
+      "price": 3.0,
+      "bonus": null,
+      "text": "Mit PENNY-App nur 3,00 €"
+    },
+    "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-penny-penny-neckarstrasse-207-stuttgart-single-2026-12-28-0-75",
@@ -5298,7 +7186,36 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "stuttgart-penny-penny-neckarstrasse-207-stuttgart-pack4-2026-12-28-3-96",
+    "city": "stuttgart",
+    "store": "Penny Neckarstraße",
+    "chain": "Penny",
+    "address": "Neckarstraße 207, 70190 Stuttgart",
+    "lat": 48.79318,
+    "lon": 9.201142,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack4",
+    "unitCount": 4,
+    "volumeLiters": 0.25,
+    "price": 3.96,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-12-28",
+    "validTo": "2027-01-02",
+    "app": {
+      "name": "PENNY-App",
+      "required": false,
+      "price": 3.0,
+      "bonus": null,
+      "text": "Mit PENNY-App nur 3,00 €"
+    },
+    "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-penny-penny-platz-am-alten-haus-stuttgart-single-2026-12-28-0-75",
@@ -5320,7 +7237,36 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "stuttgart-penny-penny-platz-am-alten-haus-stuttgart-pack4-2026-12-28-3-96",
+    "city": "stuttgart",
+    "store": "Penny Platz am Alten Haus",
+    "chain": "Penny",
+    "address": "Platz am Alten Haus, 70329 Stuttgart",
+    "lat": 48.758732,
+    "lon": 9.254456,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack4",
+    "unitCount": 4,
+    "volumeLiters": 0.25,
+    "price": 3.96,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-12-28",
+    "validTo": "2027-01-02",
+    "app": {
+      "name": "PENNY-App",
+      "required": false,
+      "price": 3.0,
+      "bonus": null,
+      "text": "Mit PENNY-App nur 3,00 €"
+    },
+    "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-penny-penny-schwabstrasse-53-61-stuttgart-single-2026-12-28-0-75",
@@ -5342,7 +7288,36 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "stuttgart-penny-penny-schwabstrasse-53-61-stuttgart-pack4-2026-12-28-3-96",
+    "city": "stuttgart",
+    "store": "Penny Schwabstraße",
+    "chain": "Penny",
+    "address": "Schwabstraße 53-61, 70197 Stuttgart",
+    "lat": 48.771749,
+    "lon": 9.15702,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack4",
+    "unitCount": 4,
+    "volumeLiters": 0.25,
+    "price": 3.96,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-12-28",
+    "validTo": "2027-01-02",
+    "app": {
+      "name": "PENNY-App",
+      "required": false,
+      "price": 3.0,
+      "bonus": null,
+      "text": "Mit PENNY-App nur 3,00 €"
+    },
+    "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-penny-penny-ulmer-strasse-205-stuttgart-single-2026-12-28-0-75",
@@ -5364,7 +7339,36 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "stuttgart-penny-penny-ulmer-strasse-205-stuttgart-pack4-2026-12-28-3-96",
+    "city": "stuttgart",
+    "store": "Penny Ulmer Straße",
+    "chain": "Penny",
+    "address": "Ulmer Straße 205, 70327 Stuttgart",
+    "lat": 48.779601,
+    "lon": 9.233254,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack4",
+    "unitCount": 4,
+    "volumeLiters": 0.25,
+    "price": 3.96,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-12-28",
+    "validTo": "2027-01-02",
+    "app": {
+      "name": "PENNY-App",
+      "required": false,
+      "price": 3.0,
+      "bonus": null,
+      "text": "Mit PENNY-App nur 3,00 €"
+    },
+    "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-penny-penny-vera-vollmer-strasse-8-stuttgart-single-2026-12-28-0-75",
@@ -5386,7 +7390,36 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "stuttgart-penny-penny-vera-vollmer-strasse-8-stuttgart-pack4-2026-12-28-3-96",
+    "city": "stuttgart",
+    "store": "Penny Vera-Vollmer-Straße",
+    "chain": "Penny",
+    "address": "Vera-Vollmer-Straße 8, 70469 Stuttgart",
+    "lat": 48.816267,
+    "lon": 9.166902,
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack4",
+    "unitCount": 4,
+    "volumeLiters": 0.25,
+    "price": 3.96,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-12-28",
+    "validTo": "2027-01-02",
+    "app": {
+      "name": "PENNY-App",
+      "required": false,
+      "price": 3.0,
+      "bonus": null,
+      "text": "Mit PENNY-App nur 3,00 €"
+    },
+    "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-rewe-rewe-freihofstrasse-22-24-stuttgart-single-2026-12-28-0-99",
@@ -5406,9 +7439,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-rewe-rewe-ulmer-strasse-296-stuttgart-single-2026-12-28-0-99",
@@ -5428,9 +7461,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-rewe-rewe-ostendstrasse-90-stuttgart-single-2026-12-28-0-99",
@@ -5450,9 +7483,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-rewe-rewe-badstrasse-11-stuttgart-single-2026-12-28-0-99",
@@ -5472,9 +7505,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-rewe-rewe-naststrasse-17-stuttgart-single-2026-12-28-0-99",
@@ -5494,9 +7527,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-rewe-rewe-breitscheidstrasse-10-stuttgart-single-2026-12-28-0-99",
@@ -5516,9 +7549,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-rewe-rewe-burgunderstrasse-32-stuttgart-single-2026-12-28-0-99",
@@ -5538,9 +7571,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-rewe-rewe-vaihinger-strasse-49-stuttgart-single-2026-12-28-0-99",
@@ -5560,9 +7593,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-rewe-rewe-epplestrasse-40-44-stuttgart-single-2026-12-28-0-99",
@@ -5582,9 +7615,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-rewe-rewe-hauptstaetter-strasse-147-stuttgart-single-2026-12-28-0-99",
@@ -5604,9 +7637,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-rewe-rewe-industriestrasse-5-stuttgart-single-2026-12-28-0-99",
@@ -5626,9 +7659,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-rewe-rewe-kronenstrasse-7-stuttgart-single-2026-12-28-0-99",
@@ -5648,9 +7681,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-rewe-rewe-loewen-markt-5-stuttgart-single-2026-12-28-0-99",
@@ -5670,9 +7703,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-rewe-rewe-marienplatz-8-10-stuttgart-single-2026-12-28-0-99",
@@ -5692,9 +7725,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-rewe-rewe-olgastrasse-86-stuttgart-single-2026-12-28-0-99",
@@ -5714,9 +7747,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-rewe-rewe-ostendstrasse-75-stuttgart-single-2026-12-28-0-99",
@@ -5736,9 +7769,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-rewe-rewe-otto-hirsch-bruecken-17-stuttgart-single-2026-12-28-0-99",
@@ -5758,9 +7791,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-rewe-rewe-rotebuehlplatz-21-25-stuttgart-single-2026-12-28-0-99",
@@ -5780,9 +7813,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-rewe-rewe-rotenwaldstrasse-stuttgart-single-2026-12-28-0-99",
@@ -5802,9 +7835,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-rewe-rewe-rueckertstrasse-7-stuttgart-single-2026-12-28-0-99",
@@ -5824,9 +7857,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-rewe-rewe-schwabstrasse-43-stuttgart-single-2026-12-28-0-99",
@@ -5846,9 +7879,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-rewe-rewe-sontheimer-strasse-10-stuttgart-single-2026-12-28-0-99",
@@ -5868,9 +7901,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-rewe-rewe-sophie-tschorn-strasse-4-stuttgart-single-2026-12-28-0-99",
@@ -5890,9 +7923,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "stuttgart-rewe-rewe-unterlaender-strasse-49-stuttgart-single-2026-12-28-0-99",
@@ -5912,9 +7945,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "tengen-aldi-sued-region-single-2026-12-28-0-75",
@@ -5933,7 +7966,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -5954,9 +7987,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "tengen-kaufland-region-single-2026-12-28-0-75",
@@ -5976,7 +8009,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "tengen-lidl-region-pack24-2026-12-28-19-99",
@@ -6003,7 +8036,27 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "tengen-lidl-region-pack12-2027-01-07-10-99",
+    "city": "tengen",
+    "store": "Lidl",
+    "chain": "Lidl",
+    "address": "Filiale im Raum Tengen",
+    "product": "Red Bull",
+    "packType": "pack12",
+    "unitCount": 12,
+    "volumeLiters": 0.25,
+    "price": 10.99,
+    "pricePerUnit": 0.916,
+    "regularPrice": null,
+    "validFrom": "2027-01-07",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 3,00 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "tengen-penny-region-single-2026-12-28-0-75",
@@ -6023,7 +8076,34 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "tengen-penny-region-pack4-2026-12-28-3-96",
+    "city": "tengen",
+    "store": "Penny",
+    "chain": "Penny",
+    "address": "Filiale im Raum Tengen",
+    "product": "Red Bull (versch. Sorten)",
+    "packType": "pack4",
+    "unitCount": 4,
+    "volumeLiters": 0.25,
+    "price": 3.96,
+    "pricePerUnit": 0.99,
+    "regularPrice": null,
+    "validFrom": "2026-12-28",
+    "validTo": "2027-01-02",
+    "app": {
+      "name": "PENNY-App",
+      "required": false,
+      "price": 3.0,
+      "bonus": null,
+      "text": "Mit PENNY-App nur 3,00 €"
+    },
+    "note": "Preis je Dose beim Kauf im 4er-Pack · zzgl. Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "tengen-thomas-philipps-region-single-2026-12-28-0-92",
@@ -6043,7 +8123,7 @@
     "note": "zzgl. Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "volkertshausen-aldi-sued-region-single-2026-12-28-0-75",
@@ -6062,7 +8142,7 @@
     "validTo": "2027-01-02",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z",
+    "lastUpdated": "2026-12-27T10:41:23Z",
     "note": "zzgl. 0,25 € Pfand"
   },
   {
@@ -6083,9 +8163,9 @@
     "validFrom": "2026-12-28",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Red-Bull",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "volkertshausen-kaufland-region-single-2026-12-28-0-75",
@@ -6105,7 +8185,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "volkertshausen-lidl-region-pack24-2026-12-28-19-99",
@@ -6132,7 +8212,27 @@
     "note": "zzgl. 6,00 € Pfand",
     "source": "https://www.marktguru.de/b/red-bull",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
+  },
+  {
+    "id": "volkertshausen-lidl-region-pack12-2027-01-07-10-99",
+    "city": "volkertshausen",
+    "store": "Lidl",
+    "chain": "Lidl",
+    "address": "Filiale im Raum Volkertshausen",
+    "product": "Red Bull",
+    "packType": "pack12",
+    "unitCount": 12,
+    "volumeLiters": 0.25,
+    "price": 10.99,
+    "pricePerUnit": 0.916,
+    "regularPrice": null,
+    "validFrom": "2027-01-07",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 3,00 € Pfand",
+    "source": "https://www.marktguru.de/b/red-bull",
+    "sourceName": "marktguru",
+    "lastUpdated": "2026-12-27T10:41:23Z"
   },
   {
     "id": "volkertshausen-penny-region-single-2026-12-28-0-75",
@@ -6152,6 +8252,6 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Red-Bull",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-26T11:37:13Z"
+    "lastUpdated": "2026-12-27T10:41:23Z"
   }
 ]
