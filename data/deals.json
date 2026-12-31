@@ -16,29 +16,27 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
-    "id": "aach-netto-netto-singener-strasse-16-aach-single-2026-12-28-0-77",
+    "id": "aach-mueller-region-single-2027-01-04-0-99",
     "city": "aach",
-    "store": "Netto Singener Straße",
-    "chain": "Netto",
-    "address": "Singener Straße 16, 78267 Aach",
-    "lat": 47.841231,
-    "lon": 8.852674,
+    "store": "Müller",
+    "chain": "Müller",
+    "address": "Filiale im Raum Aach",
     "product": "Monster Energy (versch. Sorten)",
     "packType": "single",
     "unitCount": 1,
     "volumeLiters": 0.5,
-    "price": 0.77,
-    "pricePerUnit": 0.77,
+    "price": 0.99,
+    "pricePerUnit": 0.99,
     "regularPrice": 1.59,
-    "validFrom": "2026-12-28",
-    "validTo": "2027-01-02",
+    "validFrom": "2027-01-04",
+    "validTo": "2027-01-09",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "aach-netto-netto-singener-strasse-16-aach-pack2-2026-12-28-1-54",
@@ -60,7 +58,29 @@
     "note": "Preis je Dose beim Kauf im 2er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
+  },
+  {
+    "id": "aach-netto-netto-singener-strasse-16-aach-single-2026-12-30-0-77",
+    "city": "aach",
+    "store": "Netto Singener Straße",
+    "chain": "Netto",
+    "address": "Singener Straße 16, 78267 Aach",
+    "lat": 47.841231,
+    "lon": 8.852674,
+    "product": "Monster Energy (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.5,
+    "price": 0.77,
+    "pricePerUnit": 0.77,
+    "regularPrice": 1.59,
+    "validFrom": "2026-12-30",
+    "validTo": "2027-01-02",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Monster",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "aach-penny-region-single-2026-12-28-0-88",
@@ -80,7 +100,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "allensbach-aldi-sued-aldi-sued-prof-maier-leibnitz-strasse-14-allensbach-multipack-2027-01-08-8-88",
@@ -101,29 +121,27 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
-    "id": "allensbach-netto-netto-konstanzer-strasse-13-allensbach-single-2026-12-28-0-77",
+    "id": "allensbach-mueller-region-single-2027-01-04-0-99",
     "city": "allensbach",
-    "store": "Netto Konstanzer Straße",
-    "chain": "Netto",
-    "address": "Konstanzer Straße 13, 78476 Allensbach",
-    "lat": 47.714969,
-    "lon": 9.068716,
+    "store": "Müller",
+    "chain": "Müller",
+    "address": "Filiale im Raum Allensbach",
     "product": "Monster Energy (versch. Sorten)",
     "packType": "single",
     "unitCount": 1,
     "volumeLiters": 0.5,
-    "price": 0.77,
-    "pricePerUnit": 0.77,
+    "price": 0.99,
+    "pricePerUnit": 0.99,
     "regularPrice": 1.59,
-    "validFrom": "2026-12-28",
-    "validTo": "2027-01-02",
+    "validFrom": "2027-01-04",
+    "validTo": "2027-01-09",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "allensbach-netto-netto-konstanzer-strasse-13-allensbach-pack2-2026-12-28-1-54",
@@ -145,7 +163,29 @@
     "note": "Preis je Dose beim Kauf im 2er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
+  },
+  {
+    "id": "allensbach-netto-netto-konstanzer-strasse-13-allensbach-single-2026-12-30-0-77",
+    "city": "allensbach",
+    "store": "Netto Konstanzer Straße",
+    "chain": "Netto",
+    "address": "Konstanzer Straße 13, 78476 Allensbach",
+    "lat": 47.714969,
+    "lon": 9.068716,
+    "product": "Monster Energy (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.5,
+    "price": 0.77,
+    "pricePerUnit": 0.77,
+    "regularPrice": 1.59,
+    "validFrom": "2026-12-30",
+    "validTo": "2027-01-02",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Monster",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "allensbach-penny-region-single-2026-12-28-0-99",
@@ -172,7 +212,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "bodman-ludwigshafen-aldi-sued-region-multipack-2027-01-08-8-88",
@@ -191,27 +231,27 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
-    "id": "bodman-ludwigshafen-netto-region-single-2026-12-28-0-77",
+    "id": "bodman-ludwigshafen-mueller-region-single-2027-01-04-0-99",
     "city": "bodman-ludwigshafen",
-    "store": "Netto",
-    "chain": "Netto",
+    "store": "Müller",
+    "chain": "Müller",
     "address": "Filiale im Raum Bodman-Ludwigshafen",
     "product": "Monster Energy (versch. Sorten)",
     "packType": "single",
     "unitCount": 1,
     "volumeLiters": 0.5,
-    "price": 0.77,
-    "pricePerUnit": 0.77,
+    "price": 0.99,
+    "pricePerUnit": 0.99,
     "regularPrice": 1.59,
-    "validFrom": "2026-12-28",
-    "validTo": "2027-01-02",
+    "validFrom": "2027-01-04",
+    "validTo": "2027-01-09",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "bodman-ludwigshafen-netto-region-pack2-2026-12-28-1-54",
@@ -231,7 +271,27 @@
     "note": "Preis je Dose beim Kauf im 2er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
+  },
+  {
+    "id": "bodman-ludwigshafen-netto-region-single-2026-12-30-0-77",
+    "city": "bodman-ludwigshafen",
+    "store": "Netto",
+    "chain": "Netto",
+    "address": "Filiale im Raum Bodman-Ludwigshafen",
+    "product": "Monster Energy (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.5,
+    "price": 0.77,
+    "pricePerUnit": 0.77,
+    "regularPrice": 1.59,
+    "validFrom": "2026-12-30",
+    "validTo": "2027-01-02",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Monster",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "bodman-ludwigshafen-penny-penny-breite-12-bodman-ludwigshafen-single-2026-12-28-0-99",
@@ -260,7 +320,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "engen-aldi-sued-aldi-sued-hegaustrasse-4-engen-multipack-2027-01-08-8-88",
@@ -281,29 +341,7 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
-  },
-  {
-    "id": "engen-netto-netto-breitestrasse-12-engen-single-2026-12-28-0-77",
-    "city": "engen",
-    "store": "Netto Breitestraße",
-    "chain": "Netto",
-    "address": "Breitestraße 12, 78234 Engen",
-    "lat": 47.855472,
-    "lon": 8.77448,
-    "product": "Monster Energy (versch. Sorten)",
-    "packType": "single",
-    "unitCount": 1,
-    "volumeLiters": 0.5,
-    "price": 0.77,
-    "pricePerUnit": 0.77,
-    "regularPrice": 1.59,
-    "validFrom": "2026-12-28",
-    "validTo": "2027-01-02",
-    "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Monster",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "engen-netto-netto-breitestrasse-12-engen-pack2-2026-12-28-1-54",
@@ -325,7 +363,29 @@
     "note": "Preis je Dose beim Kauf im 2er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
+  },
+  {
+    "id": "engen-netto-netto-breitestrasse-12-engen-single-2026-12-30-0-77",
+    "city": "engen",
+    "store": "Netto Breitestraße",
+    "chain": "Netto",
+    "address": "Breitestraße 12, 78234 Engen",
+    "lat": 47.855472,
+    "lon": 8.77448,
+    "product": "Monster Energy (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.5,
+    "price": 0.77,
+    "pricePerUnit": 0.77,
+    "regularPrice": 1.59,
+    "validFrom": "2026-12-30",
+    "validTo": "2027-01-02",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Monster",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "engen-penny-region-single-2026-12-28-0-99",
@@ -352,7 +412,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "gailingen-am-hochrhein-aldi-sued-aldi-sued-auf-der-hoehe-2-gailingen-am-hochrhein-multipack-2027-01-08-8-88",
@@ -373,27 +433,27 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
-    "id": "gailingen-am-hochrhein-netto-region-single-2026-12-28-0-77",
+    "id": "gailingen-am-hochrhein-mueller-region-single-2027-01-04-0-99",
     "city": "gailingen-am-hochrhein",
-    "store": "Netto",
-    "chain": "Netto",
+    "store": "Müller",
+    "chain": "Müller",
     "address": "Filiale im Raum Gailingen am Hochrhein",
     "product": "Monster Energy (versch. Sorten)",
     "packType": "single",
     "unitCount": 1,
     "volumeLiters": 0.5,
-    "price": 0.77,
-    "pricePerUnit": 0.77,
+    "price": 0.99,
+    "pricePerUnit": 0.99,
     "regularPrice": 1.59,
-    "validFrom": "2026-12-28",
-    "validTo": "2027-01-02",
+    "validFrom": "2027-01-04",
+    "validTo": "2027-01-09",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "gailingen-am-hochrhein-netto-region-pack2-2026-12-28-1-54",
@@ -413,7 +473,27 @@
     "note": "Preis je Dose beim Kauf im 2er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
+  },
+  {
+    "id": "gailingen-am-hochrhein-netto-region-single-2026-12-30-0-77",
+    "city": "gailingen-am-hochrhein",
+    "store": "Netto",
+    "chain": "Netto",
+    "address": "Filiale im Raum Gailingen am Hochrhein",
+    "product": "Monster Energy (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.5,
+    "price": 0.77,
+    "pricePerUnit": 0.77,
+    "regularPrice": 1.59,
+    "validFrom": "2026-12-30",
+    "validTo": "2027-01-02",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Monster",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "gailingen-am-hochrhein-penny-region-single-2026-12-28-0-99",
@@ -440,7 +520,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "gottmadingen-aldi-sued-aldi-sued-kornblumenweg-39-gottmadingen-multipack-2027-01-08-8-88",
@@ -461,27 +541,29 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
-    "id": "gottmadingen-netto-region-single-2026-12-28-0-77",
+    "id": "gottmadingen-mueller-mueller-hauptstrasse-gottmadingen-single-2027-01-04-0-99",
     "city": "gottmadingen",
-    "store": "Netto",
-    "chain": "Netto",
-    "address": "Filiale im Raum Gottmadingen",
+    "store": "Müller Hauptstraße",
+    "chain": "Müller",
+    "address": "Hauptstraße, 78244 Gottmadingen",
+    "lat": 47.736531,
+    "lon": 8.772592,
     "product": "Monster Energy (versch. Sorten)",
     "packType": "single",
     "unitCount": 1,
     "volumeLiters": 0.5,
-    "price": 0.77,
-    "pricePerUnit": 0.77,
+    "price": 0.99,
+    "pricePerUnit": 0.99,
     "regularPrice": 1.59,
-    "validFrom": "2026-12-28",
-    "validTo": "2027-01-02",
+    "validFrom": "2027-01-04",
+    "validTo": "2027-01-09",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "gottmadingen-netto-region-pack2-2026-12-28-1-54",
@@ -501,7 +583,27 @@
     "note": "Preis je Dose beim Kauf im 2er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
+  },
+  {
+    "id": "gottmadingen-netto-region-single-2026-12-30-0-77",
+    "city": "gottmadingen",
+    "store": "Netto",
+    "chain": "Netto",
+    "address": "Filiale im Raum Gottmadingen",
+    "product": "Monster Energy (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.5,
+    "price": 0.77,
+    "pricePerUnit": 0.77,
+    "regularPrice": 1.59,
+    "validFrom": "2026-12-30",
+    "validTo": "2027-01-02",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Monster",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "gottmadingen-penny-region-single-2026-12-28-0-99",
@@ -528,7 +630,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "hilzingen-aldi-sued-region-multipack-2027-01-08-8-88",
@@ -547,29 +649,27 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
-    "id": "hilzingen-netto-netto-bruehlstrasse-5-hilzingen-single-2026-12-28-0-77",
+    "id": "hilzingen-mueller-region-single-2027-01-04-0-99",
     "city": "hilzingen",
-    "store": "Netto Brühlstraße",
-    "chain": "Netto",
-    "address": "Brühlstraße 5, 78247 Hilzingen",
-    "lat": 47.760081,
-    "lon": 8.782909,
+    "store": "Müller",
+    "chain": "Müller",
+    "address": "Filiale im Raum Hilzingen",
     "product": "Monster Energy (versch. Sorten)",
     "packType": "single",
     "unitCount": 1,
     "volumeLiters": 0.5,
-    "price": 0.77,
-    "pricePerUnit": 0.77,
+    "price": 0.99,
+    "pricePerUnit": 0.99,
     "regularPrice": 1.59,
-    "validFrom": "2026-12-28",
-    "validTo": "2027-01-02",
+    "validFrom": "2027-01-04",
+    "validTo": "2027-01-09",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "hilzingen-netto-netto-bruehlstrasse-5-hilzingen-pack2-2026-12-28-1-54",
@@ -591,7 +691,29 @@
     "note": "Preis je Dose beim Kauf im 2er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
+  },
+  {
+    "id": "hilzingen-netto-netto-bruehlstrasse-5-hilzingen-single-2026-12-30-0-77",
+    "city": "hilzingen",
+    "store": "Netto Brühlstraße",
+    "chain": "Netto",
+    "address": "Brühlstraße 5, 78247 Hilzingen",
+    "lat": 47.760081,
+    "lon": 8.782909,
+    "product": "Monster Energy (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.5,
+    "price": 0.77,
+    "pricePerUnit": 0.77,
+    "regularPrice": 1.59,
+    "validFrom": "2026-12-30",
+    "validTo": "2027-01-02",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Monster",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "hilzingen-penny-region-single-2026-12-28-0-99",
@@ -618,7 +740,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "hohenfels-aldi-sued-region-multipack-2027-01-08-8-88",
@@ -637,27 +759,27 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
-    "id": "hohenfels-netto-region-single-2026-12-28-0-77",
+    "id": "hohenfels-mueller-region-single-2027-01-04-0-99",
     "city": "hohenfels",
-    "store": "Netto",
-    "chain": "Netto",
+    "store": "Müller",
+    "chain": "Müller",
     "address": "Filiale im Raum Hohenfels",
     "product": "Monster Energy (versch. Sorten)",
     "packType": "single",
     "unitCount": 1,
     "volumeLiters": 0.5,
-    "price": 0.77,
-    "pricePerUnit": 0.77,
+    "price": 0.99,
+    "pricePerUnit": 0.99,
     "regularPrice": 1.59,
-    "validFrom": "2026-12-28",
-    "validTo": "2027-01-02",
+    "validFrom": "2027-01-04",
+    "validTo": "2027-01-09",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "hohenfels-netto-region-pack2-2026-12-28-1-54",
@@ -677,7 +799,27 @@
     "note": "Preis je Dose beim Kauf im 2er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
+  },
+  {
+    "id": "hohenfels-netto-region-single-2026-12-30-0-77",
+    "city": "hohenfels",
+    "store": "Netto",
+    "chain": "Netto",
+    "address": "Filiale im Raum Hohenfels",
+    "product": "Monster Energy (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.5,
+    "price": 0.77,
+    "pricePerUnit": 0.77,
+    "regularPrice": 1.59,
+    "validFrom": "2026-12-30",
+    "validTo": "2027-01-02",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Monster",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "hohenfels-penny-region-single-2026-12-28-0-88",
@@ -697,7 +839,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "konstanz-aldi-sued-aldi-sued-bodanplatz-1-konstanz-multipack-2027-01-08-8-88",
@@ -718,7 +860,7 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "konstanz-aldi-sued-aldi-sued-oberlohnstrasse-7-konstanz-multipack-2027-01-08-8-88",
@@ -739,29 +881,29 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
-    "id": "konstanz-netto-netto-sepp-biehler-strasse-1-konstanz-single-2026-12-28-0-77",
+    "id": "konstanz-mueller-mueller-marktstaette-13-konstanz-single-2027-01-04-0-99",
     "city": "konstanz",
-    "store": "Netto Sepp-Biehler-Straße",
-    "chain": "Netto",
-    "address": "Sepp-Biehler-Straße 1, 78464 Konstanz",
-    "lat": 47.681321,
-    "lon": 9.200681,
+    "store": "Müller Marktstätte",
+    "chain": "Müller",
+    "address": "Marktstätte 13, 78462 Konstanz",
+    "lat": 47.660164,
+    "lon": 9.175549,
     "product": "Monster Energy (versch. Sorten)",
     "packType": "single",
     "unitCount": 1,
     "volumeLiters": 0.5,
-    "price": 0.77,
-    "pricePerUnit": 0.77,
+    "price": 0.99,
+    "pricePerUnit": 0.99,
     "regularPrice": 1.59,
-    "validFrom": "2026-12-28",
-    "validTo": "2027-01-02",
+    "validFrom": "2027-01-04",
+    "validTo": "2027-01-09",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "konstanz-netto-netto-sepp-biehler-strasse-1-konstanz-pack2-2026-12-28-1-54",
@@ -783,16 +925,16 @@
     "note": "Preis je Dose beim Kauf im 2er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
-    "id": "konstanz-netto-netto-wendelsbergstrasse-4-konstanz-single-2026-12-28-0-77",
+    "id": "konstanz-netto-netto-sepp-biehler-strasse-1-konstanz-single-2026-12-30-0-77",
     "city": "konstanz",
-    "store": "Netto Wendelsbergstraße",
+    "store": "Netto Sepp-Biehler-Straße",
     "chain": "Netto",
-    "address": "Wendelsbergstraße 4, 78465 Konstanz",
-    "lat": 47.73229,
-    "lon": 9.115077,
+    "address": "Sepp-Biehler-Straße 1, 78464 Konstanz",
+    "lat": 47.681321,
+    "lon": 9.200681,
     "product": "Monster Energy (versch. Sorten)",
     "packType": "single",
     "unitCount": 1,
@@ -800,12 +942,12 @@
     "price": 0.77,
     "pricePerUnit": 0.77,
     "regularPrice": 1.59,
-    "validFrom": "2026-12-28",
+    "validFrom": "2026-12-30",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "konstanz-netto-netto-wendelsbergstrasse-4-konstanz-pack2-2026-12-28-1-54",
@@ -827,7 +969,29 @@
     "note": "Preis je Dose beim Kauf im 2er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
+  },
+  {
+    "id": "konstanz-netto-netto-wendelsbergstrasse-4-konstanz-single-2026-12-30-0-77",
+    "city": "konstanz",
+    "store": "Netto Wendelsbergstraße",
+    "chain": "Netto",
+    "address": "Wendelsbergstraße 4, 78465 Konstanz",
+    "lat": 47.73229,
+    "lon": 9.115077,
+    "product": "Monster Energy (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.5,
+    "price": 0.77,
+    "pricePerUnit": 0.77,
+    "regularPrice": 1.59,
+    "validFrom": "2026-12-30",
+    "validTo": "2027-01-02",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Monster",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "konstanz-penny-penny-mainaustrasse-konstanz-single-2026-12-28-0-99",
@@ -856,7 +1020,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "konstanz-penny-penny-sonnenbuehlstrasse-98-konstanz-single-2026-12-28-0-99",
@@ -885,7 +1049,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "konstanz-penny-penny-stifterstrasse-65-konstanz-single-2026-12-28-0-99",
@@ -914,7 +1078,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "konstanz-penny-penny-wollmatinger-strasse-22-konstanz-single-2026-12-28-0-99",
@@ -943,7 +1107,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "leonberg-aldi-sued-aldi-sued-schweizermuehle-9-leonberg-multipack-2027-01-08-8-88",
@@ -964,7 +1128,7 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "leonberg-aldi-sued-aldi-sued-ulmer-strasse-34-leonberg-multipack-2027-01-08-8-88",
@@ -985,29 +1149,27 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
-    "id": "leonberg-netto-netto-wilhelmstrasse-13-leonberg-single-2026-12-28-0-77",
+    "id": "leonberg-mueller-region-single-2027-01-04-0-99",
     "city": "leonberg",
-    "store": "Netto Wilhelmstraße",
-    "chain": "Netto",
-    "address": "Wilhelmstraße 13, 71229 Leonberg",
-    "lat": 48.790345,
-    "lon": 9.008857,
+    "store": "Müller",
+    "chain": "Müller",
+    "address": "Filiale im Raum Leonberg",
     "product": "Monster Energy (versch. Sorten)",
     "packType": "single",
     "unitCount": 1,
     "volumeLiters": 0.5,
-    "price": 0.77,
-    "pricePerUnit": 0.77,
+    "price": 0.99,
+    "pricePerUnit": 0.99,
     "regularPrice": 1.59,
-    "validFrom": "2026-12-28",
-    "validTo": "2027-01-02",
+    "validFrom": "2027-01-04",
+    "validTo": "2027-01-09",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "leonberg-netto-netto-wilhelmstrasse-13-leonberg-pack2-2026-12-28-1-54",
@@ -1029,7 +1191,29 @@
     "note": "Preis je Dose beim Kauf im 2er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
+  },
+  {
+    "id": "leonberg-netto-netto-wilhelmstrasse-13-leonberg-single-2026-12-30-0-77",
+    "city": "leonberg",
+    "store": "Netto Wilhelmstraße",
+    "chain": "Netto",
+    "address": "Wilhelmstraße 13, 71229 Leonberg",
+    "lat": 48.790345,
+    "lon": 9.008857,
+    "product": "Monster Energy (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.5,
+    "price": 0.77,
+    "pricePerUnit": 0.77,
+    "regularPrice": 1.59,
+    "validFrom": "2026-12-30",
+    "validTo": "2027-01-02",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Monster",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "leonberg-penny-region-single-2026-12-28-0-99",
@@ -1056,7 +1240,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "moos-aldi-sued-region-multipack-2027-01-08-8-88",
@@ -1075,27 +1259,27 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
-    "id": "moos-netto-region-single-2026-12-28-0-77",
+    "id": "moos-mueller-region-single-2027-01-04-0-99",
     "city": "moos",
-    "store": "Netto",
-    "chain": "Netto",
+    "store": "Müller",
+    "chain": "Müller",
     "address": "Filiale im Raum Moos",
     "product": "Monster Energy (versch. Sorten)",
     "packType": "single",
     "unitCount": 1,
     "volumeLiters": 0.5,
-    "price": 0.77,
-    "pricePerUnit": 0.77,
+    "price": 0.99,
+    "pricePerUnit": 0.99,
     "regularPrice": 1.59,
-    "validFrom": "2026-12-28",
-    "validTo": "2027-01-02",
+    "validFrom": "2027-01-04",
+    "validTo": "2027-01-09",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "moos-netto-region-pack2-2026-12-28-1-54",
@@ -1115,7 +1299,27 @@
     "note": "Preis je Dose beim Kauf im 2er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
+  },
+  {
+    "id": "moos-netto-region-single-2026-12-30-0-77",
+    "city": "moos",
+    "store": "Netto",
+    "chain": "Netto",
+    "address": "Filiale im Raum Moos",
+    "product": "Monster Energy (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.5,
+    "price": 0.77,
+    "pricePerUnit": 0.77,
+    "regularPrice": 1.59,
+    "validFrom": "2026-12-30",
+    "validTo": "2027-01-02",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Monster",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "moos-penny-region-single-2026-12-28-0-99",
@@ -1142,7 +1346,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "muehlhausen-ehingen-aldi-sued-aldi-sued-hohenkraeher-bruehl-27-muehlhausen-ehingen-multipack-2027-01-08-8-88",
@@ -1163,29 +1367,27 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
-    "id": "muehlhausen-ehingen-netto-netto-hohenkraeher-bruehl-muehlhausen-ehingen-single-2026-12-28-0-77",
+    "id": "muehlhausen-ehingen-mueller-region-single-2027-01-04-0-99",
     "city": "muehlhausen-ehingen",
-    "store": "Netto Hohenkräher Brühl",
-    "chain": "Netto",
-    "address": "Hohenkräher Brühl, 78259 Mühlhausen-Ehingen",
-    "lat": 47.802303,
-    "lon": 8.823278,
+    "store": "Müller",
+    "chain": "Müller",
+    "address": "Filiale im Raum Mühlhausen-Ehingen",
     "product": "Monster Energy (versch. Sorten)",
     "packType": "single",
     "unitCount": 1,
     "volumeLiters": 0.5,
-    "price": 0.77,
-    "pricePerUnit": 0.77,
+    "price": 0.99,
+    "pricePerUnit": 0.99,
     "regularPrice": 1.59,
-    "validFrom": "2026-12-28",
-    "validTo": "2027-01-02",
+    "validFrom": "2027-01-04",
+    "validTo": "2027-01-09",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "muehlhausen-ehingen-netto-netto-hohenkraeher-bruehl-muehlhausen-ehingen-pack2-2026-12-28-1-54",
@@ -1207,7 +1409,29 @@
     "note": "Preis je Dose beim Kauf im 2er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
+  },
+  {
+    "id": "muehlhausen-ehingen-netto-netto-hohenkraeher-bruehl-muehlhausen-ehingen-single-2026-12-30-0-77",
+    "city": "muehlhausen-ehingen",
+    "store": "Netto Hohenkräher Brühl",
+    "chain": "Netto",
+    "address": "Hohenkräher Brühl, 78259 Mühlhausen-Ehingen",
+    "lat": 47.802303,
+    "lon": 8.823278,
+    "product": "Monster Energy (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.5,
+    "price": 0.77,
+    "pricePerUnit": 0.77,
+    "regularPrice": 1.59,
+    "validFrom": "2026-12-30",
+    "validTo": "2027-01-02",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Monster",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "muehlhausen-ehingen-penny-region-single-2026-12-28-0-88",
@@ -1227,7 +1451,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "oehningen-aldi-sued-region-multipack-2027-01-08-8-88",
@@ -1246,27 +1470,7 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
-  },
-  {
-    "id": "oehningen-netto-region-single-2026-12-28-0-77",
-    "city": "oehningen",
-    "store": "Netto",
-    "chain": "Netto",
-    "address": "Filiale im Raum Öhningen",
-    "product": "Monster Energy (versch. Sorten)",
-    "packType": "single",
-    "unitCount": 1,
-    "volumeLiters": 0.5,
-    "price": 0.77,
-    "pricePerUnit": 0.77,
-    "regularPrice": 1.59,
-    "validFrom": "2026-12-28",
-    "validTo": "2027-01-02",
-    "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Monster",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "oehningen-netto-region-pack2-2026-12-28-1-54",
@@ -1286,7 +1490,27 @@
     "note": "Preis je Dose beim Kauf im 2er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
+  },
+  {
+    "id": "oehningen-netto-region-single-2026-12-30-0-77",
+    "city": "oehningen",
+    "store": "Netto",
+    "chain": "Netto",
+    "address": "Filiale im Raum Öhningen",
+    "product": "Monster Energy (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.5,
+    "price": 0.77,
+    "pricePerUnit": 0.77,
+    "regularPrice": 1.59,
+    "validFrom": "2026-12-30",
+    "validTo": "2027-01-02",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Monster",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "oehningen-penny-region-single-2026-12-28-0-99",
@@ -1313,7 +1537,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "orsingen-nenzingen-aldi-sued-region-multipack-2027-01-08-8-88",
@@ -1332,29 +1556,27 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
-    "id": "orsingen-nenzingen-netto-netto-am-alten-sportplatz-1-orsingen-nenzingen-single-2026-12-28-0-77",
+    "id": "orsingen-nenzingen-mueller-region-single-2027-01-04-0-99",
     "city": "orsingen-nenzingen",
-    "store": "Netto Am Alten Sportplatz",
-    "chain": "Netto",
-    "address": "Am Alten Sportplatz 1, 78359 Orsingen-Nenzingen",
-    "lat": 47.84052,
-    "lon": 8.936216,
+    "store": "Müller",
+    "chain": "Müller",
+    "address": "Filiale im Raum Orsingen-Nenzingen",
     "product": "Monster Energy (versch. Sorten)",
     "packType": "single",
     "unitCount": 1,
     "volumeLiters": 0.5,
-    "price": 0.77,
-    "pricePerUnit": 0.77,
+    "price": 0.99,
+    "pricePerUnit": 0.99,
     "regularPrice": 1.59,
-    "validFrom": "2026-12-28",
-    "validTo": "2027-01-02",
+    "validFrom": "2027-01-04",
+    "validTo": "2027-01-09",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "orsingen-nenzingen-netto-netto-am-alten-sportplatz-1-orsingen-nenzingen-pack2-2026-12-28-1-54",
@@ -1376,7 +1598,29 @@
     "note": "Preis je Dose beim Kauf im 2er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
+  },
+  {
+    "id": "orsingen-nenzingen-netto-netto-am-alten-sportplatz-1-orsingen-nenzingen-single-2026-12-30-0-77",
+    "city": "orsingen-nenzingen",
+    "store": "Netto Am Alten Sportplatz",
+    "chain": "Netto",
+    "address": "Am Alten Sportplatz 1, 78359 Orsingen-Nenzingen",
+    "lat": 47.84052,
+    "lon": 8.936216,
+    "product": "Monster Energy (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.5,
+    "price": 0.77,
+    "pricePerUnit": 0.77,
+    "regularPrice": 1.59,
+    "validFrom": "2026-12-30",
+    "validTo": "2027-01-02",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Monster",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "orsingen-nenzingen-penny-region-single-2026-12-28-0-99",
@@ -1403,7 +1647,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "radolfzell-am-bodensee-aldi-sued-aldi-sued-eisenbahnstrasse-1-2-radolfzell-am-bodensee-multipack-2027-01-08-8-88",
@@ -1424,29 +1668,29 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
-    "id": "radolfzell-am-bodensee-netto-netto-badener-strasse-32-radolfzell-am-bodensee-single-2026-12-28-0-77",
+    "id": "radolfzell-am-bodensee-mueller-mueller-hoellturm-passage-radolfzell-am-bodensee-single-2027-01-04-0-99",
     "city": "radolfzell-am-bodensee",
-    "store": "Netto Badener Straße",
-    "chain": "Netto",
-    "address": "Badener Straße 32, 78315 Radolfzell am Bodensee",
-    "lat": 47.772552,
-    "lon": 8.983304,
+    "store": "Müller Höllturm-Passage",
+    "chain": "Müller",
+    "address": "Höllturm-Passage, 78315 Radolfzell am Bodensee",
+    "lat": 47.738134,
+    "lon": 8.971237,
     "product": "Monster Energy (versch. Sorten)",
     "packType": "single",
     "unitCount": 1,
     "volumeLiters": 0.5,
-    "price": 0.77,
-    "pricePerUnit": 0.77,
+    "price": 0.99,
+    "pricePerUnit": 0.99,
     "regularPrice": 1.59,
-    "validFrom": "2026-12-28",
-    "validTo": "2027-01-02",
+    "validFrom": "2027-01-04",
+    "validTo": "2027-01-09",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "radolfzell-am-bodensee-netto-netto-badener-strasse-32-radolfzell-am-bodensee-pack2-2026-12-28-1-54",
@@ -1468,7 +1712,29 @@
     "note": "Preis je Dose beim Kauf im 2er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
+  },
+  {
+    "id": "radolfzell-am-bodensee-netto-netto-badener-strasse-32-radolfzell-am-bodensee-single-2026-12-30-0-77",
+    "city": "radolfzell-am-bodensee",
+    "store": "Netto Badener Straße",
+    "chain": "Netto",
+    "address": "Badener Straße 32, 78315 Radolfzell am Bodensee",
+    "lat": 47.772552,
+    "lon": 8.983304,
+    "product": "Monster Energy (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.5,
+    "price": 0.77,
+    "pricePerUnit": 0.77,
+    "regularPrice": 1.59,
+    "validFrom": "2026-12-30",
+    "validTo": "2027-01-02",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Monster",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "radolfzell-am-bodensee-penny-region-single-2026-12-28-0-99",
@@ -1495,7 +1761,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "reichenau-aldi-sued-region-multipack-2027-01-08-8-88",
@@ -1514,27 +1780,27 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
-    "id": "reichenau-netto-region-single-2026-12-28-0-77",
+    "id": "reichenau-mueller-region-single-2027-01-04-0-99",
     "city": "reichenau",
-    "store": "Netto",
-    "chain": "Netto",
+    "store": "Müller",
+    "chain": "Müller",
     "address": "Filiale im Raum Reichenau",
     "product": "Monster Energy (versch. Sorten)",
     "packType": "single",
     "unitCount": 1,
     "volumeLiters": 0.5,
-    "price": 0.77,
-    "pricePerUnit": 0.77,
+    "price": 0.99,
+    "pricePerUnit": 0.99,
     "regularPrice": 1.59,
-    "validFrom": "2026-12-28",
-    "validTo": "2027-01-02",
+    "validFrom": "2027-01-04",
+    "validTo": "2027-01-09",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "reichenau-netto-region-pack2-2026-12-28-1-54",
@@ -1554,7 +1820,27 @@
     "note": "Preis je Dose beim Kauf im 2er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
+  },
+  {
+    "id": "reichenau-netto-region-single-2026-12-30-0-77",
+    "city": "reichenau",
+    "store": "Netto",
+    "chain": "Netto",
+    "address": "Filiale im Raum Reichenau",
+    "product": "Monster Energy (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.5,
+    "price": 0.77,
+    "pricePerUnit": 0.77,
+    "regularPrice": 1.59,
+    "validFrom": "2026-12-30",
+    "validTo": "2027-01-02",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Monster",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "reichenau-penny-region-single-2026-12-28-0-99",
@@ -1581,7 +1867,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "rielasingen-worblingen-aldi-sued-aldi-sued-werner-von-siemens-strasse-3-rielasingen-worblingen-multipack-2027-01-08-8-88",
@@ -1602,29 +1888,27 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
-    "id": "rielasingen-worblingen-netto-netto-hauptstrasse-rielasingen-worblingen-single-2026-12-28-0-77",
+    "id": "rielasingen-worblingen-mueller-region-single-2027-01-04-0-99",
     "city": "rielasingen-worblingen",
-    "store": "Netto Hauptstraße",
-    "chain": "Netto",
-    "address": "Hauptstraße, 78239 Rielasingen-Worblingen",
-    "lat": 47.734639,
-    "lon": 8.837111,
+    "store": "Müller",
+    "chain": "Müller",
+    "address": "Filiale im Raum Rielasingen-Worblingen",
     "product": "Monster Energy (versch. Sorten)",
     "packType": "single",
     "unitCount": 1,
     "volumeLiters": 0.5,
-    "price": 0.77,
-    "pricePerUnit": 0.77,
+    "price": 0.99,
+    "pricePerUnit": 0.99,
     "regularPrice": 1.59,
-    "validFrom": "2026-12-28",
-    "validTo": "2027-01-02",
+    "validFrom": "2027-01-04",
+    "validTo": "2027-01-09",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "rielasingen-worblingen-netto-netto-hauptstrasse-rielasingen-worblingen-pack2-2026-12-28-1-54",
@@ -1646,7 +1930,29 @@
     "note": "Preis je Dose beim Kauf im 2er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
+  },
+  {
+    "id": "rielasingen-worblingen-netto-netto-hauptstrasse-rielasingen-worblingen-single-2026-12-30-0-77",
+    "city": "rielasingen-worblingen",
+    "store": "Netto Hauptstraße",
+    "chain": "Netto",
+    "address": "Hauptstraße, 78239 Rielasingen-Worblingen",
+    "lat": 47.734639,
+    "lon": 8.837111,
+    "product": "Monster Energy (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.5,
+    "price": 0.77,
+    "pricePerUnit": 0.77,
+    "regularPrice": 1.59,
+    "validFrom": "2026-12-30",
+    "validTo": "2027-01-02",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Monster",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "rielasingen-worblingen-penny-penny-gaenseweide-10-rielasingen-worblingen-single-2026-12-28-0-99",
@@ -1675,7 +1981,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "singen-aldi-sued-aldi-sued-industriestrasse-5-singen-multipack-2027-01-08-8-88",
@@ -1696,7 +2002,7 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "singen-aldi-sued-aldi-sued-wehrdstrasse-6-singen-multipack-2027-01-08-8-88",
@@ -1717,7 +2023,7 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "singen-aldi-sued-aldi-sued-werner-von-siemens-strasse-3-rielasingen-worblingen-multipack-2027-01-08-8-88",
@@ -1738,29 +2044,29 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
-    "id": "singen-netto-netto-hauptstrasse-rielasingen-worblingen-single-2026-12-28-0-77",
+    "id": "singen-mueller-mueller-bahnhofstrasse-29-singen-single-2027-01-04-0-99",
     "city": "singen",
-    "store": "Netto Hauptstraße",
-    "chain": "Netto",
-    "address": "Hauptstraße, 78239 Rielasingen-Worblingen",
-    "lat": 47.734639,
-    "lon": 8.837111,
+    "store": "Müller Bahnhofstraße",
+    "chain": "Müller",
+    "address": "Bahnhofstraße 29, 78224 Singen (Hohentwiel)",
+    "lat": 47.759632,
+    "lon": 8.840563,
     "product": "Monster Energy (versch. Sorten)",
     "packType": "single",
     "unitCount": 1,
     "volumeLiters": 0.5,
-    "price": 0.77,
-    "pricePerUnit": 0.77,
+    "price": 0.99,
+    "pricePerUnit": 0.99,
     "regularPrice": 1.59,
-    "validFrom": "2026-12-28",
-    "validTo": "2027-01-02",
+    "validFrom": "2027-01-04",
+    "validTo": "2027-01-09",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "singen-netto-netto-hauptstrasse-rielasingen-worblingen-pack2-2026-12-28-1-54",
@@ -1782,7 +2088,29 @@
     "note": "Preis je Dose beim Kauf im 2er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
+  },
+  {
+    "id": "singen-netto-netto-hauptstrasse-rielasingen-worblingen-single-2026-12-30-0-77",
+    "city": "singen",
+    "store": "Netto Hauptstraße",
+    "chain": "Netto",
+    "address": "Hauptstraße, 78239 Rielasingen-Worblingen",
+    "lat": 47.734639,
+    "lon": 8.837111,
+    "product": "Monster Energy (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.5,
+    "price": 0.77,
+    "pricePerUnit": 0.77,
+    "regularPrice": 1.59,
+    "validFrom": "2026-12-30",
+    "validTo": "2027-01-02",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Monster",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "singen-penny-penny-gaenseweide-10-rielasingen-worblingen-single-2026-12-28-0-99",
@@ -1811,7 +2139,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "steisslingen-aldi-sued-region-multipack-2027-01-08-8-88",
@@ -1830,29 +2158,27 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
-    "id": "steisslingen-netto-netto-singener-strasse-42a-steisslingen-single-2026-12-28-0-77",
+    "id": "steisslingen-mueller-region-single-2027-01-04-0-99",
     "city": "steisslingen",
-    "store": "Netto Singener Straße",
-    "chain": "Netto",
-    "address": "Singener Straße 42a, 78256 Steißlingen",
-    "lat": 47.796549,
-    "lon": 8.920614,
+    "store": "Müller",
+    "chain": "Müller",
+    "address": "Filiale im Raum Steißlingen",
     "product": "Monster Energy (versch. Sorten)",
     "packType": "single",
     "unitCount": 1,
     "volumeLiters": 0.5,
-    "price": 0.77,
-    "pricePerUnit": 0.77,
+    "price": 0.99,
+    "pricePerUnit": 0.99,
     "regularPrice": 1.59,
-    "validFrom": "2026-12-28",
-    "validTo": "2027-01-02",
+    "validFrom": "2027-01-04",
+    "validTo": "2027-01-09",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "steisslingen-netto-netto-singener-strasse-42a-steisslingen-pack2-2026-12-28-1-54",
@@ -1874,7 +2200,29 @@
     "note": "Preis je Dose beim Kauf im 2er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
+  },
+  {
+    "id": "steisslingen-netto-netto-singener-strasse-42a-steisslingen-single-2026-12-30-0-77",
+    "city": "steisslingen",
+    "store": "Netto Singener Straße",
+    "chain": "Netto",
+    "address": "Singener Straße 42a, 78256 Steißlingen",
+    "lat": 47.796549,
+    "lon": 8.920614,
+    "product": "Monster Energy (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.5,
+    "price": 0.77,
+    "pricePerUnit": 0.77,
+    "regularPrice": 1.59,
+    "validFrom": "2026-12-30",
+    "validTo": "2027-01-02",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Monster",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "steisslingen-penny-region-single-2026-12-28-0-88",
@@ -1894,7 +2242,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stockach-aldi-sued-aldi-sued-messkircher-strasse-2-stockach-multipack-2027-01-08-8-88",
@@ -1915,7 +2263,7 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stockach-aldi-sued-aldi-sued-weissmuehlenstrasse-15-stockach-multipack-2027-01-08-8-88",
@@ -1936,27 +2284,29 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
-    "id": "stockach-netto-region-single-2026-12-28-0-77",
+    "id": "stockach-mueller-mueller-goethestrasse-1-stockach-single-2027-01-04-0-99",
     "city": "stockach",
-    "store": "Netto",
-    "chain": "Netto",
-    "address": "Filiale im Raum Stockach",
+    "store": "Müller Goethestraße",
+    "chain": "Müller",
+    "address": "Goethestraße 1, 78333 Stockach",
+    "lat": 47.85112,
+    "lon": 9.010361,
     "product": "Monster Energy (versch. Sorten)",
     "packType": "single",
     "unitCount": 1,
     "volumeLiters": 0.5,
-    "price": 0.77,
-    "pricePerUnit": 0.77,
+    "price": 0.99,
+    "pricePerUnit": 0.99,
     "regularPrice": 1.59,
-    "validFrom": "2026-12-28",
-    "validTo": "2027-01-02",
+    "validFrom": "2027-01-04",
+    "validTo": "2027-01-09",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stockach-netto-region-pack2-2026-12-28-1-54",
@@ -1976,7 +2326,27 @@
     "note": "Preis je Dose beim Kauf im 2er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
+  },
+  {
+    "id": "stockach-netto-region-single-2026-12-30-0-77",
+    "city": "stockach",
+    "store": "Netto",
+    "chain": "Netto",
+    "address": "Filiale im Raum Stockach",
+    "product": "Monster Energy (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.5,
+    "price": 0.77,
+    "pricePerUnit": 0.77,
+    "regularPrice": 1.59,
+    "validFrom": "2026-12-30",
+    "validTo": "2027-01-02",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Monster",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stockach-penny-region-single-2026-12-28-0-99",
@@ -2003,7 +2373,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-aldi-sued-aldi-sued-adalbert-stifter-strasse-103-stuttgart-multipack-2027-01-08-8-88",
@@ -2024,7 +2394,7 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-aldi-sued-aldi-sued-am-kochenhof-10-stuttgart-multipack-2027-01-08-8-88",
@@ -2045,7 +2415,7 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-aldi-sued-aldi-sued-am-stellwerk-1-stuttgart-multipack-2027-01-08-8-88",
@@ -2066,7 +2436,7 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-aldi-sued-aldi-sued-augsburger-strasse-740-stuttgart-multipack-2027-01-08-8-88",
@@ -2087,7 +2457,7 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-aldi-sued-aldi-sued-bottroper-strasse-18-stuttgart-multipack-2027-01-08-8-88",
@@ -2108,7 +2478,7 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-aldi-sued-aldi-sued-boeblinger-strasse-253-stuttgart-multipack-2027-01-08-8-88",
@@ -2129,7 +2499,7 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-aldi-sued-aldi-sued-deckerstrasse-75-stuttgart-multipack-2027-01-08-8-88",
@@ -2150,7 +2520,7 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-aldi-sued-aldi-sued-gablenberger-hauptstrasse-32-stuttgart-multipack-2027-01-08-8-88",
@@ -2171,7 +2541,7 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-aldi-sued-aldi-sued-galileistrasse-7-stuttgart-multipack-2027-01-08-8-88",
@@ -2192,7 +2562,7 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-aldi-sued-aldi-sued-heimsheimer-strasse-34-stuttgart-multipack-2027-01-08-8-88",
@@ -2213,7 +2583,7 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-aldi-sued-aldi-sued-koenigstrasse-38-stuttgart-multipack-2027-01-08-8-88",
@@ -2234,7 +2604,7 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-aldi-sued-aldi-sued-loeffelstrasse-3-7-stuttgart-multipack-2027-01-08-8-88",
@@ -2255,7 +2625,7 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-aldi-sued-aldi-sued-mailaender-platz-7-stuttgart-multipack-2027-01-08-8-88",
@@ -2276,7 +2646,7 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-aldi-sued-aldi-sued-schwabenplatz-1-stuttgart-multipack-2027-01-08-8-88",
@@ -2297,7 +2667,7 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-aldi-sued-aldi-sued-schwieberdinger-strasse-62-stuttgart-multipack-2027-01-08-8-88",
@@ -2318,7 +2688,7 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-aldi-sued-aldi-sued-sophie-tschorn-strasse-1-stuttgart-multipack-2027-01-08-8-88",
@@ -2339,7 +2709,7 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-aldi-sued-aldi-sued-sophienstrasse-21-stuttgart-multipack-2027-01-08-8-88",
@@ -2360,7 +2730,7 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-aldi-sued-aldi-sued-stuttgarter-strasse-9-stuttgart-multipack-2027-01-08-8-88",
@@ -2381,7 +2751,7 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-aldi-sued-aldi-sued-ulmer-strasse-269-stuttgart-multipack-2027-01-08-8-88",
@@ -2402,29 +2772,139 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
-    "id": "stuttgart-netto-netto-aldinger-strasse-54-stuttgart-single-2026-12-28-0-77",
+    "id": "stuttgart-mueller-mueller-marktplatz-4-stuttgart-single-2027-01-04-0-99",
     "city": "stuttgart",
-    "store": "Netto Aldinger Straße",
-    "chain": "Netto",
-    "address": "Aldinger Straße 54, 70378 Stuttgart",
-    "lat": 48.839742,
-    "lon": 9.22735,
+    "store": "Müller Beauty Store",
+    "chain": "Müller",
+    "address": "Marktplatz 4, 70173 Stuttgart",
+    "lat": 48.775427,
+    "lon": 9.177689,
     "product": "Monster Energy (versch. Sorten)",
     "packType": "single",
     "unitCount": 1,
     "volumeLiters": 0.5,
-    "price": 0.77,
-    "pricePerUnit": 0.77,
+    "price": 0.99,
+    "pricePerUnit": 0.99,
     "regularPrice": 1.59,
-    "validFrom": "2026-12-28",
-    "validTo": "2027-01-02",
+    "validFrom": "2027-01-04",
+    "validTo": "2027-01-09",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
+  },
+  {
+    "id": "stuttgart-mueller-mueller-europaplatz-20-stuttgart-single-2027-01-04-0-99",
+    "city": "stuttgart",
+    "store": "Müller Europaplatz",
+    "chain": "Müller",
+    "address": "Europaplatz 20, 70565 Stuttgart",
+    "lat": 48.713699,
+    "lon": 9.160236,
+    "product": "Monster Energy (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.5,
+    "price": 0.99,
+    "pricePerUnit": 0.99,
+    "regularPrice": 1.59,
+    "validFrom": "2027-01-04",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Monster",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-31T12:59:05Z"
+  },
+  {
+    "id": "stuttgart-mueller-mueller-hauptstrasse-5-stuttgart-single-2027-01-04-0-99",
+    "city": "stuttgart",
+    "store": "Müller Hauptstraße",
+    "chain": "Müller",
+    "address": "Hauptstraße 5, 70563 Stuttgart",
+    "lat": 48.729439,
+    "lon": 9.112288,
+    "product": "Monster Energy (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.5,
+    "price": 0.99,
+    "pricePerUnit": 0.99,
+    "regularPrice": 1.59,
+    "validFrom": "2027-01-04",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Monster",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-31T12:59:05Z"
+  },
+  {
+    "id": "stuttgart-mueller-mueller-koenigstrasse-5-stuttgart-single-2027-01-04-0-99",
+    "city": "stuttgart",
+    "store": "Müller Königstraße",
+    "chain": "Müller",
+    "address": "Königstraße 5, 70173 Stuttgart",
+    "lat": 48.780202,
+    "lon": 9.180166,
+    "product": "Monster Energy (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.5,
+    "price": 0.99,
+    "pricePerUnit": 0.99,
+    "regularPrice": 1.59,
+    "validFrom": "2027-01-04",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Monster",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-31T12:59:05Z"
+  },
+  {
+    "id": "stuttgart-mueller-mueller-otto-hirsch-bruecken-17-stuttgart-single-2027-01-04-0-99",
+    "city": "stuttgart",
+    "store": "Müller Otto-Hirsch-Brücken",
+    "chain": "Müller",
+    "address": "Otto-Hirsch-Brücken 17, 70329 Stuttgart",
+    "lat": 48.760772,
+    "lon": 9.25541,
+    "product": "Monster Energy (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.5,
+    "price": 0.99,
+    "pricePerUnit": 0.99,
+    "regularPrice": 1.59,
+    "validFrom": "2027-01-04",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Monster",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-31T12:59:05Z"
+  },
+  {
+    "id": "stuttgart-mueller-mueller-wildunger-strasse-2-4-stuttgart-single-2027-01-04-0-99",
+    "city": "stuttgart",
+    "store": "Müller Wildunger Straße",
+    "chain": "Müller",
+    "address": "Wildunger Straße 2-4, 70372 Stuttgart",
+    "lat": 48.80152,
+    "lon": 9.221288,
+    "product": "Monster Energy (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.5,
+    "price": 0.99,
+    "pricePerUnit": 0.99,
+    "regularPrice": 1.59,
+    "validFrom": "2027-01-04",
+    "validTo": "2027-01-09",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Monster",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-netto-netto-aldinger-strasse-54-stuttgart-pack2-2026-12-28-1-54",
@@ -2446,16 +2926,16 @@
     "note": "Preis je Dose beim Kauf im 2er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
-    "id": "stuttgart-netto-netto-biklenstrasse-10-stuttgart-single-2026-12-28-0-77",
+    "id": "stuttgart-netto-netto-aldinger-strasse-54-stuttgart-single-2026-12-30-0-77",
     "city": "stuttgart",
-    "store": "Netto Biklenstraße",
+    "store": "Netto Aldinger Straße",
     "chain": "Netto",
-    "address": "Biklenstraße 10, 70327 Stuttgart",
-    "lat": 48.787591,
-    "lon": 9.248138,
+    "address": "Aldinger Straße 54, 70378 Stuttgart",
+    "lat": 48.839742,
+    "lon": 9.22735,
     "product": "Monster Energy (versch. Sorten)",
     "packType": "single",
     "unitCount": 1,
@@ -2463,12 +2943,12 @@
     "price": 0.77,
     "pricePerUnit": 0.77,
     "regularPrice": 1.59,
-    "validFrom": "2026-12-28",
+    "validFrom": "2026-12-30",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-netto-netto-biklenstrasse-10-stuttgart-pack2-2026-12-28-1-54",
@@ -2490,16 +2970,16 @@
     "note": "Preis je Dose beim Kauf im 2er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
-    "id": "stuttgart-netto-netto-boeblinger-strasse-222-stuttgart-single-2026-12-28-0-77",
+    "id": "stuttgart-netto-netto-biklenstrasse-10-stuttgart-single-2026-12-30-0-77",
     "city": "stuttgart",
-    "store": "Netto Böblinger Straße",
+    "store": "Netto Biklenstraße",
     "chain": "Netto",
-    "address": "Böblinger Straße 222, 70199 Stuttgart",
-    "lat": 48.757202,
-    "lon": 9.145708,
+    "address": "Biklenstraße 10, 70327 Stuttgart",
+    "lat": 48.787591,
+    "lon": 9.248138,
     "product": "Monster Energy (versch. Sorten)",
     "packType": "single",
     "unitCount": 1,
@@ -2507,12 +2987,12 @@
     "price": 0.77,
     "pricePerUnit": 0.77,
     "regularPrice": 1.59,
-    "validFrom": "2026-12-28",
+    "validFrom": "2026-12-30",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-netto-netto-boeblinger-strasse-222-stuttgart-pack2-2026-12-28-1-54",
@@ -2534,16 +3014,16 @@
     "note": "Preis je Dose beim Kauf im 2er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
-    "id": "stuttgart-netto-netto-dr-steinheil-weg-4-stuttgart-single-2026-12-28-0-77",
+    "id": "stuttgart-netto-netto-boeblinger-strasse-222-stuttgart-single-2026-12-30-0-77",
     "city": "stuttgart",
-    "store": "Netto Dr.-Steinheil-Weg",
+    "store": "Netto Böblinger Straße",
     "chain": "Netto",
-    "address": "Dr.-Steinheil-Weg 4, 70599 Stuttgart",
-    "lat": 48.697782,
-    "lon": 9.216941,
+    "address": "Böblinger Straße 222, 70199 Stuttgart",
+    "lat": 48.757202,
+    "lon": 9.145708,
     "product": "Monster Energy (versch. Sorten)",
     "packType": "single",
     "unitCount": 1,
@@ -2551,12 +3031,12 @@
     "price": 0.77,
     "pricePerUnit": 0.77,
     "regularPrice": 1.59,
-    "validFrom": "2026-12-28",
+    "validFrom": "2026-12-30",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-netto-netto-dr-steinheil-weg-4-stuttgart-pack2-2026-12-28-1-54",
@@ -2578,16 +3058,16 @@
     "note": "Preis je Dose beim Kauf im 2er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
-    "id": "stuttgart-netto-netto-elwertstrasse-stuttgart-single-2026-12-28-0-77",
+    "id": "stuttgart-netto-netto-dr-steinheil-weg-4-stuttgart-single-2026-12-30-0-77",
     "city": "stuttgart",
-    "store": "Netto Elwertstraße",
+    "store": "Netto Dr.-Steinheil-Weg",
     "chain": "Netto",
-    "address": "Elwertstraße, 70372 Stuttgart",
-    "lat": 48.799981,
-    "lon": 9.219706,
+    "address": "Dr.-Steinheil-Weg 4, 70599 Stuttgart",
+    "lat": 48.697782,
+    "lon": 9.216941,
     "product": "Monster Energy (versch. Sorten)",
     "packType": "single",
     "unitCount": 1,
@@ -2595,12 +3075,12 @@
     "price": 0.77,
     "pricePerUnit": 0.77,
     "regularPrice": 1.59,
-    "validFrom": "2026-12-28",
+    "validFrom": "2026-12-30",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-netto-netto-elwertstrasse-stuttgart-pack2-2026-12-28-1-54",
@@ -2622,16 +3102,16 @@
     "note": "Preis je Dose beim Kauf im 2er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
-    "id": "stuttgart-netto-netto-filderhauptstrasse-49-stuttgart-single-2026-12-28-0-77",
+    "id": "stuttgart-netto-netto-elwertstrasse-stuttgart-single-2026-12-30-0-77",
     "city": "stuttgart",
-    "store": "Netto Filderhauptstraße",
+    "store": "Netto Elwertstraße",
     "chain": "Netto",
-    "address": "Filderhauptstraße 49, 70599 Stuttgart",
-    "lat": 48.701172,
-    "lon": 9.209982,
+    "address": "Elwertstraße, 70372 Stuttgart",
+    "lat": 48.799981,
+    "lon": 9.219706,
     "product": "Monster Energy (versch. Sorten)",
     "packType": "single",
     "unitCount": 1,
@@ -2639,12 +3119,12 @@
     "price": 0.77,
     "pricePerUnit": 0.77,
     "regularPrice": 1.59,
-    "validFrom": "2026-12-28",
+    "validFrom": "2026-12-30",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-netto-netto-filderhauptstrasse-49-stuttgart-pack2-2026-12-28-1-54",
@@ -2666,16 +3146,16 @@
     "note": "Preis je Dose beim Kauf im 2er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
-    "id": "stuttgart-netto-netto-freihofstrasse-6-stuttgart-single-2026-12-28-0-77",
+    "id": "stuttgart-netto-netto-filderhauptstrasse-49-stuttgart-single-2026-12-30-0-77",
     "city": "stuttgart",
-    "store": "Netto Freihofstraße",
+    "store": "Netto Filderhauptstraße",
     "chain": "Netto",
-    "address": "Freihofstraße 6, 70439 Stuttgart",
-    "lat": 48.848727,
-    "lon": 9.156081,
+    "address": "Filderhauptstraße 49, 70599 Stuttgart",
+    "lat": 48.701172,
+    "lon": 9.209982,
     "product": "Monster Energy (versch. Sorten)",
     "packType": "single",
     "unitCount": 1,
@@ -2683,12 +3163,12 @@
     "price": 0.77,
     "pricePerUnit": 0.77,
     "regularPrice": 1.59,
-    "validFrom": "2026-12-28",
+    "validFrom": "2026-12-30",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-netto-netto-freihofstrasse-6-stuttgart-pack2-2026-12-28-1-54",
@@ -2710,16 +3190,16 @@
     "note": "Preis je Dose beim Kauf im 2er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
-    "id": "stuttgart-netto-netto-heusteigstrasse-105-stuttgart-single-2026-12-28-0-77",
+    "id": "stuttgart-netto-netto-freihofstrasse-6-stuttgart-single-2026-12-30-0-77",
     "city": "stuttgart",
-    "store": "Netto Heusteigstraße",
+    "store": "Netto Freihofstraße",
     "chain": "Netto",
-    "address": "Heusteigstraße 105, 70180 Stuttgart",
-    "lat": 48.764515,
-    "lon": 9.17125,
+    "address": "Freihofstraße 6, 70439 Stuttgart",
+    "lat": 48.848727,
+    "lon": 9.156081,
     "product": "Monster Energy (versch. Sorten)",
     "packType": "single",
     "unitCount": 1,
@@ -2727,12 +3207,12 @@
     "price": 0.77,
     "pricePerUnit": 0.77,
     "regularPrice": 1.59,
-    "validFrom": "2026-12-28",
+    "validFrom": "2026-12-30",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-netto-netto-heusteigstrasse-105-stuttgart-pack2-2026-12-28-1-54",
@@ -2754,16 +3234,16 @@
     "note": "Preis je Dose beim Kauf im 2er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
-    "id": "stuttgart-netto-netto-hohewartstrasse-stuttgart-single-2026-12-28-0-77",
+    "id": "stuttgart-netto-netto-heusteigstrasse-105-stuttgart-single-2026-12-30-0-77",
     "city": "stuttgart",
-    "store": "Netto Hohewartstraße",
+    "store": "Netto Heusteigstraße",
     "chain": "Netto",
-    "address": "Hohewartstraße, 70469 Stuttgart",
-    "lat": 48.808533,
-    "lon": 9.156347,
+    "address": "Heusteigstraße 105, 70180 Stuttgart",
+    "lat": 48.764515,
+    "lon": 9.17125,
     "product": "Monster Energy (versch. Sorten)",
     "packType": "single",
     "unitCount": 1,
@@ -2771,12 +3251,12 @@
     "price": 0.77,
     "pricePerUnit": 0.77,
     "regularPrice": 1.59,
-    "validFrom": "2026-12-28",
+    "validFrom": "2026-12-30",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-netto-netto-hohewartstrasse-stuttgart-pack2-2026-12-28-1-54",
@@ -2798,16 +3278,16 @@
     "note": "Preis je Dose beim Kauf im 2er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
-    "id": "stuttgart-netto-netto-kornbergstrasse-15-stuttgart-single-2026-12-28-0-77",
+    "id": "stuttgart-netto-netto-hohewartstrasse-stuttgart-single-2026-12-30-0-77",
     "city": "stuttgart",
-    "store": "Netto Kornbergstraße",
+    "store": "Netto Hohewartstraße",
     "chain": "Netto",
-    "address": "Kornbergstraße 15, 70176 Stuttgart",
-    "lat": 48.783554,
-    "lon": 9.161836,
+    "address": "Hohewartstraße, 70469 Stuttgart",
+    "lat": 48.808533,
+    "lon": 9.156347,
     "product": "Monster Energy (versch. Sorten)",
     "packType": "single",
     "unitCount": 1,
@@ -2815,12 +3295,12 @@
     "price": 0.77,
     "pricePerUnit": 0.77,
     "regularPrice": 1.59,
-    "validFrom": "2026-12-28",
+    "validFrom": "2026-12-30",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-netto-netto-kornbergstrasse-15-stuttgart-pack2-2026-12-28-1-54",
@@ -2842,16 +3322,16 @@
     "note": "Preis je Dose beim Kauf im 2er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
-    "id": "stuttgart-netto-netto-leharstrasse-5-stuttgart-single-2026-12-28-0-77",
+    "id": "stuttgart-netto-netto-kornbergstrasse-15-stuttgart-single-2026-12-30-0-77",
     "city": "stuttgart",
-    "store": "Netto Leharstraße",
+    "store": "Netto Kornbergstraße",
     "chain": "Netto",
-    "address": "Leharstraße 5, 70195 Stuttgart",
-    "lat": 48.781485,
-    "lon": 9.131893,
+    "address": "Kornbergstraße 15, 70176 Stuttgart",
+    "lat": 48.783554,
+    "lon": 9.161836,
     "product": "Monster Energy (versch. Sorten)",
     "packType": "single",
     "unitCount": 1,
@@ -2859,12 +3339,12 @@
     "price": 0.77,
     "pricePerUnit": 0.77,
     "regularPrice": 1.59,
-    "validFrom": "2026-12-28",
+    "validFrom": "2026-12-30",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-netto-netto-leharstrasse-5-stuttgart-pack2-2026-12-28-1-54",
@@ -2886,16 +3366,16 @@
     "note": "Preis je Dose beim Kauf im 2er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
-    "id": "stuttgart-netto-netto-meluner-strasse-2-6-stuttgart-single-2026-12-28-0-77",
+    "id": "stuttgart-netto-netto-leharstrasse-5-stuttgart-single-2026-12-30-0-77",
     "city": "stuttgart",
-    "store": "Netto Meluner Straße",
+    "store": "Netto Leharstraße",
     "chain": "Netto",
-    "address": "Meluner Straße 2-6, 70569 Stuttgart",
-    "lat": 48.738603,
-    "lon": 9.092404,
+    "address": "Leharstraße 5, 70195 Stuttgart",
+    "lat": 48.781485,
+    "lon": 9.131893,
     "product": "Monster Energy (versch. Sorten)",
     "packType": "single",
     "unitCount": 1,
@@ -2903,12 +3383,12 @@
     "price": 0.77,
     "pricePerUnit": 0.77,
     "regularPrice": 1.59,
-    "validFrom": "2026-12-28",
+    "validFrom": "2026-12-30",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-netto-netto-meluner-strasse-2-6-stuttgart-pack2-2026-12-28-1-54",
@@ -2930,16 +3410,16 @@
     "note": "Preis je Dose beim Kauf im 2er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
-    "id": "stuttgart-netto-netto-memmingerstrasse-20-stuttgart-single-2026-12-28-0-77",
+    "id": "stuttgart-netto-netto-meluner-strasse-2-6-stuttgart-single-2026-12-30-0-77",
     "city": "stuttgart",
-    "store": "Netto Memmingerstraße",
+    "store": "Netto Meluner Straße",
     "chain": "Netto",
-    "address": "Memmingerstraße 20, 70374 Stuttgart",
-    "lat": 48.810461,
-    "lon": 9.229589,
+    "address": "Meluner Straße 2-6, 70569 Stuttgart",
+    "lat": 48.738603,
+    "lon": 9.092404,
     "product": "Monster Energy (versch. Sorten)",
     "packType": "single",
     "unitCount": 1,
@@ -2947,12 +3427,12 @@
     "price": 0.77,
     "pricePerUnit": 0.77,
     "regularPrice": 1.59,
-    "validFrom": "2026-12-28",
+    "validFrom": "2026-12-30",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-netto-netto-memmingerstrasse-20-stuttgart-pack2-2026-12-28-1-54",
@@ -2974,16 +3454,16 @@
     "note": "Preis je Dose beim Kauf im 2er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
-    "id": "stuttgart-netto-netto-nagoldstrasse-55-stuttgart-single-2026-12-28-0-77",
+    "id": "stuttgart-netto-netto-memmingerstrasse-20-stuttgart-single-2026-12-30-0-77",
     "city": "stuttgart",
-    "store": "Netto Nagoldstraße",
+    "store": "Netto Memmingerstraße",
     "chain": "Netto",
-    "address": "Nagoldstraße 55, 70376 Stuttgart",
-    "lat": 48.820175,
-    "lon": 9.218281,
+    "address": "Memmingerstraße 20, 70374 Stuttgart",
+    "lat": 48.810461,
+    "lon": 9.229589,
     "product": "Monster Energy (versch. Sorten)",
     "packType": "single",
     "unitCount": 1,
@@ -2991,12 +3471,12 @@
     "price": 0.77,
     "pricePerUnit": 0.77,
     "regularPrice": 1.59,
-    "validFrom": "2026-12-28",
+    "validFrom": "2026-12-30",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-netto-netto-nagoldstrasse-55-stuttgart-pack2-2026-12-28-1-54",
@@ -3018,16 +3498,16 @@
     "note": "Preis je Dose beim Kauf im 2er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
-    "id": "stuttgart-netto-netto-schemppstrasse-83-stuttgart-single-2026-12-28-0-77",
+    "id": "stuttgart-netto-netto-nagoldstrasse-55-stuttgart-single-2026-12-30-0-77",
     "city": "stuttgart",
-    "store": "Netto Schemppstraße",
+    "store": "Netto Nagoldstraße",
     "chain": "Netto",
-    "address": "Schemppstraße 83, 70619 Stuttgart",
-    "lat": 48.739664,
-    "lon": 9.21965,
+    "address": "Nagoldstraße 55, 70376 Stuttgart",
+    "lat": 48.820175,
+    "lon": 9.218281,
     "product": "Monster Energy (versch. Sorten)",
     "packType": "single",
     "unitCount": 1,
@@ -3035,12 +3515,12 @@
     "price": 0.77,
     "pricePerUnit": 0.77,
     "regularPrice": 1.59,
-    "validFrom": "2026-12-28",
+    "validFrom": "2026-12-30",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-netto-netto-schemppstrasse-83-stuttgart-pack2-2026-12-28-1-54",
@@ -3062,16 +3542,16 @@
     "note": "Preis je Dose beim Kauf im 2er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
-    "id": "stuttgart-netto-netto-thomas-mann-strasse-9-stuttgart-single-2026-12-28-0-77",
+    "id": "stuttgart-netto-netto-schemppstrasse-83-stuttgart-single-2026-12-30-0-77",
     "city": "stuttgart",
-    "store": "Netto Thomas-Mann-Straße",
+    "store": "Netto Schemppstraße",
     "chain": "Netto",
-    "address": "Thomas-Mann-Straße 9, 70469 Stuttgart",
-    "lat": 48.807027,
-    "lon": 9.146719,
+    "address": "Schemppstraße 83, 70619 Stuttgart",
+    "lat": 48.739664,
+    "lon": 9.21965,
     "product": "Monster Energy (versch. Sorten)",
     "packType": "single",
     "unitCount": 1,
@@ -3079,12 +3559,12 @@
     "price": 0.77,
     "pricePerUnit": 0.77,
     "regularPrice": 1.59,
-    "validFrom": "2026-12-28",
+    "validFrom": "2026-12-30",
     "validTo": "2027-01-02",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-netto-netto-thomas-mann-strasse-9-stuttgart-pack2-2026-12-28-1-54",
@@ -3106,7 +3586,29 @@
     "note": "Preis je Dose beim Kauf im 2er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
+  },
+  {
+    "id": "stuttgart-netto-netto-thomas-mann-strasse-9-stuttgart-single-2026-12-30-0-77",
+    "city": "stuttgart",
+    "store": "Netto Thomas-Mann-Straße",
+    "chain": "Netto",
+    "address": "Thomas-Mann-Straße 9, 70469 Stuttgart",
+    "lat": 48.807027,
+    "lon": 9.146719,
+    "product": "Monster Energy (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.5,
+    "price": 0.77,
+    "pricePerUnit": 0.77,
+    "regularPrice": 1.59,
+    "validFrom": "2026-12-30",
+    "validTo": "2027-01-02",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Monster",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-penny-penny-birkheckenstrasse-4-stuttgart-single-2026-12-28-0-99",
@@ -3135,7 +3637,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-penny-penny-bottroper-strasse-16-stuttgart-single-2026-12-28-0-99",
@@ -3164,7 +3666,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-penny-penny-breitscheidstrasse-12-stuttgart-single-2026-12-28-0-99",
@@ -3193,7 +3695,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-penny-penny-flamingoweg-stuttgart-single-2026-12-28-0-99",
@@ -3222,7 +3724,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-penny-penny-haldenrainstrasse-77-stuttgart-single-2026-12-28-0-99",
@@ -3251,7 +3753,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-penny-penny-haussmannstrasse-103-stuttgart-single-2026-12-28-0-99",
@@ -3280,7 +3782,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-penny-penny-bildaeckerstrasse-stuttgart-single-2026-12-28-0-99",
@@ -3309,7 +3811,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-penny-penny-kleinknechtstrasse-stuttgart-single-2026-12-28-0-99",
@@ -3338,7 +3840,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-penny-penny-kroetenweg-3-stuttgart-single-2026-12-28-0-99",
@@ -3367,7 +3869,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-penny-penny-loewen-markt-5-stuttgart-single-2026-12-28-0-99",
@@ -3396,7 +3898,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-penny-penny-martha-schmidtmann-strasse-9-stuttgart-single-2026-12-28-0-99",
@@ -3425,7 +3927,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-penny-penny-neckarstrasse-207-stuttgart-single-2026-12-28-0-99",
@@ -3454,7 +3956,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-penny-penny-platz-am-alten-haus-stuttgart-single-2026-12-28-0-99",
@@ -3483,7 +3985,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-penny-penny-schwabstrasse-53-61-stuttgart-single-2026-12-28-0-99",
@@ -3512,7 +4014,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-penny-penny-ulmer-strasse-205-stuttgart-single-2026-12-28-0-99",
@@ -3541,7 +4043,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "stuttgart-penny-penny-vera-vollmer-strasse-8-stuttgart-single-2026-12-28-0-99",
@@ -3570,7 +4072,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "tengen-aldi-sued-region-multipack-2027-01-08-8-88",
@@ -3589,27 +4091,7 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
-  },
-  {
-    "id": "tengen-netto-region-single-2026-12-28-0-77",
-    "city": "tengen",
-    "store": "Netto",
-    "chain": "Netto",
-    "address": "Filiale im Raum Tengen",
-    "product": "Monster Energy (versch. Sorten)",
-    "packType": "single",
-    "unitCount": 1,
-    "volumeLiters": 0.5,
-    "price": 0.77,
-    "pricePerUnit": 0.77,
-    "regularPrice": 1.59,
-    "validFrom": "2026-12-28",
-    "validTo": "2027-01-02",
-    "note": "zzgl. 0,25 € Pfand",
-    "source": "https://www.kaufda.de/Angebote/Monster",
-    "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "tengen-netto-region-pack2-2026-12-28-1-54",
@@ -3629,7 +4111,27 @@
     "note": "Preis je Dose beim Kauf im 2er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
+  },
+  {
+    "id": "tengen-netto-region-single-2026-12-30-0-77",
+    "city": "tengen",
+    "store": "Netto",
+    "chain": "Netto",
+    "address": "Filiale im Raum Tengen",
+    "product": "Monster Energy (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.5,
+    "price": 0.77,
+    "pricePerUnit": 0.77,
+    "regularPrice": 1.59,
+    "validFrom": "2026-12-30",
+    "validTo": "2027-01-02",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Monster",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "tengen-penny-region-single-2026-12-28-0-99",
@@ -3656,7 +4158,7 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "volkertshausen-aldi-sued-region-multipack-2027-01-08-8-88",
@@ -3675,27 +4177,27 @@
     "note": "zzgl. 2,50 € Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
-    "id": "volkertshausen-netto-region-single-2026-12-28-0-77",
+    "id": "volkertshausen-mueller-region-single-2027-01-04-0-99",
     "city": "volkertshausen",
-    "store": "Netto",
-    "chain": "Netto",
+    "store": "Müller",
+    "chain": "Müller",
     "address": "Filiale im Raum Volkertshausen",
     "product": "Monster Energy (versch. Sorten)",
     "packType": "single",
     "unitCount": 1,
     "volumeLiters": 0.5,
-    "price": 0.77,
-    "pricePerUnit": 0.77,
+    "price": 0.99,
+    "pricePerUnit": 0.99,
     "regularPrice": 1.59,
-    "validFrom": "2026-12-28",
-    "validTo": "2027-01-02",
+    "validFrom": "2027-01-04",
+    "validTo": "2027-01-09",
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "volkertshausen-netto-region-pack2-2026-12-28-1-54",
@@ -3715,7 +4217,27 @@
     "note": "Preis je Dose beim Kauf im 2er-Pack · zzgl. Pfand",
     "source": "https://www.marktguru.de/b/monster-energy",
     "sourceName": "marktguru",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
+  },
+  {
+    "id": "volkertshausen-netto-region-single-2026-12-30-0-77",
+    "city": "volkertshausen",
+    "store": "Netto",
+    "chain": "Netto",
+    "address": "Filiale im Raum Volkertshausen",
+    "product": "Monster Energy (versch. Sorten)",
+    "packType": "single",
+    "unitCount": 1,
+    "volumeLiters": 0.5,
+    "price": 0.77,
+    "pricePerUnit": 0.77,
+    "regularPrice": 1.59,
+    "validFrom": "2026-12-30",
+    "validTo": "2027-01-02",
+    "note": "zzgl. 0,25 € Pfand",
+    "source": "https://www.kaufda.de/Angebote/Monster",
+    "sourceName": "kaufDA",
+    "lastUpdated": "2026-12-31T12:59:05Z"
   },
   {
     "id": "volkertshausen-penny-region-single-2026-12-28-0-88",
@@ -3735,6 +4257,6 @@
     "note": "zzgl. 0,25 € Pfand",
     "source": "https://www.kaufda.de/Angebote/Monster",
     "sourceName": "kaufDA",
-    "lastUpdated": "2026-12-31T11:29:02Z"
+    "lastUpdated": "2026-12-31T12:59:05Z"
   }
 ]
