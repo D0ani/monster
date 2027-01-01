@@ -1,4 +1,9 @@
 {
+  "Aldi Süd": {
+    "pricePerUnit": 1.59,
+    "seen": "2027-01-11",
+    "source": "marktguru"
+  },
   "Edeka": {
     "pricePerUnit": 1.59,
     "seen": "2026-11-23",
